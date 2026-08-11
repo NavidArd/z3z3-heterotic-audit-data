@@ -1,0 +1,6645 @@
+{
+ "meta": {
+  "item": "SP-1",
+  "produced": "2026-08-03",
+  "freeze": "FROZEN 2026-08-03 - Gate SP PASS; amendments applied; changes by dated addendum only. Gate: [internal note] - SP-1 UPHELD IN FULL, every count re-derived independently, this file regenerates byte-identically; amendments N4/N5/N6 are presentational and move no number in it.",
+  "purpose": "map the 81 exceptional classes of the resolved T^6/(Z_3 x Z_3) onto the 258 Basis-C matter multiplets of MSSM61",
+  "discharges": "[internal note] SP-1; [internal note] (M9)",
+  "generated_by": "code/sp1_blowup_matter_map.py",
+  "inputs": [
+   "[internal note] (FROZEN, branch beta)",
+   "operators/trilinear_classification_360.json (check I-L only)"
+  ],
+  "conventions": {
+   "twist": "v(k,l) = (l, k, -k-l)/3, representatives in [0,1)",
+   "age": "Ito-Reid alg-geom/9411010 sec 2.1: age(g) = (1/r) sum a_i, a_i in [0,r)",
+   "branch": "beta -- a Basis-C row labelled T(k,l) has physical twist v(-k,-l); read in code from the frozen weight as v_a = n_a + 1",
+   "locus": "canonical per-plane label P_a in {0,1,2}; omega-rotating element reports P_a, omega^2-rotating element reports -P_a"
+  },
+  "branch_conditionality": "the point-type half of the map is conditional on branch (beta) / U17; the line-type half is not"
+ },
+ "invariant_checks": {
+  "I-B_beta_weight_equals_conjugate_label_twist": {
+   "rule": "v_a = n_a(beta) + 1 == v(-k,-l) for every twisted row",
+   "n_checked": 243,
+   "n_violations": 0
+  },
+  "I-A_ito_reid_divisor_count": {
+   "junior_elements": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "senior_elements": [
+    [
+     2,
+     2
+    ]
+   ],
+   "per_junior_component_count": {
+    "(0, 1)": 9,
+    "(0, 2)": 9,
+    "(1, 0)": 9,
+    "(1, 1)": 27,
+    "(1, 2)": 9,
+    "(2, 0)": 9,
+    "(2, 1)": 9
+   },
+   "total": 81,
+   "lrss_total": 81,
+   "agree": true
+  },
+  "I-H_hodge": {
+   "h11": 84,
+   "h21": 0,
+   "h22": 84,
+   "chi": 168,
+   "lrss": {
+    "h11": 84,
+    "h21": 0,
+    "chi": 168
+   },
+   "agree": true
+  },
+  "I-L_locus_convention_vs_selection_rules": {
+   "sector_signature_census": {
+    "U U U": 9,
+    "T(0,1) T(0,2) U": 18,
+    "T(1,2) T(2,1) U": 27,
+    "T(0,2) T(1,2) T(2,2)": 225,
+    "T(2,2) T(2,2) T(2,2)": 81
+   },
+   "gate3_6_2_reference": {
+    "T(0,2) T(1,2) T(2,2)": 225,
+    "T(2,2)^3": 81,
+    "U T(1,2) T(2,1)": 27,
+    "U T(0,1) T(0,2)": 18,
+    "U^3": 9
+   },
+   "per_plane_conditions_tested": 1008,
+   "violations": {},
+   "agree": true
+  },
+  "I-WL_spectrum_depends_only_on_P1": {
+   "statement": "per-locus rep multiset is constant over P2,P3 at fixed sector and P1",
+   "agree": true,
+   "corroborates": "[internal note] -- Wilson line lies wholly in T^2_1"
+  },
+  "I-P_partition": {
+   "twisted_singlets": 132,
+   "assigned_to_a_class": 132,
+   "agree": true,
+   "untwisted_singlets": 3,
+   "total_singlets_expected_135": 135
+  },
+  "I-S_singlet_census": {
+   "computed": {
+    "T(0,1)": 15,
+    "T(0,2)": 27,
+    "T(1,2)": 30,
+    "T(2,1)": 24,
+    "T(2,2)": 36
+   },
+   "geometric_doc_2_4": {
+    "T(0,1)": 15,
+    "T(0,2)": 27,
+    "T(1,2)": 30,
+    "T(2,1)": 24,
+    "T(2,2)": 36
+   },
+   "agree": true
+  },
+  "I-G3_gate3_6_1_per_locus_census": {
+   "computed": {
+    "T2_1_lines_both": [
+     0,
+     9
+    ],
+    "T2_2_lines_both": [
+     6,
+     9
+    ],
+    "T2_3_lines_both": [
+     9,
+     9
+    ],
+    "isolated_points": [
+     27,
+     27
+    ]
+   },
+   "gate3_stated": {
+    "T2_1_lines_both": [
+     0,
+     9
+    ],
+    "T2_2_lines_both": [
+     6,
+     9
+    ],
+    "T2_3_lines_both": [
+     9,
+     9
+    ],
+    "isolated_points": [
+     27,
+     27
+    ]
+   },
+   "agree": true
+  }
+ },
+ "verdict": {
+  "avatar_bearing": 60,
+  "avatar_less_total": 21,
+  "avatar_less_no_field_at_all": 18,
+  "avatar_less_fields_but_no_singlet": 3,
+  "unique_avatar": 24,
+  "multi_candidate": 36,
+  "verdict_18_vs_21": "21",
+  "FI_active_classes": 57,
+  "FI_inactive_but_reachable": [
+   "line_par_T2_2|P=0,*,0|junior=(0,1)",
+   "line_par_T2_2|P=0,*,1|junior=(0,1)",
+   "line_par_T2_2|P=0,*,2|junior=(0,1)"
+  ],
+  "branch_dependence": {
+   "three_extra_is_branch_independent": true,
+   "under_excluded_branch_alpha": 48,
+   "note": "the 3 extra line-type classes are branch-independent; under (alpha) the 27 point-type classes would additionally lose their avatars (18+3+27=48)"
+  }
+ },
+ "classes": [
+  {
+   "class_id": "line_par_T2_2|P=0,*,0|junior=(0,1)",
+   "kind": "line",
+   "family": "fixed_line_parallel_T2_2",
+   "lrss_divisor": "E_1 / E_2",
+   "lrss_topology": "F_0",
+   "locus_canonical": {
+    "P1": 0,
+    "P2": null,
+    "P3": 0
+   },
+   "free_plane": 2,
+   "junior_element": [
+    0,
+    1
+   ],
+   "junior_age": 1,
+   "junior_twist_thirds": [
+    1,
+    0,
+    2
+   ],
+   "avatar_sector_label_basisC": "T(0,2)",
+   "avatar_candidates": [
+    "F_52"
+   ],
+   "n_avatar_candidates": 1,
+   "non_singlet_fields_at_class": [
+    {
+     "field": "F_49",
+     "rep": "(1,3,1,1)"
+    },
+    {
+     "field": "F_50",
+     "rep": "(1,1,3,1)"
+    },
+    {
+     "field": "F_51",
+     "rep": "(1,1,-3,1)"
+    }
+   ],
+   "n_fields_total": 4,
+   "modular_weight_beta": "(-2/3,-1,-1/3)",
+   "candidate_qX": {
+    "F_52": "0"
+   },
+   "FI_active": false,
+   "avatar_status": "UNIQUE",
+   "avatar": "F_52",
+   "avatar_reason": "sole non-abelian singlet at this (locus, junior sector)"
+  },
+  {
+   "class_id": "line_par_T2_2|P=0,*,1|junior=(0,1)",
+   "kind": "line",
+   "family": "fixed_line_parallel_T2_2",
+   "lrss_divisor": "E_1 / E_2",
+   "lrss_topology": "F_0",
+   "locus_canonical": {
+    "P1": 0,
+    "P2": null,
+    "P3": 1
+   },
+   "free_plane": 2,
+   "junior_element": [
+    0,
+    1
+   ],
+   "junior_age": 1,
+   "junior_twist_thirds": [
+    1,
+    0,
+    2
+   ],
+   "avatar_sector_label_basisC": "T(0,2)",
+   "avatar_candidates": [
+    "F_68"
+   ],
+   "n_avatar_candidates": 1,
+   "non_singlet_fields_at_class": [
+    {
+     "field": "F_65",
+     "rep": "(1,3,1,1)"
+    },
+    {
+     "field": "F_66",
+     "rep": "(1,1,3,1)"
+    },
+    {
+     "field": "F_67",
+     "rep": "(1,1,-3,1)"
+    }
+   ],
+   "n_fields_total": 4,
+   "modular_weight_beta": "(-2/3,-1,-1/3)",
+   "candidate_qX": {
+    "F_68": "0"
+   },
+   "FI_active": false,
+   "avatar_status": "UNIQUE",
+   "avatar": "F_68",
+   "avatar_reason": "sole non-abelian singlet at this (locus, junior sector)"
+  },
+  {
+   "class_id": "line_par_T2_2|P=0,*,2|junior=(0,1)",
+   "kind": "line",
+   "family": "fixed_line_parallel_T2_2",
+   "lrss_divisor": "E_1 / E_2",
+   "lrss_topology": "F_0",
+   "locus_canonical": {
+    "P1": 0,
+    "P2": null,
+    "P3": 2
+   },
+   "free_plane": 2,
+   "junior_element": [
+    0,
+    1
+   ],
+   "junior_age": 1,
+   "junior_twist_thirds": [
+    1,
+    0,
+    2
+   ],
+   "avatar_sector_label_basisC": "T(0,2)",
+   "avatar_candidates": [
+    "F_84"
+   ],
+   "n_avatar_candidates": 1,
+   "non_singlet_fields_at_class": [
+    {
+     "field": "F_81",
+     "rep": "(1,3,1,1)"
+    },
+    {
+     "field": "F_82",
+     "rep": "(1,1,3,1)"
+    },
+    {
+     "field": "F_83",
+     "rep": "(1,1,-3,1)"
+    }
+   ],
+   "n_fields_total": 4,
+   "modular_weight_beta": "(-2/3,-1,-1/3)",
+   "candidate_qX": {
+    "F_84": "0"
+   },
+   "FI_active": false,
+   "avatar_status": "UNIQUE",
+   "avatar": "F_84",
+   "avatar_reason": "sole non-abelian singlet at this (locus, junior sector)"
+  },
+  {
+   "class_id": "line_par_T2_2|P=1,*,0|junior=(0,1)",
+   "kind": "line",
+   "family": "fixed_line_parallel_T2_2",
+   "lrss_divisor": "E_1 / E_2",
+   "lrss_topology": "F_0",
+   "locus_canonical": {
+    "P1": 1,
+    "P2": null,
+    "P3": 0
+   },
+   "free_plane": 2,
+   "junior_element": [
+    0,
+    1
+   ],
+   "junior_age": 1,
+   "junior_twist_thirds": [
+    1,
+    0,
+    2
+   ],
+   "avatar_sector_label_basisC": "T(0,2)",
+   "avatar_candidates": [
+    "F_59",
+    "F_60",
+    "F_61",
+    "F_64"
+   ],
+   "n_avatar_candidates": 4,
+   "non_singlet_fields_at_class": [
+    {
+     "field": "F_62",
+     "rep": "(4,1,1,1)"
+    },
+    {
+     "field": "F_63",
+     "rep": "(4,1,1,1)"
+    }
+   ],
+   "n_fields_total": 6,
+   "modular_weight_beta": "(-2/3,-1,-1/3)",
+   "candidate_qX": {
+    "F_59": "5",
+    "F_60": "-1",
+    "F_61": "5",
+    "F_64": "-1"
+   },
+   "FI_active": true,
+   "avatar_status": "MULTI",
+   "avatar": null,
+   "avatar_reason": "4 non-abelian singlets share this class; which direction carries Im xi is U18"
+  },
+  {
+   "class_id": "line_par_T2_2|P=1,*,1|junior=(0,1)",
+   "kind": "line",
+   "family": "fixed_line_parallel_T2_2",
+   "lrss_divisor": "E_1 / E_2",
+   "lrss_topology": "F_0",
+   "locus_canonical": {
+    "P1": 1,
+    "P2": null,
+    "P3": 1
+   },
+   "free_plane": 2,
+   "junior_element": [
+    0,
+    1
+   ],
+   "junior_age": 1,
+   "junior_twist_thirds": [
+    1,
+    0,
+    2
+   ],
+   "avatar_sector_label_basisC": "T(0,2)",
+   "avatar_candidates": [
+    "F_75",
+    "F_76",
+    "F_77",
+    "F_80"
+   ],
+   "n_avatar_candidates": 4,
+   "non_singlet_fields_at_class": [
+    {
+     "field": "F_78",
+     "rep": "(4,1,1,1)"
+    },
+    {
+     "field": "F_79",
+     "rep": "(4,1,1,1)"
+    }
+   ],
+   "n_fields_total": 6,
+   "modular_weight_beta": "(-2/3,-1,-1/3)",
+   "candidate_qX": {
+    "F_75": "5",
+    "F_76": "-1",
+    "F_77": "5",
+    "F_80": "-1"
+   },
+   "FI_active": true,
+   "avatar_status": "MULTI",
+   "avatar": null,
+   "avatar_reason": "4 non-abelian singlets share this class; which direction carries Im xi is U18"
+  },
+  {
+   "class_id": "line_par_T2_2|P=1,*,2|junior=(0,1)",
+   "kind": "line",
+   "family": "fixed_line_parallel_T2_2",
+   "lrss_divisor": "E_1 / E_2",
+   "lrss_topology": "F_0",
+   "locus_canonical": {
+    "P1": 1,
+    "P2": null,
+    "P3": 2
+   },
+   "free_plane": 2,
+   "junior_element": [
+    0,
+    1
+   ],
+   "junior_age": 1,
+   "junior_twist_thirds": [
+    1,
+    0,
+    2
+   ],
+   "avatar_sector_label_basisC": "T(0,2)",
+   "avatar_candidates": [
+    "F_91",
+    "F_92",
+    "F_93",
+    "F_96"
+   ],
+   "n_avatar_candidates": 4,
+   "non_singlet_fields_at_class": [
+    {
+     "field": "F_94",
+     "rep": "(4,1,1,1)"
+    },
+    {
+     "field": "F_95",
+     "rep": "(4,1,1,1)"
+    }
+   ],
+   "n_fields_total": 6,
+   "modular_weight_beta": "(-2/3,-1,-1/3)",
+   "candidate_qX": {
+    "F_91": "5",
+    "F_92": "-1",
+    "F_93": "5",
+    "F_96": "-1"
+   },
+   "FI_active": true,
+   "avatar_status": "MULTI",
+   "avatar": null,
+   "avatar_reason": "4 non-abelian singlets share this class; which direction carries Im xi is U18"
+  },
+  {
+   "class_id": "line_par_T2_2|P=2,*,0|junior=(0,1)",
+   "kind": "line",
+   "family": "fixed_line_parallel_T2_2",
+   "lrss_divisor": "E_1 / E_2",
+   "lrss_topology": "F_0",
+   "locus_canonical": {
+    "P1": 2,
+    "P2": null,
+    "P3": 0
+   },
+   "free_plane": 2,
+   "junior_element": [
+    0,
+    1
+   ],
+   "junior_age": 1,
+   "junior_twist_thirds": [
+    1,
+    0,
+    2
+   ],
+   "avatar_sector_label_basisC": "T(0,2)",
+   "avatar_candidates": [
+    "F_54",
+    "F_55",
+    "F_56",
+    "F_58"
+   ],
+   "n_avatar_candidates": 4,
+   "non_singlet_fields_at_class": [
+    {
+     "field": "F_53",
+     "rep": "(6,1,1,1)"
+    },
+    {
+     "field": "F_57",
+     "rep": "(1,1,-3,1)"
+    }
+   ],
+   "n_fields_total": 6,
+   "modular_weight_beta": "(-2/3,-1,-1/3)",
+   "candidate_qX": {
+    "F_54": "-2",
+    "F_55": "1",
+    "F_56": "-1",
+    "F_58": "-5"
+   },
+   "FI_active": true,
+   "avatar_status": "MULTI",
+   "avatar": null,
+   "avatar_reason": "4 non-abelian singlets share this class; which direction carries Im xi is U18"
+  },
+  {
+   "class_id": "line_par_T2_2|P=2,*,1|junior=(0,1)",
+   "kind": "line",
+   "family": "fixed_line_parallel_T2_2",
+   "lrss_divisor": "E_1 / E_2",
+   "lrss_topology": "F_0",
+   "locus_canonical": {
+    "P1": 2,
+    "P2": null,
+    "P3": 1
+   },
+   "free_plane": 2,
+   "junior_element": [
+    0,
+    1
+   ],
+   "junior_age": 1,
+   "junior_twist_thirds": [
+    1,
+    0,
+    2
+   ],
+   "avatar_sector_label_basisC": "T(0,2)",
+   "avatar_candidates": [
+    "F_70",
+    "F_71",
+    "F_72",
+    "F_74"
+   ],
+   "n_avatar_candidates": 4,
+   "non_singlet_fields_at_class": [
+    {
+     "field": "F_69",
+     "rep": "(6,1,1,1)"
+    },
+    {
+     "field": "F_73",
+     "rep": "(1,1,-3,1)"
+    }
+   ],
+   "n_fields_total": 6,
+   "modular_weight_beta": "(-2/3,-1,-1/3)",
+   "candidate_qX": {
+    "F_70": "-2",
+    "F_71": "1",
+    "F_72": "-1",
+    "F_74": "-5"
+   },
+   "FI_active": true,
+   "avatar_status": "MULTI",
+   "avatar": null,
+   "avatar_reason": "4 non-abelian singlets share this class; which direction carries Im xi is U18"
+  },
+  {
+   "class_id": "line_par_T2_2|P=2,*,2|junior=(0,1)",
+   "kind": "line",
+   "family": "fixed_line_parallel_T2_2",
+   "lrss_divisor": "E_1 / E_2",
+   "lrss_topology": "F_0",
+   "locus_canonical": {
+    "P1": 2,
+    "P2": null,
+    "P3": 2
+   },
+   "free_plane": 2,
+   "junior_element": [
+    0,
+    1
+   ],
+   "junior_age": 1,
+   "junior_twist_thirds": [
+    1,
+    0,
+    2
+   ],
+   "avatar_sector_label_basisC": "T(0,2)",
+   "avatar_candidates": [
+    "F_86",
+    "F_87",
+    "F_88",
+    "F_90"
+   ],
+   "n_avatar_candidates": 4,
+   "non_singlet_fields_at_class": [
+    {
+     "field": "F_85",
+     "rep": "(6,1,1,1)"
+    },
+    {
+     "field": "F_89",
+     "rep": "(1,1,-3,1)"
+    }
+   ],
+   "n_fields_total": 6,
+   "modular_weight_beta": "(-2/3,-1,-1/3)",
+   "candidate_qX": {
+    "F_86": "-2",
+    "F_87": "1",
+    "F_88": "-1",
+    "F_90": "-5"
+   },
+   "FI_active": true,
+   "avatar_status": "MULTI",
+   "avatar": null,
+   "avatar_reason": "4 non-abelian singlets share this class; which direction carries Im xi is U18"
+  },
+  {
+   "class_id": "line_par_T2_2|P=0,*,0|junior=(0,2)",
+   "kind": "line",
+   "family": "fixed_line_parallel_T2_2",
+   "lrss_divisor": "E_1 / E_2",
+   "lrss_topology": "F_0",
+   "locus_canonical": {
+    "P1": 0,
+    "P2": null,
+    "P3": 0
+   },
+   "free_plane": 2,
+   "junior_element": [
+    0,
+    2
+   ],
+   "junior_age": 1,
+   "junior_twist_thirds": [
+    2,
+    0,
+    1
+   ],
+   "avatar_sector_label_basisC": "T(0,1)",
+   "avatar_candidates": [
+    "F_17",
+    "F_18"
+   ],
+   "n_avatar_candidates": 2,
+   "non_singlet_fields_at_class": [
+    {
+     "field": "F_16",
+     "rep": "(1,1,1,2)"
+    },
+    {
+     "field": "F_19",
+     "rep": "(1,3,1,1)"
+    }
+   ],
+   "n_fields_total": 4,
+   "modular_weight_beta": "(-1/3,-1,-2/3)",
+   "candidate_qX": {
+    "F_17": "1",
+    "F_18": "-2"
+   },
+   "FI_active": true,
+   "avatar_status": "MULTI",
+   "avatar": null,
+   "avatar_reason": "2 non-abelian singlets share this class; which direction carries Im xi is U18"
+  },
+  {
+   "class_id": "line_par_T2_2|P=0,*,1|junior=(0,2)",
+   "kind": "line",
+   "family": "fixed_line_parallel_T2_2",
+   "lrss_divisor": "E_1 / E_2",
+   "lrss_topology": "F_0",
+   "locus_canonical": {
+    "P1": 0,
+    "P2": null,
+    "P3": 1
+   },
+   "free_plane": 2,
+   "junior_element": [
+    0,
+    2
+   ],
+   "junior_age": 1,
+   "junior_twist_thirds": [
+    2,
+    0,
+    1
+   ],
+   "avatar_sector_label_basisC": "T(0,1)",
+   "avatar_candidates": [
+    "F_39",
+    "F_40"
+   ],
+   "n_avatar_candidates": 2,
+   "non_singlet_fields_at_class": [
+    {
+     "field": "F_38",
+     "rep": "(1,1,1,2)"
+    },
+    {
+     "field": "F_41",
+     "rep": "(1,3,1,1)"
+    }
+   ],
+   "n_fields_total": 4,
+   "modular_weight_beta": "(-1/3,-1,-2/3)",
+   "candidate_qX": {
+    "F_39": "1",
+    "F_40": "-2"
+   },
+   "FI_active": true,
+   "avatar_status": "MULTI",
+   "avatar": null,
+   "avatar_reason": "2 non-abelian singlets share this class; which direction carries Im xi is U18"
+  },
+  {
+   "class_id": "line_par_T2_2|P=0,*,2|junior=(0,2)",
+   "kind": "line",
+   "family": "fixed_line_parallel_T2_2",
+   "lrss_divisor": "E_1 / E_2",
+   "lrss_topology": "F_0",
+   "locus_canonical": {
+    "P1": 0,
+    "P2": null,
+    "P3": 2
+   },
+   "free_plane": 2,
+   "junior_element": [
+    0,
+    2
+   ],
+   "junior_age": 1,
+   "junior_twist_thirds": [
+    2,
+    0,
+    1
+   ],
+   "avatar_sector_label_basisC": "T(0,1)",
+   "avatar_candidates": [
+    "F_28",
+    "F_29"
+   ],
+   "n_avatar_candidates": 2,
+   "non_singlet_fields_at_class": [
+    {
+     "field": "F_27",
+     "rep": "(1,1,1,2)"
+    },
+    {
+     "field": "F_30",
+     "rep": "(1,3,1,1)"
+    }
+   ],
+   "n_fields_total": 4,
+   "modular_weight_beta": "(-1/3,-1,-2/3)",
+   "candidate_qX": {
+    "F_28": "1",
+    "F_29": "-2"
+   },
+   "FI_active": true,
+   "avatar_status": "MULTI",
+   "avatar": null,
+   "avatar_reason": "2 non-abelian singlets share this class; which direction carries Im xi is U18"
+  },
+  {
+   "class_id": "line_par_T2_2|P=1,*,0|junior=(0,2)",
+   "kind": "line",
+   "family": "fixed_line_parallel_T2_2",
+   "lrss_divisor": "E_1 / E_2",
+   "lrss_topology": "F_0",
+   "locus_canonical": {
+    "P1": 1,
+    "P2": null,
+    "P3": 0
+   },
+   "free_plane": 2,
+   "junior_element": [
+    0,
+    2
+   ],
+   "junior_age": 1,
+   "junior_twist_thirds": [
+    2,
+    0,
+    1
+   ],
+   "avatar_sector_label_basisC": "T(0,1)",
+   "avatar_candidates": [],
+   "n_avatar_candidates": 0,
+   "non_singlet_fields_at_class": [
+    {
+     "field": "F_20",
+     "rep": "(1,3,1,1)"
+    }
+   ],
+   "n_fields_total": 1,
+   "modular_weight_beta": "(-1/3,-1,-2/3)",
+   "candidate_qX": {},
+   "FI_active": false,
+   "avatar_status": "NONE",
+   "avatar": null,
+   "avatar_reason": "massless fields exist ((1,3,1,1)) but none is a non-abelian singlet; a VEV here breaks a non-abelian factor -- see U19",
+   "none_class": "fields present, none gauge-preserving"
+  },
+  {
+   "class_id": "line_par_T2_2|P=1,*,1|junior=(0,2)",
+   "kind": "line",
+   "family": "fixed_line_parallel_T2_2",
+   "lrss_divisor": "E_1 / E_2",
+   "lrss_topology": "F_0",
+   "locus_canonical": {
+    "P1": 1,
+    "P2": null,
+    "P3": 1
+   },
+   "free_plane": 2,
+   "junior_element": [
+    0,
+    2
+   ],
+   "junior_age": 1,
+   "junior_twist_thirds": [
+    2,
+    0,
+    1
+   ],
+   "avatar_sector_label_basisC": "T(0,1)",
+   "avatar_candidates": [],
+   "n_avatar_candidates": 0,
+   "non_singlet_fields_at_class": [
+    {
+     "field": "F_42",
+     "rep": "(1,3,1,1)"
+    }
+   ],
+   "n_fields_total": 1,
+   "modular_weight_beta": "(-1/3,-1,-2/3)",
+   "candidate_qX": {},
+   "FI_active": false,
+   "avatar_status": "NONE",
+   "avatar": null,
+   "avatar_reason": "massless fields exist ((1,3,1,1)) but none is a non-abelian singlet; a VEV here breaks a non-abelian factor -- see U19",
+   "none_class": "fields present, none gauge-preserving"
+  },
+  {
+   "class_id": "line_par_T2_2|P=1,*,2|junior=(0,2)",
+   "kind": "line",
+   "family": "fixed_line_parallel_T2_2",
+   "lrss_divisor": "E_1 / E_2",
+   "lrss_topology": "F_0",
+   "locus_canonical": {
+    "P1": 1,
+    "P2": null,
+    "P3": 2
+   },
+   "free_plane": 2,
+   "junior_element": [
+    0,
+    2
+   ],
+   "junior_age": 1,
+   "junior_twist_thirds": [
+    2,
+    0,
+    1
+   ],
+   "avatar_sector_label_basisC": "T(0,1)",
+   "avatar_candidates": [],
+   "n_avatar_candidates": 0,
+   "non_singlet_fields_at_class": [
+    {
+     "field": "F_31",
+     "rep": "(1,3,1,1)"
+    }
+   ],
+   "n_fields_total": 1,
+   "modular_weight_beta": "(-1/3,-1,-2/3)",
+   "candidate_qX": {},
+   "FI_active": false,
+   "avatar_status": "NONE",
+   "avatar": null,
+   "avatar_reason": "massless fields exist ((1,3,1,1)) but none is a non-abelian singlet; a VEV here breaks a non-abelian factor -- see U19",
+   "none_class": "fields present, none gauge-preserving"
+  },
+  {
+   "class_id": "line_par_T2_2|P=2,*,0|junior=(0,2)",
+   "kind": "line",
+   "family": "fixed_line_parallel_T2_2",
+   "lrss_divisor": "E_1 / E_2",
+   "lrss_topology": "F_0",
+   "locus_canonical": {
+    "P1": 2,
+    "P2": null,
+    "P3": 0
+   },
+   "free_plane": 2,
+   "junior_element": [
+    0,
+    2
+   ],
+   "junior_age": 1,
+   "junior_twist_thirds": [
+    2,
+    0,
+    1
+   ],
+   "avatar_sector_label_basisC": "T(0,1)",
+   "avatar_candidates": [
+    "F_23",
+    "F_24",
+    "F_26"
+   ],
+   "n_avatar_candidates": 3,
+   "non_singlet_fields_at_class": [
+    {
+     "field": "F_21",
+     "rep": "(1,1,1,2)"
+    },
+    {
+     "field": "F_22",
+     "rep": "(1,1,1,2)"
+    },
+    {
+     "field": "F_25",
+     "rep": "(1,-3,1,1)"
+    }
+   ],
+   "n_fields_total": 6,
+   "modular_weight_beta": "(-1/3,-1,-2/3)",
+   "candidate_qX": {
+    "F_23": "4",
+    "F_24": "1",
+    "F_26": "5"
+   },
+   "FI_active": true,
+   "avatar_status": "MULTI",
+   "avatar": null,
+   "avatar_reason": "3 non-abelian singlets share this class; which direction carries Im xi is U18"
+  },
+  {
+   "class_id": "line_par_T2_2|P=2,*,1|junior=(0,2)",
+   "kind": "line",
+   "family": "fixed_line_parallel_T2_2",
+   "lrss_divisor": "E_1 / E_2",
+   "lrss_topology": "F_0",
+   "locus_canonical": {
+    "P1": 2,
+    "P2": null,
+    "P3": 1
+   },
+   "free_plane": 2,
+   "junior_element": [
+    0,
+    2
+   ],
+   "junior_age": 1,
+   "junior_twist_thirds": [
+    2,
+    0,
+    1
+   ],
+   "avatar_sector_label_basisC": "T(0,1)",
+   "avatar_candidates": [
+    "F_45",
+    "F_46",
+    "F_48"
+   ],
+   "n_avatar_candidates": 3,
+   "non_singlet_fields_at_class": [
+    {
+     "field": "F_43",
+     "rep": "(1,1,1,2)"
+    },
+    {
+     "field": "F_44",
+     "rep": "(1,1,1,2)"
+    },
+    {
+     "field": "F_47",
+     "rep": "(1,-3,1,1)"
+    }
+   ],
+   "n_fields_total": 6,
+   "modular_weight_beta": "(-1/3,-1,-2/3)",
+   "candidate_qX": {
+    "F_45": "4",
+    "F_46": "1",
+    "F_48": "5"
+   },
+   "FI_active": true,
+   "avatar_status": "MULTI",
+   "avatar": null,
+   "avatar_reason": "3 non-abelian singlets share this class; which direction carries Im xi is U18"
+  },
+  {
+   "class_id": "line_par_T2_2|P=2,*,2|junior=(0,2)",
+   "kind": "line",
+   "family": "fixed_line_parallel_T2_2",
+   "lrss_divisor": "E_1 / E_2",
+   "lrss_topology": "F_0",
+   "locus_canonical": {
+    "P1": 2,
+    "P2": null,
+    "P3": 2
+   },
+   "free_plane": 2,
+   "junior_element": [
+    0,
+    2
+   ],
+   "junior_age": 1,
+   "junior_twist_thirds": [
+    2,
+    0,
+    1
+   ],
+   "avatar_sector_label_basisC": "T(0,1)",
+   "avatar_candidates": [
+    "F_34",
+    "F_35",
+    "F_37"
+   ],
+   "n_avatar_candidates": 3,
+   "non_singlet_fields_at_class": [
+    {
+     "field": "F_32",
+     "rep": "(1,1,1,2)"
+    },
+    {
+     "field": "F_33",
+     "rep": "(1,1,1,2)"
+    },
+    {
+     "field": "F_36",
+     "rep": "(1,-3,1,1)"
+    }
+   ],
+   "n_fields_total": 6,
+   "modular_weight_beta": "(-1/3,-1,-2/3)",
+   "candidate_qX": {
+    "F_34": "4",
+    "F_35": "1",
+    "F_37": "5"
+   },
+   "FI_active": true,
+   "avatar_status": "MULTI",
+   "avatar": null,
+   "avatar_reason": "3 non-abelian singlets share this class; which direction carries Im xi is U18"
+  },
+  {
+   "class_id": "line_par_T2_1|P=*,0,0|junior=(1,0)",
+   "kind": "line",
+   "family": "fixed_line_parallel_T2_1",
+   "lrss_divisor": "E_3 / E_4",
+   "lrss_topology": "F_0",
+   "locus_canonical": {
+    "P1": null,
+    "P2": 0,
+    "P3": 0
+   },
+   "free_plane": 1,
+   "junior_element": [
+    1,
+    0
+   ],
+   "junior_age": 1,
+   "junior_twist_thirds": [
+    0,
+    1,
+    2
+   ],
+   "avatar_sector_label_basisC": "T(2,0)",
+   "avatar_candidates": [],
+   "n_avatar_candidates": 0,
+   "non_singlet_fields_at_class": [],
+   "n_fields_total": 0,
+   "modular_weight_beta": null,
+   "candidate_qX": {},
+   "FI_active": false,
+   "avatar_status": "NONE",
+   "avatar": null,
+   "avatar_reason": "sector T(2,0) is empty in MSSM61 in BOTH chiralities -- [C3]; the fixed line runs along the Wilson-line direction T^2_1",
+   "none_class": "no massless field at all"
+  },
+  {
+   "class_id": "line_par_T2_1|P=*,0,1|junior=(1,0)",
+   "kind": "line",
+   "family": "fixed_line_parallel_T2_1",
+   "lrss_divisor": "E_3 / E_4",
+   "lrss_topology": "F_0",
+   "locus_canonical": {
+    "P1": null,
+    "P2": 0,
+    "P3": 1
+   },
+   "free_plane": 1,
+   "junior_element": [
+    1,
+    0
+   ],
+   "junior_age": 1,
+   "junior_twist_thirds": [
+    0,
+    1,
+    2
+   ],
+   "avatar_sector_label_basisC": "T(2,0)",
+   "avatar_candidates": [],
+   "n_avatar_candidates": 0,
+   "non_singlet_fields_at_class": [],
+   "n_fields_total": 0,
+   "modular_weight_beta": null,
+   "candidate_qX": {},
+   "FI_active": false,
+   "avatar_status": "NONE",
+   "avatar": null,
+   "avatar_reason": "sector T(2,0) is empty in MSSM61 in BOTH chiralities -- [C3]; the fixed line runs along the Wilson-line direction T^2_1",
+   "none_class": "no massless field at all"
+  },
+  {
+   "class_id": "line_par_T2_1|P=*,0,2|junior=(1,0)",
+   "kind": "line",
+   "family": "fixed_line_parallel_T2_1",
+   "lrss_divisor": "E_3 / E_4",
+   "lrss_topology": "F_0",
+   "locus_canonical": {
+    "P1": null,
+    "P2": 0,
+    "P3": 2
+   },
+   "free_plane": 1,
+   "junior_element": [
+    1,
+    0
+   ],
+   "junior_age": 1,
+   "junior_twist_thirds": [
+    0,
+    1,
+    2
+   ],
+   "avatar_sector_label_basisC": "T(2,0)",
+   "avatar_candidates": [],
+   "n_avatar_candidates": 0,
+   "non_singlet_fields_at_class": [],
+   "n_fields_total": 0,
+   "modular_weight_beta": null,
+   "candidate_qX": {},
+   "FI_active": false,
+   "avatar_status": "NONE",
+   "avatar": null,
+   "avatar_reason": "sector T(2,0) is empty in MSSM61 in BOTH chiralities -- [C3]; the fixed line runs along the Wilson-line direction T^2_1",
+   "none_class": "no massless field at all"
+  },
+  {
+   "class_id": "line_par_T2_1|P=*,1,0|junior=(1,0)",
+   "kind": "line",
+   "family": "fixed_line_parallel_T2_1",
+   "lrss_divisor": "E_3 / E_4",
+   "lrss_topology": "F_0",
+   "locus_canonical": {
+    "P1": null,
+    "P2": 1,
+    "P3": 0
+   },
+   "free_plane": 1,
+   "junior_element": [
+    1,
+    0
+   ],
+   "junior_age": 1,
+   "junior_twist_thirds": [
+    0,
+    1,
+    2
+   ],
+   "avatar_sector_label_basisC": "T(2,0)",
+   "avatar_candidates": [],
+   "n_avatar_candidates": 0,
+   "non_singlet_fields_at_class": [],
+   "n_fields_total": 0,
+   "modular_weight_beta": null,
+   "candidate_qX": {},
+   "FI_active": false,
+   "avatar_status": "NONE",
+   "avatar": null,
+   "avatar_reason": "sector T(2,0) is empty in MSSM61 in BOTH chiralities -- [C3]; the fixed line runs along the Wilson-line direction T^2_1",
+   "none_class": "no massless field at all"
+  },
+  {
+   "class_id": "line_par_T2_1|P=*,1,1|junior=(1,0)",
+   "kind": "line",
+   "family": "fixed_line_parallel_T2_1",
+   "lrss_divisor": "E_3 / E_4",
+   "lrss_topology": "F_0",
+   "locus_canonical": {
+    "P1": null,
+    "P2": 1,
+    "P3": 1
+   },
+   "free_plane": 1,
+   "junior_element": [
+    1,
+    0
+   ],
+   "junior_age": 1,
+   "junior_twist_thirds": [
+    0,
+    1,
+    2
+   ],
+   "avatar_sector_label_basisC": "T(2,0)",
+   "avatar_candidates": [],
+   "n_avatar_candidates": 0,
+   "non_singlet_fields_at_class": [],
+   "n_fields_total": 0,
+   "modular_weight_beta": null,
+   "candidate_qX": {},
+   "FI_active": false,
+   "avatar_status": "NONE",
+   "avatar": null,
+   "avatar_reason": "sector T(2,0) is empty in MSSM61 in BOTH chiralities -- [C3]; the fixed line runs along the Wilson-line direction T^2_1",
+   "none_class": "no massless field at all"
+  },
+  {
+   "class_id": "line_par_T2_1|P=*,1,2|junior=(1,0)",
+   "kind": "line",
+   "family": "fixed_line_parallel_T2_1",
+   "lrss_divisor": "E_3 / E_4",
+   "lrss_topology": "F_0",
+   "locus_canonical": {
+    "P1": null,
+    "P2": 1,
+    "P3": 2
+   },
+   "free_plane": 1,
+   "junior_element": [
+    1,
+    0
+   ],
+   "junior_age": 1,
+   "junior_twist_thirds": [
+    0,
+    1,
+    2
+   ],
+   "avatar_sector_label_basisC": "T(2,0)",
+   "avatar_candidates": [],
+   "n_avatar_candidates": 0,
+   "non_singlet_fields_at_class": [],
+   "n_fields_total": 0,
+   "modular_weight_beta": null,
+   "candidate_qX": {},
+   "FI_active": false,
+   "avatar_status": "NONE",
+   "avatar": null,
+   "avatar_reason": "sector T(2,0) is empty in MSSM61 in BOTH chiralities -- [C3]; the fixed line runs along the Wilson-line direction T^2_1",
+   "none_class": "no massless field at all"
+  },
+  {
+   "class_id": "line_par_T2_1|P=*,2,0|junior=(1,0)",
+   "kind": "line",
+   "family": "fixed_line_parallel_T2_1",
+   "lrss_divisor": "E_3 / E_4",
+   "lrss_topology": "F_0",
+   "locus_canonical": {
+    "P1": null,
+    "P2": 2,
+    "P3": 0
+   },
+   "free_plane": 1,
+   "junior_element": [
+    1,
+    0
+   ],
+   "junior_age": 1,
+   "junior_twist_thirds": [
+    0,
+    1,
+    2
+   ],
+   "avatar_sector_label_basisC": "T(2,0)",
+   "avatar_candidates": [],
+   "n_avatar_candidates": 0,
+   "non_singlet_fields_at_class": [],
+   "n_fields_total": 0,
+   "modular_weight_beta": null,
+   "candidate_qX": {},
+   "FI_active": false,
+   "avatar_status": "NONE",
+   "avatar": null,
+   "avatar_reason": "sector T(2,0) is empty in MSSM61 in BOTH chiralities -- [C3]; the fixed line runs along the Wilson-line direction T^2_1",
+   "none_class": "no massless field at all"
+  },
+  {
+   "class_id": "line_par_T2_1|P=*,2,1|junior=(1,0)",
+   "kind": "line",
+   "family": "fixed_line_parallel_T2_1",
+   "lrss_divisor": "E_3 / E_4",
+   "lrss_topology": "F_0",
+   "locus_canonical": {
+    "P1": null,
+    "P2": 2,
+    "P3": 1
+   },
+   "free_plane": 1,
+   "junior_element": [
+    1,
+    0
+   ],
+   "junior_age": 1,
+   "junior_twist_thirds": [
+    0,
+    1,
+    2
+   ],
+   "avatar_sector_label_basisC": "T(2,0)",
+   "avatar_candidates": [],
+   "n_avatar_candidates": 0,
+   "non_singlet_fields_at_class": [],
+   "n_fields_total": 0,
+   "modular_weight_beta": null,
+   "candidate_qX": {},
+   "FI_active": false,
+   "avatar_status": "NONE",
+   "avatar": null,
+   "avatar_reason": "sector T(2,0) is empty in MSSM61 in BOTH chiralities -- [C3]; the fixed line runs along the Wilson-line direction T^2_1",
+   "none_class": "no massless field at all"
+  },
+  {
+   "class_id": "line_par_T2_1|P=*,2,2|junior=(1,0)",
+   "kind": "line",
+   "family": "fixed_line_parallel_T2_1",
+   "lrss_divisor": "E_3 / E_4",
+   "lrss_topology": "F_0",
+   "locus_canonical": {
+    "P1": null,
+    "P2": 2,
+    "P3": 2
+   },
+   "free_plane": 1,
+   "junior_element": [
+    1,
+    0
+   ],
+   "junior_age": 1,
+   "junior_twist_thirds": [
+    0,
+    1,
+    2
+   ],
+   "avatar_sector_label_basisC": "T(2,0)",
+   "avatar_candidates": [],
+   "n_avatar_candidates": 0,
+   "non_singlet_fields_at_class": [],
+   "n_fields_total": 0,
+   "modular_weight_beta": null,
+   "candidate_qX": {},
+   "FI_active": false,
+   "avatar_status": "NONE",
+   "avatar": null,
+   "avatar_reason": "sector T(2,0) is empty in MSSM61 in BOTH chiralities -- [C3]; the fixed line runs along the Wilson-line direction T^2_1",
+   "none_class": "no massless field at all"
+  },
+  {
+   "class_id": "point|P=0,0,0|junior=(1,1)",
+   "kind": "point",
+   "family": "isolated_point",
+   "lrss_divisor": "E_5",
+   "lrss_topology": "Bl_5 F_0",
+   "locus_canonical": {
+    "P1": 0,
+    "P2": 0,
+    "P3": 0
+   },
+   "free_plane": null,
+   "junior_element": [
+    1,
+    1
+   ],
+   "junior_age": 1,
+   "junior_twist_thirds": [
+    1,
+    1,
+    1
+   ],
+   "avatar_sector_label_basisC": "T(2,2)",
+   "avatar_candidates": [
+    "F_196"
+   ],
+   "n_avatar_candidates": 1,
+   "non_singlet_fields_at_class": [
+    {
+     "field": "F_197",
+     "rep": "(1,1,3,1)"
+    }
+   ],
+   "n_fields_total": 2,
+   "modular_weight_beta": "(-2/3,-2/3,-2/3)",
+   "candidate_qX": {
+    "F_196": "8/3"
+   },
+   "FI_active": true,
+   "avatar_status": "UNIQUE",
+   "avatar": "F_196",
+   "avatar_reason": "sole non-abelian singlet at this (locus, junior sector)"
+  },
+  {
+   "class_id": "point|P=0,0,1|junior=(1,1)",
+   "kind": "point",
+   "family": "isolated_point",
+   "lrss_divisor": "E_5",
+   "lrss_topology": "Bl_5 F_0",
+   "locus_canonical": {
+    "P1": 0,
+    "P2": 0,
+    "P3": 1
+   },
+   "free_plane": null,
+   "junior_element": [
+    1,
+    1
+   ],
+   "junior_age": 1,
+   "junior_twist_thirds": [
+    1,
+    1,
+    1
+   ],
+   "avatar_sector_label_basisC": "T(2,2)",
+   "avatar_candidates": [
+    "F_238"
+   ],
+   "n_avatar_candidates": 1,
+   "non_singlet_fields_at_class": [
+    {
+     "field": "F_239",
+     "rep": "(1,1,3,1)"
+    }
+   ],
+   "n_fields_total": 2,
+   "modular_weight_beta": "(-2/3,-2/3,-2/3)",
+   "candidate_qX": {
+    "F_238": "8/3"
+   },
+   "FI_active": true,
+   "avatar_status": "UNIQUE",
+   "avatar": "F_238",
+   "avatar_reason": "sole non-abelian singlet at this (locus, junior sector)"
+  },
+  {
+   "class_id": "point|P=0,0,2|junior=(1,1)",
+   "kind": "point",
+   "family": "isolated_point",
+   "lrss_divisor": "E_5",
+   "lrss_topology": "Bl_5 F_0",
+   "locus_canonical": {
+    "P1": 0,
+    "P2": 0,
+    "P3": 2
+   },
+   "free_plane": null,
+   "junior_element": [
+    1,
+    1
+   ],
+   "junior_age": 1,
+   "junior_twist_thirds": [
+    1,
+    1,
+    1
+   ],
+   "avatar_sector_label_basisC": "T(2,2)",
+   "avatar_candidates": [
+    "F_217"
+   ],
+   "n_avatar_candidates": 1,
+   "non_singlet_fields_at_class": [
+    {
+     "field": "F_218",
+     "rep": "(1,1,3,1)"
+    }
+   ],
+   "n_fields_total": 2,
+   "modular_weight_beta": "(-2/3,-2/3,-2/3)",
+   "candidate_qX": {
+    "F_217": "8/3"
+   },
+   "FI_active": true,
+   "avatar_status": "UNIQUE",
+   "avatar": "F_217",
+   "avatar_reason": "sole non-abelian singlet at this (locus, junior sector)"
+  },
+  {
+   "class_id": "point|P=0,1,0|junior=(1,1)",
+   "kind": "point",
+   "family": "isolated_point",
+   "lrss_divisor": "E_5",
+   "lrss_topology": "Bl_5 F_0",
+   "locus_canonical": {
+    "P1": 0,
+    "P2": 1,
+    "P3": 0
+   },
+   "free_plane": null,
+   "junior_element": [
+    1,
+    1
+   ],
+   "junior_age": 1,
+   "junior_twist_thirds": [
+    1,
+    1,
+    1
+   ],
+   "avatar_sector_label_basisC": "T(2,2)",
+   "avatar_candidates": [
+    "F_200"
+   ],
+   "n_avatar_candidates": 1,
+   "non_singlet_fields_at_class": [
+    {
+     "field": "F_201",
+     "rep": "(1,1,3,1)"
+    }
+   ],
+   "n_fields_total": 2,
+   "modular_weight_beta": "(-2/3,-2/3,-2/3)",
+   "candidate_qX": {
+    "F_200": "8/3"
+   },
+   "FI_active": true,
+   "avatar_status": "UNIQUE",
+   "avatar": "F_200",
+   "avatar_reason": "sole non-abelian singlet at this (locus, junior sector)"
+  },
+  {
+   "class_id": "point|P=0,1,1|junior=(1,1)",
+   "kind": "point",
+   "family": "isolated_point",
+   "lrss_divisor": "E_5",
+   "lrss_topology": "Bl_5 F_0",
+   "locus_canonical": {
+    "P1": 0,
+    "P2": 1,
+    "P3": 1
+   },
+   "free_plane": null,
+   "junior_element": [
+    1,
+    1
+   ],
+   "junior_age": 1,
+   "junior_twist_thirds": [
+    1,
+    1,
+    1
+   ],
+   "avatar_sector_label_basisC": "T(2,2)",
+   "avatar_candidates": [
+    "F_242"
+   ],
+   "n_avatar_candidates": 1,
+   "non_singlet_fields_at_class": [
+    {
+     "field": "F_243",
+     "rep": "(1,1,3,1)"
+    }
+   ],
+   "n_fields_total": 2,
+   "modular_weight_beta": "(-2/3,-2/3,-2/3)",
+   "candidate_qX": {
+    "F_242": "8/3"
+   },
+   "FI_active": true,
+   "avatar_status": "UNIQUE",
+   "avatar": "F_242",
+   "avatar_reason": "sole non-abelian singlet at this (locus, junior sector)"
+  },
+  {
+   "class_id": "point|P=0,1,2|junior=(1,1)",
+   "kind": "point",
+   "family": "isolated_point",
+   "lrss_divisor": "E_5",
+   "lrss_topology": "Bl_5 F_0",
+   "locus_canonical": {
+    "P1": 0,
+    "P2": 1,
+    "P3": 2
+   },
+   "free_plane": null,
+   "junior_element": [
+    1,
+    1
+   ],
+   "junior_age": 1,
+   "junior_twist_thirds": [
+    1,
+    1,
+    1
+   ],
+   "avatar_sector_label_basisC": "T(2,2)",
+   "avatar_candidates": [
+    "F_221"
+   ],
+   "n_avatar_candidates": 1,
+   "non_singlet_fields_at_class": [
+    {
+     "field": "F_222",
+     "rep": "(1,1,3,1)"
+    }
+   ],
+   "n_fields_total": 2,
+   "modular_weight_beta": "(-2/3,-2/3,-2/3)",
+   "candidate_qX": {
+    "F_221": "8/3"
+   },
+   "FI_active": true,
+   "avatar_status": "UNIQUE",
+   "avatar": "F_221",
+   "avatar_reason": "sole non-abelian singlet at this (locus, junior sector)"
+  },
+  {
+   "class_id": "point|P=0,2,0|junior=(1,1)",
+   "kind": "point",
+   "family": "isolated_point",
+   "lrss_divisor": "E_5",
+   "lrss_topology": "Bl_5 F_0",
+   "locus_canonical": {
+    "P1": 0,
+    "P2": 2,
+    "P3": 0
+   },
+   "free_plane": null,
+   "junior_element": [
+    1,
+    1
+   ],
+   "junior_age": 1,
+   "junior_twist_thirds": [
+    1,
+    1,
+    1
+   ],
+   "avatar_sector_label_basisC": "T(2,2)",
+   "avatar_candidates": [
+    "F_198"
+   ],
+   "n_avatar_candidates": 1,
+   "non_singlet_fields_at_class": [
+    {
+     "field": "F_199",
+     "rep": "(1,1,3,1)"
+    }
+   ],
+   "n_fields_total": 2,
+   "modular_weight_beta": "(-2/3,-2/3,-2/3)",
+   "candidate_qX": {
+    "F_198": "8/3"
+   },
+   "FI_active": true,
+   "avatar_status": "UNIQUE",
+   "avatar": "F_198",
+   "avatar_reason": "sole non-abelian singlet at this (locus, junior sector)"
+  },
+  {
+   "class_id": "point|P=0,2,1|junior=(1,1)",
+   "kind": "point",
+   "family": "isolated_point",
+   "lrss_divisor": "E_5",
+   "lrss_topology": "Bl_5 F_0",
+   "locus_canonical": {
+    "P1": 0,
+    "P2": 2,
+    "P3": 1
+   },
+   "free_plane": null,
+   "junior_element": [
+    1,
+    1
+   ],
+   "junior_age": 1,
+   "junior_twist_thirds": [
+    1,
+    1,
+    1
+   ],
+   "avatar_sector_label_basisC": "T(2,2)",
+   "avatar_candidates": [
+    "F_240"
+   ],
+   "n_avatar_candidates": 1,
+   "non_singlet_fields_at_class": [
+    {
+     "field": "F_241",
+     "rep": "(1,1,3,1)"
+    }
+   ],
+   "n_fields_total": 2,
+   "modular_weight_beta": "(-2/3,-2/3,-2/3)",
+   "candidate_qX": {
+    "F_240": "8/3"
+   },
+   "FI_active": true,
+   "avatar_status": "UNIQUE",
+   "avatar": "F_240",
+   "avatar_reason": "sole non-abelian singlet at this (locus, junior sector)"
+  },
+  {
+   "class_id": "point|P=0,2,2|junior=(1,1)",
+   "kind": "point",
+   "family": "isolated_point",
+   "lrss_divisor": "E_5",
+   "lrss_topology": "Bl_5 F_0",
+   "locus_canonical": {
+    "P1": 0,
+    "P2": 2,
+    "P3": 2
+   },
+   "free_plane": null,
+   "junior_element": [
+    1,
+    1
+   ],
+   "junior_age": 1,
+   "junior_twist_thirds": [
+    1,
+    1,
+    1
+   ],
+   "avatar_sector_label_basisC": "T(2,2)",
+   "avatar_candidates": [
+    "F_219"
+   ],
+   "n_avatar_candidates": 1,
+   "non_singlet_fields_at_class": [
+    {
+     "field": "F_220",
+     "rep": "(1,1,3,1)"
+    }
+   ],
+   "n_fields_total": 2,
+   "modular_weight_beta": "(-2/3,-2/3,-2/3)",
+   "candidate_qX": {
+    "F_219": "8/3"
+   },
+   "FI_active": true,
+   "avatar_status": "UNIQUE",
+   "avatar": "F_219",
+   "avatar_reason": "sole non-abelian singlet at this (locus, junior sector)"
+  },
+  {
+   "class_id": "point|P=1,0,0|junior=(1,1)",
+   "kind": "point",
+   "family": "isolated_point",
+   "lrss_divisor": "E_5",
+   "lrss_topology": "Bl_5 F_0",
+   "locus_canonical": {
+    "P1": 1,
+    "P2": 0,
+    "P3": 0
+   },
+   "free_plane": null,
+   "junior_element": [
+    1,
+    1
+   ],
+   "junior_age": 1,
+   "junior_twist_thirds": [
+    1,
+    1,
+    1
+   ],
+   "avatar_sector_label_basisC": "T(2,2)",
+   "avatar_candidates": [
+    "F_209",
+    "F_210"
+   ],
+   "n_avatar_candidates": 2,
+   "non_singlet_fields_at_class": [
+    {
+     "field": "F_208",
+     "rep": "(-4,1,1,1)"
+    }
+   ],
+   "n_fields_total": 3,
+   "modular_weight_beta": "(-2/3,-2/3,-2/3)",
+   "candidate_qX": {
+    "F_209": "17/3",
+    "F_210": "-1/3"
+   },
+   "FI_active": true,
+   "avatar_status": "MULTI",
+   "avatar": null,
+   "avatar_reason": "2 non-abelian singlets share this class; which direction carries Im xi is U18"
+  },
+  {
+   "class_id": "point|P=1,0,1|junior=(1,1)",
+   "kind": "point",
+   "family": "isolated_point",
+   "lrss_divisor": "E_5",
+   "lrss_topology": "Bl_5 F_0",
+   "locus_canonical": {
+    "P1": 1,
+    "P2": 0,
+    "P3": 1
+   },
+   "free_plane": null,
+   "junior_element": [
+    1,
+    1
+   ],
+   "junior_age": 1,
+   "junior_twist_thirds": [
+    1,
+    1,
+    1
+   ],
+   "avatar_sector_label_basisC": "T(2,2)",
+   "avatar_candidates": [
+    "F_251",
+    "F_252"
+   ],
+   "n_avatar_candidates": 2,
+   "non_singlet_fields_at_class": [
+    {
+     "field": "F_250",
+     "rep": "(-4,1,1,1)"
+    }
+   ],
+   "n_fields_total": 3,
+   "modular_weight_beta": "(-2/3,-2/3,-2/3)",
+   "candidate_qX": {
+    "F_251": "17/3",
+    "F_252": "-1/3"
+   },
+   "FI_active": true,
+   "avatar_status": "MULTI",
+   "avatar": null,
+   "avatar_reason": "2 non-abelian singlets share this class; which direction carries Im xi is U18"
+  },
+  {
+   "class_id": "point|P=1,0,2|junior=(1,1)",
+   "kind": "point",
+   "family": "isolated_point",
+   "lrss_divisor": "E_5",
+   "lrss_topology": "Bl_5 F_0",
+   "locus_canonical": {
+    "P1": 1,
+    "P2": 0,
+    "P3": 2
+   },
+   "free_plane": null,
+   "junior_element": [
+    1,
+    1
+   ],
+   "junior_age": 1,
+   "junior_twist_thirds": [
+    1,
+    1,
+    1
+   ],
+   "avatar_sector_label_basisC": "T(2,2)",
+   "avatar_candidates": [
+    "F_230",
+    "F_231"
+   ],
+   "n_avatar_candidates": 2,
+   "non_singlet_fields_at_class": [
+    {
+     "field": "F_229",
+     "rep": "(-4,1,1,1)"
+    }
+   ],
+   "n_fields_total": 3,
+   "modular_weight_beta": "(-2/3,-2/3,-2/3)",
+   "candidate_qX": {
+    "F_230": "17/3",
+    "F_231": "-1/3"
+   },
+   "FI_active": true,
+   "avatar_status": "MULTI",
+   "avatar": null,
+   "avatar_reason": "2 non-abelian singlets share this class; which direction carries Im xi is U18"
+  },
+  {
+   "class_id": "point|P=1,1,0|junior=(1,1)",
+   "kind": "point",
+   "family": "isolated_point",
+   "lrss_divisor": "E_5",
+   "lrss_topology": "Bl_5 F_0",
+   "locus_canonical": {
+    "P1": 1,
+    "P2": 1,
+    "P3": 0
+   },
+   "free_plane": null,
+   "junior_element": [
+    1,
+    1
+   ],
+   "junior_age": 1,
+   "junior_twist_thirds": [
+    1,
+    1,
+    1
+   ],
+   "avatar_sector_label_basisC": "T(2,2)",
+   "avatar_candidates": [
+    "F_215",
+    "F_216"
+   ],
+   "n_avatar_candidates": 2,
+   "non_singlet_fields_at_class": [
+    {
+     "field": "F_214",
+     "rep": "(-4,1,1,1)"
+    }
+   ],
+   "n_fields_total": 3,
+   "modular_weight_beta": "(-2/3,-2/3,-2/3)",
+   "candidate_qX": {
+    "F_215": "17/3",
+    "F_216": "-1/3"
+   },
+   "FI_active": true,
+   "avatar_status": "MULTI",
+   "avatar": null,
+   "avatar_reason": "2 non-abelian singlets share this class; which direction carries Im xi is U18"
+  },
+  {
+   "class_id": "point|P=1,1,1|junior=(1,1)",
+   "kind": "point",
+   "family": "isolated_point",
+   "lrss_divisor": "E_5",
+   "lrss_topology": "Bl_5 F_0",
+   "locus_canonical": {
+    "P1": 1,
+    "P2": 1,
+    "P3": 1
+   },
+   "free_plane": null,
+   "junior_element": [
+    1,
+    1
+   ],
+   "junior_age": 1,
+   "junior_twist_thirds": [
+    1,
+    1,
+    1
+   ],
+   "avatar_sector_label_basisC": "T(2,2)",
+   "avatar_candidates": [
+    "F_257",
+    "F_258"
+   ],
+   "n_avatar_candidates": 2,
+   "non_singlet_fields_at_class": [
+    {
+     "field": "F_256",
+     "rep": "(-4,1,1,1)"
+    }
+   ],
+   "n_fields_total": 3,
+   "modular_weight_beta": "(-2/3,-2/3,-2/3)",
+   "candidate_qX": {
+    "F_257": "17/3",
+    "F_258": "-1/3"
+   },
+   "FI_active": true,
+   "avatar_status": "MULTI",
+   "avatar": null,
+   "avatar_reason": "2 non-abelian singlets share this class; which direction carries Im xi is U18"
+  },
+  {
+   "class_id": "point|P=1,1,2|junior=(1,1)",
+   "kind": "point",
+   "family": "isolated_point",
+   "lrss_divisor": "E_5",
+   "lrss_topology": "Bl_5 F_0",
+   "locus_canonical": {
+    "P1": 1,
+    "P2": 1,
+    "P3": 2
+   },
+   "free_plane": null,
+   "junior_element": [
+    1,
+    1
+   ],
+   "junior_age": 1,
+   "junior_twist_thirds": [
+    1,
+    1,
+    1
+   ],
+   "avatar_sector_label_basisC": "T(2,2)",
+   "avatar_candidates": [
+    "F_236",
+    "F_237"
+   ],
+   "n_avatar_candidates": 2,
+   "non_singlet_fields_at_class": [
+    {
+     "field": "F_235",
+     "rep": "(-4,1,1,1)"
+    }
+   ],
+   "n_fields_total": 3,
+   "modular_weight_beta": "(-2/3,-2/3,-2/3)",
+   "candidate_qX": {
+    "F_236": "17/3",
+    "F_237": "-1/3"
+   },
+   "FI_active": true,
+   "avatar_status": "MULTI",
+   "avatar": null,
+   "avatar_reason": "2 non-abelian singlets share this class; which direction carries Im xi is U18"
+  },
+  {
+   "class_id": "point|P=1,2,0|junior=(1,1)",
+   "kind": "point",
+   "family": "isolated_point",
+   "lrss_divisor": "E_5",
+   "lrss_topology": "Bl_5 F_0",
+   "locus_canonical": {
+    "P1": 1,
+    "P2": 2,
+    "P3": 0
+   },
+   "free_plane": null,
+   "junior_element": [
+    1,
+    1
+   ],
+   "junior_age": 1,
+   "junior_twist_thirds": [
+    1,
+    1,
+    1
+   ],
+   "avatar_sector_label_basisC": "T(2,2)",
+   "avatar_candidates": [
+    "F_212",
+    "F_213"
+   ],
+   "n_avatar_candidates": 2,
+   "non_singlet_fields_at_class": [
+    {
+     "field": "F_211",
+     "rep": "(-4,1,1,1)"
+    }
+   ],
+   "n_fields_total": 3,
+   "modular_weight_beta": "(-2/3,-2/3,-2/3)",
+   "candidate_qX": {
+    "F_212": "17/3",
+    "F_213": "-1/3"
+   },
+   "FI_active": true,
+   "avatar_status": "MULTI",
+   "avatar": null,
+   "avatar_reason": "2 non-abelian singlets share this class; which direction carries Im xi is U18"
+  },
+  {
+   "class_id": "point|P=1,2,1|junior=(1,1)",
+   "kind": "point",
+   "family": "isolated_point",
+   "lrss_divisor": "E_5",
+   "lrss_topology": "Bl_5 F_0",
+   "locus_canonical": {
+    "P1": 1,
+    "P2": 2,
+    "P3": 1
+   },
+   "free_plane": null,
+   "junior_element": [
+    1,
+    1
+   ],
+   "junior_age": 1,
+   "junior_twist_thirds": [
+    1,
+    1,
+    1
+   ],
+   "avatar_sector_label_basisC": "T(2,2)",
+   "avatar_candidates": [
+    "F_254",
+    "F_255"
+   ],
+   "n_avatar_candidates": 2,
+   "non_singlet_fields_at_class": [
+    {
+     "field": "F_253",
+     "rep": "(-4,1,1,1)"
+    }
+   ],
+   "n_fields_total": 3,
+   "modular_weight_beta": "(-2/3,-2/3,-2/3)",
+   "candidate_qX": {
+    "F_254": "17/3",
+    "F_255": "-1/3"
+   },
+   "FI_active": true,
+   "avatar_status": "MULTI",
+   "avatar": null,
+   "avatar_reason": "2 non-abelian singlets share this class; which direction carries Im xi is U18"
+  },
+  {
+   "class_id": "point|P=1,2,2|junior=(1,1)",
+   "kind": "point",
+   "family": "isolated_point",
+   "lrss_divisor": "E_5",
+   "lrss_topology": "Bl_5 F_0",
+   "locus_canonical": {
+    "P1": 1,
+    "P2": 2,
+    "P3": 2
+   },
+   "free_plane": null,
+   "junior_element": [
+    1,
+    1
+   ],
+   "junior_age": 1,
+   "junior_twist_thirds": [
+    1,
+    1,
+    1
+   ],
+   "avatar_sector_label_basisC": "T(2,2)",
+   "avatar_candidates": [
+    "F_233",
+    "F_234"
+   ],
+   "n_avatar_candidates": 2,
+   "non_singlet_fields_at_class": [
+    {
+     "field": "F_232",
+     "rep": "(-4,1,1,1)"
+    }
+   ],
+   "n_fields_total": 3,
+   "modular_weight_beta": "(-2/3,-2/3,-2/3)",
+   "candidate_qX": {
+    "F_233": "17/3",
+    "F_234": "-1/3"
+   },
+   "FI_active": true,
+   "avatar_status": "MULTI",
+   "avatar": null,
+   "avatar_reason": "2 non-abelian singlets share this class; which direction carries Im xi is U18"
+  },
+  {
+   "class_id": "point|P=2,0,0|junior=(1,1)",
+   "kind": "point",
+   "family": "isolated_point",
+   "lrss_divisor": "E_5",
+   "lrss_topology": "Bl_5 F_0",
+   "locus_canonical": {
+    "P1": 2,
+    "P2": 0,
+    "P3": 0
+   },
+   "free_plane": null,
+   "junior_element": [
+    1,
+    1
+   ],
+   "junior_age": 1,
+   "junior_twist_thirds": [
+    1,
+    1,
+    1
+   ],
+   "avatar_sector_label_basisC": "T(2,2)",
+   "avatar_candidates": [
+    "F_202"
+   ],
+   "n_avatar_candidates": 1,
+   "non_singlet_fields_at_class": [
+    {
+     "field": "F_203",
+     "rep": "(1,1,-3,1)"
+    }
+   ],
+   "n_fields_total": 2,
+   "modular_weight_beta": "(-2/3,-2/3,-2/3)",
+   "candidate_qX": {
+    "F_202": "2/3"
+   },
+   "FI_active": true,
+   "avatar_status": "UNIQUE",
+   "avatar": "F_202",
+   "avatar_reason": "sole non-abelian singlet at this (locus, junior sector)"
+  },
+  {
+   "class_id": "point|P=2,0,1|junior=(1,1)",
+   "kind": "point",
+   "family": "isolated_point",
+   "lrss_divisor": "E_5",
+   "lrss_topology": "Bl_5 F_0",
+   "locus_canonical": {
+    "P1": 2,
+    "P2": 0,
+    "P3": 1
+   },
+   "free_plane": null,
+   "junior_element": [
+    1,
+    1
+   ],
+   "junior_age": 1,
+   "junior_twist_thirds": [
+    1,
+    1,
+    1
+   ],
+   "avatar_sector_label_basisC": "T(2,2)",
+   "avatar_candidates": [
+    "F_244"
+   ],
+   "n_avatar_candidates": 1,
+   "non_singlet_fields_at_class": [
+    {
+     "field": "F_245",
+     "rep": "(1,1,-3,1)"
+    }
+   ],
+   "n_fields_total": 2,
+   "modular_weight_beta": "(-2/3,-2/3,-2/3)",
+   "candidate_qX": {
+    "F_244": "2/3"
+   },
+   "FI_active": true,
+   "avatar_status": "UNIQUE",
+   "avatar": "F_244",
+   "avatar_reason": "sole non-abelian singlet at this (locus, junior sector)"
+  },
+  {
+   "class_id": "point|P=2,0,2|junior=(1,1)",
+   "kind": "point",
+   "family": "isolated_point",
+   "lrss_divisor": "E_5",
+   "lrss_topology": "Bl_5 F_0",
+   "locus_canonical": {
+    "P1": 2,
+    "P2": 0,
+    "P3": 2
+   },
+   "free_plane": null,
+   "junior_element": [
+    1,
+    1
+   ],
+   "junior_age": 1,
+   "junior_twist_thirds": [
+    1,
+    1,
+    1
+   ],
+   "avatar_sector_label_basisC": "T(2,2)",
+   "avatar_candidates": [
+    "F_223"
+   ],
+   "n_avatar_candidates": 1,
+   "non_singlet_fields_at_class": [
+    {
+     "field": "F_224",
+     "rep": "(1,1,-3,1)"
+    }
+   ],
+   "n_fields_total": 2,
+   "modular_weight_beta": "(-2/3,-2/3,-2/3)",
+   "candidate_qX": {
+    "F_223": "2/3"
+   },
+   "FI_active": true,
+   "avatar_status": "UNIQUE",
+   "avatar": "F_223",
+   "avatar_reason": "sole non-abelian singlet at this (locus, junior sector)"
+  },
+  {
+   "class_id": "point|P=2,1,0|junior=(1,1)",
+   "kind": "point",
+   "family": "isolated_point",
+   "lrss_divisor": "E_5",
+   "lrss_topology": "Bl_5 F_0",
+   "locus_canonical": {
+    "P1": 2,
+    "P2": 1,
+    "P3": 0
+   },
+   "free_plane": null,
+   "junior_element": [
+    1,
+    1
+   ],
+   "junior_age": 1,
+   "junior_twist_thirds": [
+    1,
+    1,
+    1
+   ],
+   "avatar_sector_label_basisC": "T(2,2)",
+   "avatar_candidates": [
+    "F_206"
+   ],
+   "n_avatar_candidates": 1,
+   "non_singlet_fields_at_class": [
+    {
+     "field": "F_207",
+     "rep": "(1,1,-3,1)"
+    }
+   ],
+   "n_fields_total": 2,
+   "modular_weight_beta": "(-2/3,-2/3,-2/3)",
+   "candidate_qX": {
+    "F_206": "2/3"
+   },
+   "FI_active": true,
+   "avatar_status": "UNIQUE",
+   "avatar": "F_206",
+   "avatar_reason": "sole non-abelian singlet at this (locus, junior sector)"
+  },
+  {
+   "class_id": "point|P=2,1,1|junior=(1,1)",
+   "kind": "point",
+   "family": "isolated_point",
+   "lrss_divisor": "E_5",
+   "lrss_topology": "Bl_5 F_0",
+   "locus_canonical": {
+    "P1": 2,
+    "P2": 1,
+    "P3": 1
+   },
+   "free_plane": null,
+   "junior_element": [
+    1,
+    1
+   ],
+   "junior_age": 1,
+   "junior_twist_thirds": [
+    1,
+    1,
+    1
+   ],
+   "avatar_sector_label_basisC": "T(2,2)",
+   "avatar_candidates": [
+    "F_248"
+   ],
+   "n_avatar_candidates": 1,
+   "non_singlet_fields_at_class": [
+    {
+     "field": "F_249",
+     "rep": "(1,1,-3,1)"
+    }
+   ],
+   "n_fields_total": 2,
+   "modular_weight_beta": "(-2/3,-2/3,-2/3)",
+   "candidate_qX": {
+    "F_248": "2/3"
+   },
+   "FI_active": true,
+   "avatar_status": "UNIQUE",
+   "avatar": "F_248",
+   "avatar_reason": "sole non-abelian singlet at this (locus, junior sector)"
+  },
+  {
+   "class_id": "point|P=2,1,2|junior=(1,1)",
+   "kind": "point",
+   "family": "isolated_point",
+   "lrss_divisor": "E_5",
+   "lrss_topology": "Bl_5 F_0",
+   "locus_canonical": {
+    "P1": 2,
+    "P2": 1,
+    "P3": 2
+   },
+   "free_plane": null,
+   "junior_element": [
+    1,
+    1
+   ],
+   "junior_age": 1,
+   "junior_twist_thirds": [
+    1,
+    1,
+    1
+   ],
+   "avatar_sector_label_basisC": "T(2,2)",
+   "avatar_candidates": [
+    "F_227"
+   ],
+   "n_avatar_candidates": 1,
+   "non_singlet_fields_at_class": [
+    {
+     "field": "F_228",
+     "rep": "(1,1,-3,1)"
+    }
+   ],
+   "n_fields_total": 2,
+   "modular_weight_beta": "(-2/3,-2/3,-2/3)",
+   "candidate_qX": {
+    "F_227": "2/3"
+   },
+   "FI_active": true,
+   "avatar_status": "UNIQUE",
+   "avatar": "F_227",
+   "avatar_reason": "sole non-abelian singlet at this (locus, junior sector)"
+  },
+  {
+   "class_id": "point|P=2,2,0|junior=(1,1)",
+   "kind": "point",
+   "family": "isolated_point",
+   "lrss_divisor": "E_5",
+   "lrss_topology": "Bl_5 F_0",
+   "locus_canonical": {
+    "P1": 2,
+    "P2": 2,
+    "P3": 0
+   },
+   "free_plane": null,
+   "junior_element": [
+    1,
+    1
+   ],
+   "junior_age": 1,
+   "junior_twist_thirds": [
+    1,
+    1,
+    1
+   ],
+   "avatar_sector_label_basisC": "T(2,2)",
+   "avatar_candidates": [
+    "F_204"
+   ],
+   "n_avatar_candidates": 1,
+   "non_singlet_fields_at_class": [
+    {
+     "field": "F_205",
+     "rep": "(1,1,-3,1)"
+    }
+   ],
+   "n_fields_total": 2,
+   "modular_weight_beta": "(-2/3,-2/3,-2/3)",
+   "candidate_qX": {
+    "F_204": "2/3"
+   },
+   "FI_active": true,
+   "avatar_status": "UNIQUE",
+   "avatar": "F_204",
+   "avatar_reason": "sole non-abelian singlet at this (locus, junior sector)"
+  },
+  {
+   "class_id": "point|P=2,2,1|junior=(1,1)",
+   "kind": "point",
+   "family": "isolated_point",
+   "lrss_divisor": "E_5",
+   "lrss_topology": "Bl_5 F_0",
+   "locus_canonical": {
+    "P1": 2,
+    "P2": 2,
+    "P3": 1
+   },
+   "free_plane": null,
+   "junior_element": [
+    1,
+    1
+   ],
+   "junior_age": 1,
+   "junior_twist_thirds": [
+    1,
+    1,
+    1
+   ],
+   "avatar_sector_label_basisC": "T(2,2)",
+   "avatar_candidates": [
+    "F_246"
+   ],
+   "n_avatar_candidates": 1,
+   "non_singlet_fields_at_class": [
+    {
+     "field": "F_247",
+     "rep": "(1,1,-3,1)"
+    }
+   ],
+   "n_fields_total": 2,
+   "modular_weight_beta": "(-2/3,-2/3,-2/3)",
+   "candidate_qX": {
+    "F_246": "2/3"
+   },
+   "FI_active": true,
+   "avatar_status": "UNIQUE",
+   "avatar": "F_246",
+   "avatar_reason": "sole non-abelian singlet at this (locus, junior sector)"
+  },
+  {
+   "class_id": "point|P=2,2,2|junior=(1,1)",
+   "kind": "point",
+   "family": "isolated_point",
+   "lrss_divisor": "E_5",
+   "lrss_topology": "Bl_5 F_0",
+   "locus_canonical": {
+    "P1": 2,
+    "P2": 2,
+    "P3": 2
+   },
+   "free_plane": null,
+   "junior_element": [
+    1,
+    1
+   ],
+   "junior_age": 1,
+   "junior_twist_thirds": [
+    1,
+    1,
+    1
+   ],
+   "avatar_sector_label_basisC": "T(2,2)",
+   "avatar_candidates": [
+    "F_225"
+   ],
+   "n_avatar_candidates": 1,
+   "non_singlet_fields_at_class": [
+    {
+     "field": "F_226",
+     "rep": "(1,1,-3,1)"
+    }
+   ],
+   "n_fields_total": 2,
+   "modular_weight_beta": "(-2/3,-2/3,-2/3)",
+   "candidate_qX": {
+    "F_225": "2/3"
+   },
+   "FI_active": true,
+   "avatar_status": "UNIQUE",
+   "avatar": "F_225",
+   "avatar_reason": "sole non-abelian singlet at this (locus, junior sector)"
+  },
+  {
+   "class_id": "line_par_T2_3|P=0,0,*|junior=(1,2)",
+   "kind": "line",
+   "family": "fixed_line_parallel_T2_3",
+   "lrss_divisor": "E_6 / E_7",
+   "lrss_topology": "F_0",
+   "locus_canonical": {
+    "P1": 0,
+    "P2": 0,
+    "P3": null
+   },
+   "free_plane": 3,
+   "junior_element": [
+    1,
+    2
+   ],
+   "junior_age": 1,
+   "junior_twist_thirds": [
+    2,
+    1,
+    0
+   ],
+   "avatar_sector_label_basisC": "T(2,1)",
+   "avatar_candidates": [
+    "F_154",
+    "F_155",
+    "F_156"
+   ],
+   "n_avatar_candidates": 3,
+   "non_singlet_fields_at_class": [
+    {
+     "field": "F_151",
+     "rep": "(1,3,1,1)"
+    },
+    {
+     "field": "F_152",
+     "rep": "(1,1,1,2)"
+    },
+    {
+     "field": "F_153",
+     "rep": "(1,1,1,2)"
+    }
+   ],
+   "n_fields_total": 6,
+   "modular_weight_beta": "(-1/3,-2/3,-1)",
+   "candidate_qX": {
+    "F_154": "-4/3",
+    "F_155": "5/3",
+    "F_156": "2/3"
+   },
+   "FI_active": true,
+   "avatar_status": "MULTI",
+   "avatar": null,
+   "avatar_reason": "3 non-abelian singlets share this class; which direction carries Im xi is U18"
+  },
+  {
+   "class_id": "line_par_T2_3|P=0,1,*|junior=(1,2)",
+   "kind": "line",
+   "family": "fixed_line_parallel_T2_3",
+   "lrss_divisor": "E_6 / E_7",
+   "lrss_topology": "F_0",
+   "locus_canonical": {
+    "P1": 0,
+    "P2": 1,
+    "P3": null
+   },
+   "free_plane": 3,
+   "junior_element": [
+    1,
+    2
+   ],
+   "junior_age": 1,
+   "junior_twist_thirds": [
+    2,
+    1,
+    0
+   ],
+   "avatar_sector_label_basisC": "T(2,1)",
+   "avatar_candidates": [
+    "F_184",
+    "F_185",
+    "F_186"
+   ],
+   "n_avatar_candidates": 3,
+   "non_singlet_fields_at_class": [
+    {
+     "field": "F_181",
+     "rep": "(1,3,1,1)"
+    },
+    {
+     "field": "F_182",
+     "rep": "(1,1,1,2)"
+    },
+    {
+     "field": "F_183",
+     "rep": "(1,1,1,2)"
+    }
+   ],
+   "n_fields_total": 6,
+   "modular_weight_beta": "(-1/3,-2/3,-1)",
+   "candidate_qX": {
+    "F_184": "-4/3",
+    "F_185": "5/3",
+    "F_186": "2/3"
+   },
+   "FI_active": true,
+   "avatar_status": "MULTI",
+   "avatar": null,
+   "avatar_reason": "3 non-abelian singlets share this class; which direction carries Im xi is U18"
+  },
+  {
+   "class_id": "line_par_T2_3|P=0,2,*|junior=(1,2)",
+   "kind": "line",
+   "family": "fixed_line_parallel_T2_3",
+   "lrss_divisor": "E_6 / E_7",
+   "lrss_topology": "F_0",
+   "locus_canonical": {
+    "P1": 0,
+    "P2": 2,
+    "P3": null
+   },
+   "free_plane": 3,
+   "junior_element": [
+    1,
+    2
+   ],
+   "junior_age": 1,
+   "junior_twist_thirds": [
+    2,
+    1,
+    0
+   ],
+   "avatar_sector_label_basisC": "T(2,1)",
+   "avatar_candidates": [
+    "F_169",
+    "F_170",
+    "F_171"
+   ],
+   "n_avatar_candidates": 3,
+   "non_singlet_fields_at_class": [
+    {
+     "field": "F_166",
+     "rep": "(1,3,1,1)"
+    },
+    {
+     "field": "F_167",
+     "rep": "(1,1,1,2)"
+    },
+    {
+     "field": "F_168",
+     "rep": "(1,1,1,2)"
+    }
+   ],
+   "n_fields_total": 6,
+   "modular_weight_beta": "(-1/3,-2/3,-1)",
+   "candidate_qX": {
+    "F_169": "-4/3",
+    "F_170": "5/3",
+    "F_171": "2/3"
+   },
+   "FI_active": true,
+   "avatar_status": "MULTI",
+   "avatar": null,
+   "avatar_reason": "3 non-abelian singlets share this class; which direction carries Im xi is U18"
+  },
+  {
+   "class_id": "line_par_T2_3|P=1,0,*|junior=(1,2)",
+   "kind": "line",
+   "family": "fixed_line_parallel_T2_3",
+   "lrss_divisor": "E_6 / E_7",
+   "lrss_topology": "F_0",
+   "locus_canonical": {
+    "P1": 1,
+    "P2": 0,
+    "P3": null
+   },
+   "free_plane": 3,
+   "junior_element": [
+    1,
+    2
+   ],
+   "junior_age": 1,
+   "junior_twist_thirds": [
+    2,
+    1,
+    0
+   ],
+   "avatar_sector_label_basisC": "T(2,1)",
+   "avatar_candidates": [
+    "F_158",
+    "F_160",
+    "F_161"
+   ],
+   "n_avatar_candidates": 3,
+   "non_singlet_fields_at_class": [
+    {
+     "field": "F_157",
+     "rep": "(1,1,3,2)"
+    },
+    {
+     "field": "F_159",
+     "rep": "(1,1,-3,1)"
+    }
+   ],
+   "n_fields_total": 5,
+   "modular_weight_beta": "(-1/3,-2/3,-1)",
+   "candidate_qX": {
+    "F_158": "8/3",
+    "F_160": "5/3",
+    "F_161": "5/3"
+   },
+   "FI_active": true,
+   "avatar_status": "MULTI",
+   "avatar": null,
+   "avatar_reason": "3 non-abelian singlets share this class; which direction carries Im xi is U18"
+  },
+  {
+   "class_id": "line_par_T2_3|P=1,1,*|junior=(1,2)",
+   "kind": "line",
+   "family": "fixed_line_parallel_T2_3",
+   "lrss_divisor": "E_6 / E_7",
+   "lrss_topology": "F_0",
+   "locus_canonical": {
+    "P1": 1,
+    "P2": 1,
+    "P3": null
+   },
+   "free_plane": 3,
+   "junior_element": [
+    1,
+    2
+   ],
+   "junior_age": 1,
+   "junior_twist_thirds": [
+    2,
+    1,
+    0
+   ],
+   "avatar_sector_label_basisC": "T(2,1)",
+   "avatar_candidates": [
+    "F_188",
+    "F_190",
+    "F_191"
+   ],
+   "n_avatar_candidates": 3,
+   "non_singlet_fields_at_class": [
+    {
+     "field": "F_187",
+     "rep": "(1,1,3,2)"
+    },
+    {
+     "field": "F_189",
+     "rep": "(1,1,-3,1)"
+    }
+   ],
+   "n_fields_total": 5,
+   "modular_weight_beta": "(-1/3,-2/3,-1)",
+   "candidate_qX": {
+    "F_188": "8/3",
+    "F_190": "5/3",
+    "F_191": "5/3"
+   },
+   "FI_active": true,
+   "avatar_status": "MULTI",
+   "avatar": null,
+   "avatar_reason": "3 non-abelian singlets share this class; which direction carries Im xi is U18"
+  },
+  {
+   "class_id": "line_par_T2_3|P=1,2,*|junior=(1,2)",
+   "kind": "line",
+   "family": "fixed_line_parallel_T2_3",
+   "lrss_divisor": "E_6 / E_7",
+   "lrss_topology": "F_0",
+   "locus_canonical": {
+    "P1": 1,
+    "P2": 2,
+    "P3": null
+   },
+   "free_plane": 3,
+   "junior_element": [
+    1,
+    2
+   ],
+   "junior_age": 1,
+   "junior_twist_thirds": [
+    2,
+    1,
+    0
+   ],
+   "avatar_sector_label_basisC": "T(2,1)",
+   "avatar_candidates": [
+    "F_173",
+    "F_175",
+    "F_176"
+   ],
+   "n_avatar_candidates": 3,
+   "non_singlet_fields_at_class": [
+    {
+     "field": "F_172",
+     "rep": "(1,1,3,2)"
+    },
+    {
+     "field": "F_174",
+     "rep": "(1,1,-3,1)"
+    }
+   ],
+   "n_fields_total": 5,
+   "modular_weight_beta": "(-1/3,-2/3,-1)",
+   "candidate_qX": {
+    "F_173": "8/3",
+    "F_175": "5/3",
+    "F_176": "5/3"
+   },
+   "FI_active": true,
+   "avatar_status": "MULTI",
+   "avatar": null,
+   "avatar_reason": "3 non-abelian singlets share this class; which direction carries Im xi is U18"
+  },
+  {
+   "class_id": "line_par_T2_3|P=2,0,*|junior=(1,2)",
+   "kind": "line",
+   "family": "fixed_line_parallel_T2_3",
+   "lrss_divisor": "E_6 / E_7",
+   "lrss_topology": "F_0",
+   "locus_canonical": {
+    "P1": 2,
+    "P2": 0,
+    "P3": null
+   },
+   "free_plane": 3,
+   "junior_element": [
+    1,
+    2
+   ],
+   "junior_age": 1,
+   "junior_twist_thirds": [
+    2,
+    1,
+    0
+   ],
+   "avatar_sector_label_basisC": "T(2,1)",
+   "avatar_candidates": [
+    "F_164",
+    "F_165"
+   ],
+   "n_avatar_candidates": 2,
+   "non_singlet_fields_at_class": [
+    {
+     "field": "F_162",
+     "rep": "(1,-3,1,1)"
+    },
+    {
+     "field": "F_163",
+     "rep": "(1,1,1,2)"
+    }
+   ],
+   "n_fields_total": 4,
+   "modular_weight_beta": "(-1/3,-2/3,-1)",
+   "candidate_qX": {
+    "F_164": "-1/3",
+    "F_165": "-10/3"
+   },
+   "FI_active": true,
+   "avatar_status": "MULTI",
+   "avatar": null,
+   "avatar_reason": "2 non-abelian singlets share this class; which direction carries Im xi is U18"
+  },
+  {
+   "class_id": "line_par_T2_3|P=2,1,*|junior=(1,2)",
+   "kind": "line",
+   "family": "fixed_line_parallel_T2_3",
+   "lrss_divisor": "E_6 / E_7",
+   "lrss_topology": "F_0",
+   "locus_canonical": {
+    "P1": 2,
+    "P2": 1,
+    "P3": null
+   },
+   "free_plane": 3,
+   "junior_element": [
+    1,
+    2
+   ],
+   "junior_age": 1,
+   "junior_twist_thirds": [
+    2,
+    1,
+    0
+   ],
+   "avatar_sector_label_basisC": "T(2,1)",
+   "avatar_candidates": [
+    "F_194",
+    "F_195"
+   ],
+   "n_avatar_candidates": 2,
+   "non_singlet_fields_at_class": [
+    {
+     "field": "F_192",
+     "rep": "(1,-3,1,1)"
+    },
+    {
+     "field": "F_193",
+     "rep": "(1,1,1,2)"
+    }
+   ],
+   "n_fields_total": 4,
+   "modular_weight_beta": "(-1/3,-2/3,-1)",
+   "candidate_qX": {
+    "F_194": "-1/3",
+    "F_195": "-10/3"
+   },
+   "FI_active": true,
+   "avatar_status": "MULTI",
+   "avatar": null,
+   "avatar_reason": "2 non-abelian singlets share this class; which direction carries Im xi is U18"
+  },
+  {
+   "class_id": "line_par_T2_3|P=2,2,*|junior=(1,2)",
+   "kind": "line",
+   "family": "fixed_line_parallel_T2_3",
+   "lrss_divisor": "E_6 / E_7",
+   "lrss_topology": "F_0",
+   "locus_canonical": {
+    "P1": 2,
+    "P2": 2,
+    "P3": null
+   },
+   "free_plane": 3,
+   "junior_element": [
+    1,
+    2
+   ],
+   "junior_age": 1,
+   "junior_twist_thirds": [
+    2,
+    1,
+    0
+   ],
+   "avatar_sector_label_basisC": "T(2,1)",
+   "avatar_candidates": [
+    "F_179",
+    "F_180"
+   ],
+   "n_avatar_candidates": 2,
+   "non_singlet_fields_at_class": [
+    {
+     "field": "F_177",
+     "rep": "(1,-3,1,1)"
+    },
+    {
+     "field": "F_178",
+     "rep": "(1,1,1,2)"
+    }
+   ],
+   "n_fields_total": 4,
+   "modular_weight_beta": "(-1/3,-2/3,-1)",
+   "candidate_qX": {
+    "F_179": "-1/3",
+    "F_180": "-10/3"
+   },
+   "FI_active": true,
+   "avatar_status": "MULTI",
+   "avatar": null,
+   "avatar_reason": "2 non-abelian singlets share this class; which direction carries Im xi is U18"
+  },
+  {
+   "class_id": "line_par_T2_1|P=*,0,0|junior=(2,0)",
+   "kind": "line",
+   "family": "fixed_line_parallel_T2_1",
+   "lrss_divisor": "E_3 / E_4",
+   "lrss_topology": "F_0",
+   "locus_canonical": {
+    "P1": null,
+    "P2": 0,
+    "P3": 0
+   },
+   "free_plane": 1,
+   "junior_element": [
+    2,
+    0
+   ],
+   "junior_age": 1,
+   "junior_twist_thirds": [
+    0,
+    2,
+    1
+   ],
+   "avatar_sector_label_basisC": "T(1,0)",
+   "avatar_candidates": [],
+   "n_avatar_candidates": 0,
+   "non_singlet_fields_at_class": [],
+   "n_fields_total": 0,
+   "modular_weight_beta": null,
+   "candidate_qX": {},
+   "FI_active": false,
+   "avatar_status": "NONE",
+   "avatar": null,
+   "avatar_reason": "sector T(1,0) is empty in MSSM61 in BOTH chiralities -- [C3]; the fixed line runs along the Wilson-line direction T^2_1",
+   "none_class": "no massless field at all"
+  },
+  {
+   "class_id": "line_par_T2_1|P=*,0,1|junior=(2,0)",
+   "kind": "line",
+   "family": "fixed_line_parallel_T2_1",
+   "lrss_divisor": "E_3 / E_4",
+   "lrss_topology": "F_0",
+   "locus_canonical": {
+    "P1": null,
+    "P2": 0,
+    "P3": 1
+   },
+   "free_plane": 1,
+   "junior_element": [
+    2,
+    0
+   ],
+   "junior_age": 1,
+   "junior_twist_thirds": [
+    0,
+    2,
+    1
+   ],
+   "avatar_sector_label_basisC": "T(1,0)",
+   "avatar_candidates": [],
+   "n_avatar_candidates": 0,
+   "non_singlet_fields_at_class": [],
+   "n_fields_total": 0,
+   "modular_weight_beta": null,
+   "candidate_qX": {},
+   "FI_active": false,
+   "avatar_status": "NONE",
+   "avatar": null,
+   "avatar_reason": "sector T(1,0) is empty in MSSM61 in BOTH chiralities -- [C3]; the fixed line runs along the Wilson-line direction T^2_1",
+   "none_class": "no massless field at all"
+  },
+  {
+   "class_id": "line_par_T2_1|P=*,0,2|junior=(2,0)",
+   "kind": "line",
+   "family": "fixed_line_parallel_T2_1",
+   "lrss_divisor": "E_3 / E_4",
+   "lrss_topology": "F_0",
+   "locus_canonical": {
+    "P1": null,
+    "P2": 0,
+    "P3": 2
+   },
+   "free_plane": 1,
+   "junior_element": [
+    2,
+    0
+   ],
+   "junior_age": 1,
+   "junior_twist_thirds": [
+    0,
+    2,
+    1
+   ],
+   "avatar_sector_label_basisC": "T(1,0)",
+   "avatar_candidates": [],
+   "n_avatar_candidates": 0,
+   "non_singlet_fields_at_class": [],
+   "n_fields_total": 0,
+   "modular_weight_beta": null,
+   "candidate_qX": {},
+   "FI_active": false,
+   "avatar_status": "NONE",
+   "avatar": null,
+   "avatar_reason": "sector T(1,0) is empty in MSSM61 in BOTH chiralities -- [C3]; the fixed line runs along the Wilson-line direction T^2_1",
+   "none_class": "no massless field at all"
+  },
+  {
+   "class_id": "line_par_T2_1|P=*,1,0|junior=(2,0)",
+   "kind": "line",
+   "family": "fixed_line_parallel_T2_1",
+   "lrss_divisor": "E_3 / E_4",
+   "lrss_topology": "F_0",
+   "locus_canonical": {
+    "P1": null,
+    "P2": 1,
+    "P3": 0
+   },
+   "free_plane": 1,
+   "junior_element": [
+    2,
+    0
+   ],
+   "junior_age": 1,
+   "junior_twist_thirds": [
+    0,
+    2,
+    1
+   ],
+   "avatar_sector_label_basisC": "T(1,0)",
+   "avatar_candidates": [],
+   "n_avatar_candidates": 0,
+   "non_singlet_fields_at_class": [],
+   "n_fields_total": 0,
+   "modular_weight_beta": null,
+   "candidate_qX": {},
+   "FI_active": false,
+   "avatar_status": "NONE",
+   "avatar": null,
+   "avatar_reason": "sector T(1,0) is empty in MSSM61 in BOTH chiralities -- [C3]; the fixed line runs along the Wilson-line direction T^2_1",
+   "none_class": "no massless field at all"
+  },
+  {
+   "class_id": "line_par_T2_1|P=*,1,1|junior=(2,0)",
+   "kind": "line",
+   "family": "fixed_line_parallel_T2_1",
+   "lrss_divisor": "E_3 / E_4",
+   "lrss_topology": "F_0",
+   "locus_canonical": {
+    "P1": null,
+    "P2": 1,
+    "P3": 1
+   },
+   "free_plane": 1,
+   "junior_element": [
+    2,
+    0
+   ],
+   "junior_age": 1,
+   "junior_twist_thirds": [
+    0,
+    2,
+    1
+   ],
+   "avatar_sector_label_basisC": "T(1,0)",
+   "avatar_candidates": [],
+   "n_avatar_candidates": 0,
+   "non_singlet_fields_at_class": [],
+   "n_fields_total": 0,
+   "modular_weight_beta": null,
+   "candidate_qX": {},
+   "FI_active": false,
+   "avatar_status": "NONE",
+   "avatar": null,
+   "avatar_reason": "sector T(1,0) is empty in MSSM61 in BOTH chiralities -- [C3]; the fixed line runs along the Wilson-line direction T^2_1",
+   "none_class": "no massless field at all"
+  },
+  {
+   "class_id": "line_par_T2_1|P=*,1,2|junior=(2,0)",
+   "kind": "line",
+   "family": "fixed_line_parallel_T2_1",
+   "lrss_divisor": "E_3 / E_4",
+   "lrss_topology": "F_0",
+   "locus_canonical": {
+    "P1": null,
+    "P2": 1,
+    "P3": 2
+   },
+   "free_plane": 1,
+   "junior_element": [
+    2,
+    0
+   ],
+   "junior_age": 1,
+   "junior_twist_thirds": [
+    0,
+    2,
+    1
+   ],
+   "avatar_sector_label_basisC": "T(1,0)",
+   "avatar_candidates": [],
+   "n_avatar_candidates": 0,
+   "non_singlet_fields_at_class": [],
+   "n_fields_total": 0,
+   "modular_weight_beta": null,
+   "candidate_qX": {},
+   "FI_active": false,
+   "avatar_status": "NONE",
+   "avatar": null,
+   "avatar_reason": "sector T(1,0) is empty in MSSM61 in BOTH chiralities -- [C3]; the fixed line runs along the Wilson-line direction T^2_1",
+   "none_class": "no massless field at all"
+  },
+  {
+   "class_id": "line_par_T2_1|P=*,2,0|junior=(2,0)",
+   "kind": "line",
+   "family": "fixed_line_parallel_T2_1",
+   "lrss_divisor": "E_3 / E_4",
+   "lrss_topology": "F_0",
+   "locus_canonical": {
+    "P1": null,
+    "P2": 2,
+    "P3": 0
+   },
+   "free_plane": 1,
+   "junior_element": [
+    2,
+    0
+   ],
+   "junior_age": 1,
+   "junior_twist_thirds": [
+    0,
+    2,
+    1
+   ],
+   "avatar_sector_label_basisC": "T(1,0)",
+   "avatar_candidates": [],
+   "n_avatar_candidates": 0,
+   "non_singlet_fields_at_class": [],
+   "n_fields_total": 0,
+   "modular_weight_beta": null,
+   "candidate_qX": {},
+   "FI_active": false,
+   "avatar_status": "NONE",
+   "avatar": null,
+   "avatar_reason": "sector T(1,0) is empty in MSSM61 in BOTH chiralities -- [C3]; the fixed line runs along the Wilson-line direction T^2_1",
+   "none_class": "no massless field at all"
+  },
+  {
+   "class_id": "line_par_T2_1|P=*,2,1|junior=(2,0)",
+   "kind": "line",
+   "family": "fixed_line_parallel_T2_1",
+   "lrss_divisor": "E_3 / E_4",
+   "lrss_topology": "F_0",
+   "locus_canonical": {
+    "P1": null,
+    "P2": 2,
+    "P3": 1
+   },
+   "free_plane": 1,
+   "junior_element": [
+    2,
+    0
+   ],
+   "junior_age": 1,
+   "junior_twist_thirds": [
+    0,
+    2,
+    1
+   ],
+   "avatar_sector_label_basisC": "T(1,0)",
+   "avatar_candidates": [],
+   "n_avatar_candidates": 0,
+   "non_singlet_fields_at_class": [],
+   "n_fields_total": 0,
+   "modular_weight_beta": null,
+   "candidate_qX": {},
+   "FI_active": false,
+   "avatar_status": "NONE",
+   "avatar": null,
+   "avatar_reason": "sector T(1,0) is empty in MSSM61 in BOTH chiralities -- [C3]; the fixed line runs along the Wilson-line direction T^2_1",
+   "none_class": "no massless field at all"
+  },
+  {
+   "class_id": "line_par_T2_1|P=*,2,2|junior=(2,0)",
+   "kind": "line",
+   "family": "fixed_line_parallel_T2_1",
+   "lrss_divisor": "E_3 / E_4",
+   "lrss_topology": "F_0",
+   "locus_canonical": {
+    "P1": null,
+    "P2": 2,
+    "P3": 2
+   },
+   "free_plane": 1,
+   "junior_element": [
+    2,
+    0
+   ],
+   "junior_age": 1,
+   "junior_twist_thirds": [
+    0,
+    2,
+    1
+   ],
+   "avatar_sector_label_basisC": "T(1,0)",
+   "avatar_candidates": [],
+   "n_avatar_candidates": 0,
+   "non_singlet_fields_at_class": [],
+   "n_fields_total": 0,
+   "modular_weight_beta": null,
+   "candidate_qX": {},
+   "FI_active": false,
+   "avatar_status": "NONE",
+   "avatar": null,
+   "avatar_reason": "sector T(1,0) is empty in MSSM61 in BOTH chiralities -- [C3]; the fixed line runs along the Wilson-line direction T^2_1",
+   "none_class": "no massless field at all"
+  },
+  {
+   "class_id": "line_par_T2_3|P=0,0,*|junior=(2,1)",
+   "kind": "line",
+   "family": "fixed_line_parallel_T2_3",
+   "lrss_divisor": "E_6 / E_7",
+   "lrss_topology": "F_0",
+   "locus_canonical": {
+    "P1": 0,
+    "P2": 0,
+    "P3": null
+   },
+   "free_plane": 3,
+   "junior_element": [
+    2,
+    1
+   ],
+   "junior_age": 1,
+   "junior_twist_thirds": [
+    1,
+    2,
+    0
+   ],
+   "avatar_sector_label_basisC": "T(1,2)",
+   "avatar_candidates": [
+    "F_98",
+    "F_101"
+   ],
+   "n_avatar_candidates": 2,
+   "non_singlet_fields_at_class": [
+    {
+     "field": "F_97",
+     "rep": "(4,1,1,1)"
+    },
+    {
+     "field": "F_99",
+     "rep": "(1,1,3,1)"
+    },
+    {
+     "field": "F_100",
+     "rep": "(-4,1,1,1)"
+    }
+   ],
+   "n_fields_total": 5,
+   "modular_weight_beta": "(-2/3,-1/3,-1)",
+   "candidate_qX": {
+    "F_98": "7/3",
+    "F_101": "-2/3"
+   },
+   "FI_active": true,
+   "avatar_status": "MULTI",
+   "avatar": null,
+   "avatar_reason": "2 non-abelian singlets share this class; which direction carries Im xi is U18"
+  },
+  {
+   "class_id": "line_par_T2_3|P=0,1,*|junior=(2,1)",
+   "kind": "line",
+   "family": "fixed_line_parallel_T2_3",
+   "lrss_divisor": "E_6 / E_7",
+   "lrss_topology": "F_0",
+   "locus_canonical": {
+    "P1": 0,
+    "P2": 1,
+    "P3": null
+   },
+   "free_plane": 3,
+   "junior_element": [
+    2,
+    1
+   ],
+   "junior_age": 1,
+   "junior_twist_thirds": [
+    1,
+    2,
+    0
+   ],
+   "avatar_sector_label_basisC": "T(1,2)",
+   "avatar_candidates": [
+    "F_116",
+    "F_119"
+   ],
+   "n_avatar_candidates": 2,
+   "non_singlet_fields_at_class": [
+    {
+     "field": "F_115",
+     "rep": "(4,1,1,1)"
+    },
+    {
+     "field": "F_117",
+     "rep": "(1,1,3,1)"
+    },
+    {
+     "field": "F_118",
+     "rep": "(-4,1,1,1)"
+    }
+   ],
+   "n_fields_total": 5,
+   "modular_weight_beta": "(-2/3,-1/3,-1)",
+   "candidate_qX": {
+    "F_116": "7/3",
+    "F_119": "-2/3"
+   },
+   "FI_active": true,
+   "avatar_status": "MULTI",
+   "avatar": null,
+   "avatar_reason": "2 non-abelian singlets share this class; which direction carries Im xi is U18"
+  },
+  {
+   "class_id": "line_par_T2_3|P=0,2,*|junior=(2,1)",
+   "kind": "line",
+   "family": "fixed_line_parallel_T2_3",
+   "lrss_divisor": "E_6 / E_7",
+   "lrss_topology": "F_0",
+   "locus_canonical": {
+    "P1": 0,
+    "P2": 2,
+    "P3": null
+   },
+   "free_plane": 3,
+   "junior_element": [
+    2,
+    1
+   ],
+   "junior_age": 1,
+   "junior_twist_thirds": [
+    1,
+    2,
+    0
+   ],
+   "avatar_sector_label_basisC": "T(1,2)",
+   "avatar_candidates": [
+    "F_134",
+    "F_137"
+   ],
+   "n_avatar_candidates": 2,
+   "non_singlet_fields_at_class": [
+    {
+     "field": "F_133",
+     "rep": "(4,1,1,1)"
+    },
+    {
+     "field": "F_135",
+     "rep": "(1,1,3,1)"
+    },
+    {
+     "field": "F_136",
+     "rep": "(-4,1,1,1)"
+    }
+   ],
+   "n_fields_total": 5,
+   "modular_weight_beta": "(-2/3,-1/3,-1)",
+   "candidate_qX": {
+    "F_134": "7/3",
+    "F_137": "-2/3"
+   },
+   "FI_active": true,
+   "avatar_status": "MULTI",
+   "avatar": null,
+   "avatar_reason": "2 non-abelian singlets share this class; which direction carries Im xi is U18"
+  },
+  {
+   "class_id": "line_par_T2_3|P=1,0,*|junior=(2,1)",
+   "kind": "line",
+   "family": "fixed_line_parallel_T2_3",
+   "lrss_divisor": "E_6 / E_7",
+   "lrss_topology": "F_0",
+   "locus_canonical": {
+    "P1": 1,
+    "P2": 0,
+    "P3": null
+   },
+   "free_plane": 3,
+   "junior_element": [
+    2,
+    1
+   ],
+   "junior_age": 1,
+   "junior_twist_thirds": [
+    1,
+    2,
+    0
+   ],
+   "avatar_sector_label_basisC": "T(1,2)",
+   "avatar_candidates": [
+    "F_106",
+    "F_107",
+    "F_108",
+    "F_110",
+    "F_112",
+    "F_113",
+    "F_114"
+   ],
+   "n_avatar_candidates": 7,
+   "non_singlet_fields_at_class": [
+    {
+     "field": "F_109",
+     "rep": "(1,1,-3,1)"
+    },
+    {
+     "field": "F_111",
+     "rep": "(1,1,1,2)"
+    }
+   ],
+   "n_fields_total": 9,
+   "modular_weight_beta": "(-2/3,-1/3,-1)",
+   "candidate_qX": {
+    "F_106": "7/3",
+    "F_107": "-14/3",
+    "F_108": "7/3",
+    "F_110": "-14/3",
+    "F_112": "-5/3",
+    "F_113": "-5/3",
+    "F_114": "-2/3"
+   },
+   "FI_active": true,
+   "avatar_status": "MULTI",
+   "avatar": null,
+   "avatar_reason": "7 non-abelian singlets share this class; which direction carries Im xi is U18"
+  },
+  {
+   "class_id": "line_par_T2_3|P=1,1,*|junior=(2,1)",
+   "kind": "line",
+   "family": "fixed_line_parallel_T2_3",
+   "lrss_divisor": "E_6 / E_7",
+   "lrss_topology": "F_0",
+   "locus_canonical": {
+    "P1": 1,
+    "P2": 1,
+    "P3": null
+   },
+   "free_plane": 3,
+   "junior_element": [
+    2,
+    1
+   ],
+   "junior_age": 1,
+   "junior_twist_thirds": [
+    1,
+    2,
+    0
+   ],
+   "avatar_sector_label_basisC": "T(1,2)",
+   "avatar_candidates": [
+    "F_124",
+    "F_125",
+    "F_126",
+    "F_128",
+    "F_130",
+    "F_131",
+    "F_132"
+   ],
+   "n_avatar_candidates": 7,
+   "non_singlet_fields_at_class": [
+    {
+     "field": "F_127",
+     "rep": "(1,1,-3,1)"
+    },
+    {
+     "field": "F_129",
+     "rep": "(1,1,1,2)"
+    }
+   ],
+   "n_fields_total": 9,
+   "modular_weight_beta": "(-2/3,-1/3,-1)",
+   "candidate_qX": {
+    "F_124": "7/3",
+    "F_125": "-14/3",
+    "F_126": "7/3",
+    "F_128": "-14/3",
+    "F_130": "-5/3",
+    "F_131": "-5/3",
+    "F_132": "-2/3"
+   },
+   "FI_active": true,
+   "avatar_status": "MULTI",
+   "avatar": null,
+   "avatar_reason": "7 non-abelian singlets share this class; which direction carries Im xi is U18"
+  },
+  {
+   "class_id": "line_par_T2_3|P=1,2,*|junior=(2,1)",
+   "kind": "line",
+   "family": "fixed_line_parallel_T2_3",
+   "lrss_divisor": "E_6 / E_7",
+   "lrss_topology": "F_0",
+   "locus_canonical": {
+    "P1": 1,
+    "P2": 2,
+    "P3": null
+   },
+   "free_plane": 3,
+   "junior_element": [
+    2,
+    1
+   ],
+   "junior_age": 1,
+   "junior_twist_thirds": [
+    1,
+    2,
+    0
+   ],
+   "avatar_sector_label_basisC": "T(1,2)",
+   "avatar_candidates": [
+    "F_142",
+    "F_143",
+    "F_144",
+    "F_146",
+    "F_148",
+    "F_149",
+    "F_150"
+   ],
+   "n_avatar_candidates": 7,
+   "non_singlet_fields_at_class": [
+    {
+     "field": "F_145",
+     "rep": "(1,1,-3,1)"
+    },
+    {
+     "field": "F_147",
+     "rep": "(1,1,1,2)"
+    }
+   ],
+   "n_fields_total": 9,
+   "modular_weight_beta": "(-2/3,-1/3,-1)",
+   "candidate_qX": {
+    "F_142": "7/3",
+    "F_143": "-14/3",
+    "F_144": "7/3",
+    "F_146": "-14/3",
+    "F_148": "-5/3",
+    "F_149": "-5/3",
+    "F_150": "-2/3"
+   },
+   "FI_active": true,
+   "avatar_status": "MULTI",
+   "avatar": null,
+   "avatar_reason": "7 non-abelian singlets share this class; which direction carries Im xi is U18"
+  },
+  {
+   "class_id": "line_par_T2_3|P=2,0,*|junior=(2,1)",
+   "kind": "line",
+   "family": "fixed_line_parallel_T2_3",
+   "lrss_divisor": "E_6 / E_7",
+   "lrss_topology": "F_0",
+   "locus_canonical": {
+    "P1": 2,
+    "P2": 0,
+    "P3": null
+   },
+   "free_plane": 3,
+   "junior_element": [
+    2,
+    1
+   ],
+   "junior_age": 1,
+   "junior_twist_thirds": [
+    1,
+    2,
+    0
+   ],
+   "avatar_sector_label_basisC": "T(1,2)",
+   "avatar_candidates": [
+    "F_105"
+   ],
+   "n_avatar_candidates": 1,
+   "non_singlet_fields_at_class": [
+    {
+     "field": "F_102",
+     "rep": "(1,-3,1,1)"
+    },
+    {
+     "field": "F_103",
+     "rep": "(1,1,-3,1)"
+    },
+    {
+     "field": "F_104",
+     "rep": "(1,1,3,1)"
+    }
+   ],
+   "n_fields_total": 4,
+   "modular_weight_beta": "(-2/3,-1/3,-1)",
+   "candidate_qX": {
+    "F_105": "7/3"
+   },
+   "FI_active": true,
+   "avatar_status": "UNIQUE",
+   "avatar": "F_105",
+   "avatar_reason": "sole non-abelian singlet at this (locus, junior sector)"
+  },
+  {
+   "class_id": "line_par_T2_3|P=2,1,*|junior=(2,1)",
+   "kind": "line",
+   "family": "fixed_line_parallel_T2_3",
+   "lrss_divisor": "E_6 / E_7",
+   "lrss_topology": "F_0",
+   "locus_canonical": {
+    "P1": 2,
+    "P2": 1,
+    "P3": null
+   },
+   "free_plane": 3,
+   "junior_element": [
+    2,
+    1
+   ],
+   "junior_age": 1,
+   "junior_twist_thirds": [
+    1,
+    2,
+    0
+   ],
+   "avatar_sector_label_basisC": "T(1,2)",
+   "avatar_candidates": [
+    "F_123"
+   ],
+   "n_avatar_candidates": 1,
+   "non_singlet_fields_at_class": [
+    {
+     "field": "F_120",
+     "rep": "(1,-3,1,1)"
+    },
+    {
+     "field": "F_121",
+     "rep": "(1,1,-3,1)"
+    },
+    {
+     "field": "F_122",
+     "rep": "(1,1,3,1)"
+    }
+   ],
+   "n_fields_total": 4,
+   "modular_weight_beta": "(-2/3,-1/3,-1)",
+   "candidate_qX": {
+    "F_123": "7/3"
+   },
+   "FI_active": true,
+   "avatar_status": "UNIQUE",
+   "avatar": "F_123",
+   "avatar_reason": "sole non-abelian singlet at this (locus, junior sector)"
+  },
+  {
+   "class_id": "line_par_T2_3|P=2,2,*|junior=(2,1)",
+   "kind": "line",
+   "family": "fixed_line_parallel_T2_3",
+   "lrss_divisor": "E_6 / E_7",
+   "lrss_topology": "F_0",
+   "locus_canonical": {
+    "P1": 2,
+    "P2": 2,
+    "P3": null
+   },
+   "free_plane": 3,
+   "junior_element": [
+    2,
+    1
+   ],
+   "junior_age": 1,
+   "junior_twist_thirds": [
+    1,
+    2,
+    0
+   ],
+   "avatar_sector_label_basisC": "T(1,2)",
+   "avatar_candidates": [
+    "F_141"
+   ],
+   "n_avatar_candidates": 1,
+   "non_singlet_fields_at_class": [
+    {
+     "field": "F_138",
+     "rep": "(1,-3,1,1)"
+    },
+    {
+     "field": "F_139",
+     "rep": "(1,1,-3,1)"
+    },
+    {
+     "field": "F_140",
+     "rep": "(1,1,3,1)"
+    }
+   ],
+   "n_fields_total": 4,
+   "modular_weight_beta": "(-2/3,-1/3,-1)",
+   "candidate_qX": {
+    "F_141": "7/3"
+   },
+   "FI_active": true,
+   "avatar_status": "UNIQUE",
+   "avatar": "F_141",
+   "avatar_reason": "sole non-abelian singlet at this (locus, junior sector)"
+  }
+ ],
+ "field_roles": {
+  "F_1": {
+   "sector": "U",
+   "locus": null,
+   "rep": "(4,-3,1,1)",
+   "role": "untwisted -- never a blow-up mode",
+   "class_id": null
+  },
+  "F_2": {
+   "sector": "U",
+   "locus": null,
+   "rep": "(1,1,-3,2)",
+   "role": "untwisted -- never a blow-up mode",
+   "class_id": null
+  },
+  "F_3": {
+   "sector": "U",
+   "locus": null,
+   "rep": "(1,1,3,1)",
+   "role": "untwisted -- never a blow-up mode",
+   "class_id": null
+  },
+  "F_4": {
+   "sector": "U",
+   "locus": null,
+   "rep": "(1,1,1,2)",
+   "role": "untwisted -- never a blow-up mode",
+   "class_id": null
+  },
+  "F_5": {
+   "sector": "U",
+   "locus": null,
+   "rep": "(4,1,1,1)",
+   "role": "untwisted -- never a blow-up mode",
+   "class_id": null
+  },
+  "F_6": {
+   "sector": "U",
+   "locus": null,
+   "rep": "(1,1,1,1)",
+   "role": "untwisted -- never a blow-up mode",
+   "class_id": null
+  },
+  "F_7": {
+   "sector": "U",
+   "locus": null,
+   "rep": "(1,1,-3,1)",
+   "role": "untwisted -- never a blow-up mode",
+   "class_id": null
+  },
+  "F_8": {
+   "sector": "U",
+   "locus": null,
+   "rep": "(1,1,3,1)",
+   "role": "untwisted -- never a blow-up mode",
+   "class_id": null
+  },
+  "F_9": {
+   "sector": "U",
+   "locus": null,
+   "rep": "(1,1,1,1)",
+   "role": "untwisted -- never a blow-up mode",
+   "class_id": null
+  },
+  "F_10": {
+   "sector": "U",
+   "locus": null,
+   "rep": "(1,1,1,1)",
+   "role": "untwisted -- never a blow-up mode",
+   "class_id": null
+  },
+  "F_11": {
+   "sector": "U",
+   "locus": null,
+   "rep": "(-4,1,1,1)",
+   "role": "untwisted -- never a blow-up mode",
+   "class_id": null
+  },
+  "F_12": {
+   "sector": "U",
+   "locus": null,
+   "rep": "(1,3,1,1)",
+   "role": "untwisted -- never a blow-up mode",
+   "class_id": null
+  },
+  "F_13": {
+   "sector": "U",
+   "locus": null,
+   "rep": "(1,1,3,2)",
+   "role": "untwisted -- never a blow-up mode",
+   "class_id": null
+  },
+  "F_14": {
+   "sector": "U",
+   "locus": null,
+   "rep": "(1,1,1,2)",
+   "role": "untwisted -- never a blow-up mode",
+   "class_id": null
+  },
+  "F_15": {
+   "sector": "U",
+   "locus": null,
+   "rep": "(1,1,-3,1)",
+   "role": "untwisted -- never a blow-up mode",
+   "class_id": null
+  },
+  "F_16": {
+   "sector": "T(0,1)",
+   "locus": [
+    0,
+    null,
+    0
+   ],
+   "rep": "(1,1,1,2)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_2|P=0,*,0|junior=(0,2)"
+  },
+  "F_17": {
+   "sector": "T(0,1)",
+   "locus": [
+    0,
+    null,
+    0
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_2|P=0,*,0|junior=(0,2)"
+  },
+  "F_18": {
+   "sector": "T(0,1)",
+   "locus": [
+    0,
+    null,
+    0
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_2|P=0,*,0|junior=(0,2)"
+  },
+  "F_19": {
+   "sector": "T(0,1)",
+   "locus": [
+    0,
+    null,
+    0
+   ],
+   "rep": "(1,3,1,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_2|P=0,*,0|junior=(0,2)"
+  },
+  "F_20": {
+   "sector": "T(0,1)",
+   "locus": [
+    1,
+    null,
+    0
+   ],
+   "rep": "(1,3,1,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_2|P=1,*,0|junior=(0,2)"
+  },
+  "F_21": {
+   "sector": "T(0,1)",
+   "locus": [
+    2,
+    null,
+    0
+   ],
+   "rep": "(1,1,1,2)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_2|P=2,*,0|junior=(0,2)"
+  },
+  "F_22": {
+   "sector": "T(0,1)",
+   "locus": [
+    2,
+    null,
+    0
+   ],
+   "rep": "(1,1,1,2)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_2|P=2,*,0|junior=(0,2)"
+  },
+  "F_23": {
+   "sector": "T(0,1)",
+   "locus": [
+    2,
+    null,
+    0
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_2|P=2,*,0|junior=(0,2)"
+  },
+  "F_24": {
+   "sector": "T(0,1)",
+   "locus": [
+    2,
+    null,
+    0
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_2|P=2,*,0|junior=(0,2)"
+  },
+  "F_25": {
+   "sector": "T(0,1)",
+   "locus": [
+    2,
+    null,
+    0
+   ],
+   "rep": "(1,-3,1,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_2|P=2,*,0|junior=(0,2)"
+  },
+  "F_26": {
+   "sector": "T(0,1)",
+   "locus": [
+    2,
+    null,
+    0
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_2|P=2,*,0|junior=(0,2)"
+  },
+  "F_27": {
+   "sector": "T(0,1)",
+   "locus": [
+    0,
+    null,
+    2
+   ],
+   "rep": "(1,1,1,2)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_2|P=0,*,2|junior=(0,2)"
+  },
+  "F_28": {
+   "sector": "T(0,1)",
+   "locus": [
+    0,
+    null,
+    2
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_2|P=0,*,2|junior=(0,2)"
+  },
+  "F_29": {
+   "sector": "T(0,1)",
+   "locus": [
+    0,
+    null,
+    2
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_2|P=0,*,2|junior=(0,2)"
+  },
+  "F_30": {
+   "sector": "T(0,1)",
+   "locus": [
+    0,
+    null,
+    2
+   ],
+   "rep": "(1,3,1,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_2|P=0,*,2|junior=(0,2)"
+  },
+  "F_31": {
+   "sector": "T(0,1)",
+   "locus": [
+    1,
+    null,
+    2
+   ],
+   "rep": "(1,3,1,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_2|P=1,*,2|junior=(0,2)"
+  },
+  "F_32": {
+   "sector": "T(0,1)",
+   "locus": [
+    2,
+    null,
+    2
+   ],
+   "rep": "(1,1,1,2)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_2|P=2,*,2|junior=(0,2)"
+  },
+  "F_33": {
+   "sector": "T(0,1)",
+   "locus": [
+    2,
+    null,
+    2
+   ],
+   "rep": "(1,1,1,2)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_2|P=2,*,2|junior=(0,2)"
+  },
+  "F_34": {
+   "sector": "T(0,1)",
+   "locus": [
+    2,
+    null,
+    2
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_2|P=2,*,2|junior=(0,2)"
+  },
+  "F_35": {
+   "sector": "T(0,1)",
+   "locus": [
+    2,
+    null,
+    2
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_2|P=2,*,2|junior=(0,2)"
+  },
+  "F_36": {
+   "sector": "T(0,1)",
+   "locus": [
+    2,
+    null,
+    2
+   ],
+   "rep": "(1,-3,1,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_2|P=2,*,2|junior=(0,2)"
+  },
+  "F_37": {
+   "sector": "T(0,1)",
+   "locus": [
+    2,
+    null,
+    2
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_2|P=2,*,2|junior=(0,2)"
+  },
+  "F_38": {
+   "sector": "T(0,1)",
+   "locus": [
+    0,
+    null,
+    1
+   ],
+   "rep": "(1,1,1,2)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_2|P=0,*,1|junior=(0,2)"
+  },
+  "F_39": {
+   "sector": "T(0,1)",
+   "locus": [
+    0,
+    null,
+    1
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_2|P=0,*,1|junior=(0,2)"
+  },
+  "F_40": {
+   "sector": "T(0,1)",
+   "locus": [
+    0,
+    null,
+    1
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_2|P=0,*,1|junior=(0,2)"
+  },
+  "F_41": {
+   "sector": "T(0,1)",
+   "locus": [
+    0,
+    null,
+    1
+   ],
+   "rep": "(1,3,1,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_2|P=0,*,1|junior=(0,2)"
+  },
+  "F_42": {
+   "sector": "T(0,1)",
+   "locus": [
+    1,
+    null,
+    1
+   ],
+   "rep": "(1,3,1,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_2|P=1,*,1|junior=(0,2)"
+  },
+  "F_43": {
+   "sector": "T(0,1)",
+   "locus": [
+    2,
+    null,
+    1
+   ],
+   "rep": "(1,1,1,2)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_2|P=2,*,1|junior=(0,2)"
+  },
+  "F_44": {
+   "sector": "T(0,1)",
+   "locus": [
+    2,
+    null,
+    1
+   ],
+   "rep": "(1,1,1,2)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_2|P=2,*,1|junior=(0,2)"
+  },
+  "F_45": {
+   "sector": "T(0,1)",
+   "locus": [
+    2,
+    null,
+    1
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_2|P=2,*,1|junior=(0,2)"
+  },
+  "F_46": {
+   "sector": "T(0,1)",
+   "locus": [
+    2,
+    null,
+    1
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_2|P=2,*,1|junior=(0,2)"
+  },
+  "F_47": {
+   "sector": "T(0,1)",
+   "locus": [
+    2,
+    null,
+    1
+   ],
+   "rep": "(1,-3,1,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_2|P=2,*,1|junior=(0,2)"
+  },
+  "F_48": {
+   "sector": "T(0,1)",
+   "locus": [
+    2,
+    null,
+    1
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_2|P=2,*,1|junior=(0,2)"
+  },
+  "F_49": {
+   "sector": "T(0,2)",
+   "locus": [
+    0,
+    null,
+    0
+   ],
+   "rep": "(1,3,1,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_2|P=0,*,0|junior=(0,1)"
+  },
+  "F_50": {
+   "sector": "T(0,2)",
+   "locus": [
+    0,
+    null,
+    0
+   ],
+   "rep": "(1,1,3,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_2|P=0,*,0|junior=(0,1)"
+  },
+  "F_51": {
+   "sector": "T(0,2)",
+   "locus": [
+    0,
+    null,
+    0
+   ],
+   "rep": "(1,1,-3,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_2|P=0,*,0|junior=(0,1)"
+  },
+  "F_52": {
+   "sector": "T(0,2)",
+   "locus": [
+    0,
+    null,
+    0
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_2|P=0,*,0|junior=(0,1)"
+  },
+  "F_53": {
+   "sector": "T(0,2)",
+   "locus": [
+    2,
+    null,
+    0
+   ],
+   "rep": "(6,1,1,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_2|P=2,*,0|junior=(0,1)"
+  },
+  "F_54": {
+   "sector": "T(0,2)",
+   "locus": [
+    2,
+    null,
+    0
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_2|P=2,*,0|junior=(0,1)"
+  },
+  "F_55": {
+   "sector": "T(0,2)",
+   "locus": [
+    2,
+    null,
+    0
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_2|P=2,*,0|junior=(0,1)"
+  },
+  "F_56": {
+   "sector": "T(0,2)",
+   "locus": [
+    2,
+    null,
+    0
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_2|P=2,*,0|junior=(0,1)"
+  },
+  "F_57": {
+   "sector": "T(0,2)",
+   "locus": [
+    2,
+    null,
+    0
+   ],
+   "rep": "(1,1,-3,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_2|P=2,*,0|junior=(0,1)"
+  },
+  "F_58": {
+   "sector": "T(0,2)",
+   "locus": [
+    2,
+    null,
+    0
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_2|P=2,*,0|junior=(0,1)"
+  },
+  "F_59": {
+   "sector": "T(0,2)",
+   "locus": [
+    1,
+    null,
+    0
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_2|P=1,*,0|junior=(0,1)"
+  },
+  "F_60": {
+   "sector": "T(0,2)",
+   "locus": [
+    1,
+    null,
+    0
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_2|P=1,*,0|junior=(0,1)"
+  },
+  "F_61": {
+   "sector": "T(0,2)",
+   "locus": [
+    1,
+    null,
+    0
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_2|P=1,*,0|junior=(0,1)"
+  },
+  "F_62": {
+   "sector": "T(0,2)",
+   "locus": [
+    1,
+    null,
+    0
+   ],
+   "rep": "(4,1,1,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_2|P=1,*,0|junior=(0,1)"
+  },
+  "F_63": {
+   "sector": "T(0,2)",
+   "locus": [
+    1,
+    null,
+    0
+   ],
+   "rep": "(4,1,1,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_2|P=1,*,0|junior=(0,1)"
+  },
+  "F_64": {
+   "sector": "T(0,2)",
+   "locus": [
+    1,
+    null,
+    0
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_2|P=1,*,0|junior=(0,1)"
+  },
+  "F_65": {
+   "sector": "T(0,2)",
+   "locus": [
+    0,
+    null,
+    1
+   ],
+   "rep": "(1,3,1,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_2|P=0,*,1|junior=(0,1)"
+  },
+  "F_66": {
+   "sector": "T(0,2)",
+   "locus": [
+    0,
+    null,
+    1
+   ],
+   "rep": "(1,1,3,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_2|P=0,*,1|junior=(0,1)"
+  },
+  "F_67": {
+   "sector": "T(0,2)",
+   "locus": [
+    0,
+    null,
+    1
+   ],
+   "rep": "(1,1,-3,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_2|P=0,*,1|junior=(0,1)"
+  },
+  "F_68": {
+   "sector": "T(0,2)",
+   "locus": [
+    0,
+    null,
+    1
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_2|P=0,*,1|junior=(0,1)"
+  },
+  "F_69": {
+   "sector": "T(0,2)",
+   "locus": [
+    2,
+    null,
+    1
+   ],
+   "rep": "(6,1,1,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_2|P=2,*,1|junior=(0,1)"
+  },
+  "F_70": {
+   "sector": "T(0,2)",
+   "locus": [
+    2,
+    null,
+    1
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_2|P=2,*,1|junior=(0,1)"
+  },
+  "F_71": {
+   "sector": "T(0,2)",
+   "locus": [
+    2,
+    null,
+    1
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_2|P=2,*,1|junior=(0,1)"
+  },
+  "F_72": {
+   "sector": "T(0,2)",
+   "locus": [
+    2,
+    null,
+    1
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_2|P=2,*,1|junior=(0,1)"
+  },
+  "F_73": {
+   "sector": "T(0,2)",
+   "locus": [
+    2,
+    null,
+    1
+   ],
+   "rep": "(1,1,-3,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_2|P=2,*,1|junior=(0,1)"
+  },
+  "F_74": {
+   "sector": "T(0,2)",
+   "locus": [
+    2,
+    null,
+    1
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_2|P=2,*,1|junior=(0,1)"
+  },
+  "F_75": {
+   "sector": "T(0,2)",
+   "locus": [
+    1,
+    null,
+    1
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_2|P=1,*,1|junior=(0,1)"
+  },
+  "F_76": {
+   "sector": "T(0,2)",
+   "locus": [
+    1,
+    null,
+    1
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_2|P=1,*,1|junior=(0,1)"
+  },
+  "F_77": {
+   "sector": "T(0,2)",
+   "locus": [
+    1,
+    null,
+    1
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_2|P=1,*,1|junior=(0,1)"
+  },
+  "F_78": {
+   "sector": "T(0,2)",
+   "locus": [
+    1,
+    null,
+    1
+   ],
+   "rep": "(4,1,1,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_2|P=1,*,1|junior=(0,1)"
+  },
+  "F_79": {
+   "sector": "T(0,2)",
+   "locus": [
+    1,
+    null,
+    1
+   ],
+   "rep": "(4,1,1,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_2|P=1,*,1|junior=(0,1)"
+  },
+  "F_80": {
+   "sector": "T(0,2)",
+   "locus": [
+    1,
+    null,
+    1
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_2|P=1,*,1|junior=(0,1)"
+  },
+  "F_81": {
+   "sector": "T(0,2)",
+   "locus": [
+    0,
+    null,
+    2
+   ],
+   "rep": "(1,3,1,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_2|P=0,*,2|junior=(0,1)"
+  },
+  "F_82": {
+   "sector": "T(0,2)",
+   "locus": [
+    0,
+    null,
+    2
+   ],
+   "rep": "(1,1,3,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_2|P=0,*,2|junior=(0,1)"
+  },
+  "F_83": {
+   "sector": "T(0,2)",
+   "locus": [
+    0,
+    null,
+    2
+   ],
+   "rep": "(1,1,-3,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_2|P=0,*,2|junior=(0,1)"
+  },
+  "F_84": {
+   "sector": "T(0,2)",
+   "locus": [
+    0,
+    null,
+    2
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_2|P=0,*,2|junior=(0,1)"
+  },
+  "F_85": {
+   "sector": "T(0,2)",
+   "locus": [
+    2,
+    null,
+    2
+   ],
+   "rep": "(6,1,1,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_2|P=2,*,2|junior=(0,1)"
+  },
+  "F_86": {
+   "sector": "T(0,2)",
+   "locus": [
+    2,
+    null,
+    2
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_2|P=2,*,2|junior=(0,1)"
+  },
+  "F_87": {
+   "sector": "T(0,2)",
+   "locus": [
+    2,
+    null,
+    2
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_2|P=2,*,2|junior=(0,1)"
+  },
+  "F_88": {
+   "sector": "T(0,2)",
+   "locus": [
+    2,
+    null,
+    2
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_2|P=2,*,2|junior=(0,1)"
+  },
+  "F_89": {
+   "sector": "T(0,2)",
+   "locus": [
+    2,
+    null,
+    2
+   ],
+   "rep": "(1,1,-3,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_2|P=2,*,2|junior=(0,1)"
+  },
+  "F_90": {
+   "sector": "T(0,2)",
+   "locus": [
+    2,
+    null,
+    2
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_2|P=2,*,2|junior=(0,1)"
+  },
+  "F_91": {
+   "sector": "T(0,2)",
+   "locus": [
+    1,
+    null,
+    2
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_2|P=1,*,2|junior=(0,1)"
+  },
+  "F_92": {
+   "sector": "T(0,2)",
+   "locus": [
+    1,
+    null,
+    2
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_2|P=1,*,2|junior=(0,1)"
+  },
+  "F_93": {
+   "sector": "T(0,2)",
+   "locus": [
+    1,
+    null,
+    2
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_2|P=1,*,2|junior=(0,1)"
+  },
+  "F_94": {
+   "sector": "T(0,2)",
+   "locus": [
+    1,
+    null,
+    2
+   ],
+   "rep": "(4,1,1,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_2|P=1,*,2|junior=(0,1)"
+  },
+  "F_95": {
+   "sector": "T(0,2)",
+   "locus": [
+    1,
+    null,
+    2
+   ],
+   "rep": "(4,1,1,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_2|P=1,*,2|junior=(0,1)"
+  },
+  "F_96": {
+   "sector": "T(0,2)",
+   "locus": [
+    1,
+    null,
+    2
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_2|P=1,*,2|junior=(0,1)"
+  },
+  "F_97": {
+   "sector": "T(1,2)",
+   "locus": [
+    0,
+    0,
+    null
+   ],
+   "rep": "(4,1,1,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_3|P=0,0,*|junior=(2,1)"
+  },
+  "F_98": {
+   "sector": "T(1,2)",
+   "locus": [
+    0,
+    0,
+    null
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_3|P=0,0,*|junior=(2,1)"
+  },
+  "F_99": {
+   "sector": "T(1,2)",
+   "locus": [
+    0,
+    0,
+    null
+   ],
+   "rep": "(1,1,3,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_3|P=0,0,*|junior=(2,1)"
+  },
+  "F_100": {
+   "sector": "T(1,2)",
+   "locus": [
+    0,
+    0,
+    null
+   ],
+   "rep": "(-4,1,1,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_3|P=0,0,*|junior=(2,1)"
+  },
+  "F_101": {
+   "sector": "T(1,2)",
+   "locus": [
+    0,
+    0,
+    null
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_3|P=0,0,*|junior=(2,1)"
+  },
+  "F_102": {
+   "sector": "T(1,2)",
+   "locus": [
+    2,
+    0,
+    null
+   ],
+   "rep": "(1,-3,1,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_3|P=2,0,*|junior=(2,1)"
+  },
+  "F_103": {
+   "sector": "T(1,2)",
+   "locus": [
+    2,
+    0,
+    null
+   ],
+   "rep": "(1,1,-3,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_3|P=2,0,*|junior=(2,1)"
+  },
+  "F_104": {
+   "sector": "T(1,2)",
+   "locus": [
+    2,
+    0,
+    null
+   ],
+   "rep": "(1,1,3,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_3|P=2,0,*|junior=(2,1)"
+  },
+  "F_105": {
+   "sector": "T(1,2)",
+   "locus": [
+    2,
+    0,
+    null
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_3|P=2,0,*|junior=(2,1)"
+  },
+  "F_106": {
+   "sector": "T(1,2)",
+   "locus": [
+    1,
+    0,
+    null
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_3|P=1,0,*|junior=(2,1)"
+  },
+  "F_107": {
+   "sector": "T(1,2)",
+   "locus": [
+    1,
+    0,
+    null
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_3|P=1,0,*|junior=(2,1)"
+  },
+  "F_108": {
+   "sector": "T(1,2)",
+   "locus": [
+    1,
+    0,
+    null
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_3|P=1,0,*|junior=(2,1)"
+  },
+  "F_109": {
+   "sector": "T(1,2)",
+   "locus": [
+    1,
+    0,
+    null
+   ],
+   "rep": "(1,1,-3,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_3|P=1,0,*|junior=(2,1)"
+  },
+  "F_110": {
+   "sector": "T(1,2)",
+   "locus": [
+    1,
+    0,
+    null
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_3|P=1,0,*|junior=(2,1)"
+  },
+  "F_111": {
+   "sector": "T(1,2)",
+   "locus": [
+    1,
+    0,
+    null
+   ],
+   "rep": "(1,1,1,2)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_3|P=1,0,*|junior=(2,1)"
+  },
+  "F_112": {
+   "sector": "T(1,2)",
+   "locus": [
+    1,
+    0,
+    null
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_3|P=1,0,*|junior=(2,1)"
+  },
+  "F_113": {
+   "sector": "T(1,2)",
+   "locus": [
+    1,
+    0,
+    null
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_3|P=1,0,*|junior=(2,1)"
+  },
+  "F_114": {
+   "sector": "T(1,2)",
+   "locus": [
+    1,
+    0,
+    null
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_3|P=1,0,*|junior=(2,1)"
+  },
+  "F_115": {
+   "sector": "T(1,2)",
+   "locus": [
+    0,
+    1,
+    null
+   ],
+   "rep": "(4,1,1,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_3|P=0,1,*|junior=(2,1)"
+  },
+  "F_116": {
+   "sector": "T(1,2)",
+   "locus": [
+    0,
+    1,
+    null
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_3|P=0,1,*|junior=(2,1)"
+  },
+  "F_117": {
+   "sector": "T(1,2)",
+   "locus": [
+    0,
+    1,
+    null
+   ],
+   "rep": "(1,1,3,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_3|P=0,1,*|junior=(2,1)"
+  },
+  "F_118": {
+   "sector": "T(1,2)",
+   "locus": [
+    0,
+    1,
+    null
+   ],
+   "rep": "(-4,1,1,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_3|P=0,1,*|junior=(2,1)"
+  },
+  "F_119": {
+   "sector": "T(1,2)",
+   "locus": [
+    0,
+    1,
+    null
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_3|P=0,1,*|junior=(2,1)"
+  },
+  "F_120": {
+   "sector": "T(1,2)",
+   "locus": [
+    2,
+    1,
+    null
+   ],
+   "rep": "(1,-3,1,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_3|P=2,1,*|junior=(2,1)"
+  },
+  "F_121": {
+   "sector": "T(1,2)",
+   "locus": [
+    2,
+    1,
+    null
+   ],
+   "rep": "(1,1,-3,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_3|P=2,1,*|junior=(2,1)"
+  },
+  "F_122": {
+   "sector": "T(1,2)",
+   "locus": [
+    2,
+    1,
+    null
+   ],
+   "rep": "(1,1,3,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_3|P=2,1,*|junior=(2,1)"
+  },
+  "F_123": {
+   "sector": "T(1,2)",
+   "locus": [
+    2,
+    1,
+    null
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_3|P=2,1,*|junior=(2,1)"
+  },
+  "F_124": {
+   "sector": "T(1,2)",
+   "locus": [
+    1,
+    1,
+    null
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_3|P=1,1,*|junior=(2,1)"
+  },
+  "F_125": {
+   "sector": "T(1,2)",
+   "locus": [
+    1,
+    1,
+    null
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_3|P=1,1,*|junior=(2,1)"
+  },
+  "F_126": {
+   "sector": "T(1,2)",
+   "locus": [
+    1,
+    1,
+    null
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_3|P=1,1,*|junior=(2,1)"
+  },
+  "F_127": {
+   "sector": "T(1,2)",
+   "locus": [
+    1,
+    1,
+    null
+   ],
+   "rep": "(1,1,-3,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_3|P=1,1,*|junior=(2,1)"
+  },
+  "F_128": {
+   "sector": "T(1,2)",
+   "locus": [
+    1,
+    1,
+    null
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_3|P=1,1,*|junior=(2,1)"
+  },
+  "F_129": {
+   "sector": "T(1,2)",
+   "locus": [
+    1,
+    1,
+    null
+   ],
+   "rep": "(1,1,1,2)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_3|P=1,1,*|junior=(2,1)"
+  },
+  "F_130": {
+   "sector": "T(1,2)",
+   "locus": [
+    1,
+    1,
+    null
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_3|P=1,1,*|junior=(2,1)"
+  },
+  "F_131": {
+   "sector": "T(1,2)",
+   "locus": [
+    1,
+    1,
+    null
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_3|P=1,1,*|junior=(2,1)"
+  },
+  "F_132": {
+   "sector": "T(1,2)",
+   "locus": [
+    1,
+    1,
+    null
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_3|P=1,1,*|junior=(2,1)"
+  },
+  "F_133": {
+   "sector": "T(1,2)",
+   "locus": [
+    0,
+    2,
+    null
+   ],
+   "rep": "(4,1,1,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_3|P=0,2,*|junior=(2,1)"
+  },
+  "F_134": {
+   "sector": "T(1,2)",
+   "locus": [
+    0,
+    2,
+    null
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_3|P=0,2,*|junior=(2,1)"
+  },
+  "F_135": {
+   "sector": "T(1,2)",
+   "locus": [
+    0,
+    2,
+    null
+   ],
+   "rep": "(1,1,3,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_3|P=0,2,*|junior=(2,1)"
+  },
+  "F_136": {
+   "sector": "T(1,2)",
+   "locus": [
+    0,
+    2,
+    null
+   ],
+   "rep": "(-4,1,1,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_3|P=0,2,*|junior=(2,1)"
+  },
+  "F_137": {
+   "sector": "T(1,2)",
+   "locus": [
+    0,
+    2,
+    null
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_3|P=0,2,*|junior=(2,1)"
+  },
+  "F_138": {
+   "sector": "T(1,2)",
+   "locus": [
+    2,
+    2,
+    null
+   ],
+   "rep": "(1,-3,1,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_3|P=2,2,*|junior=(2,1)"
+  },
+  "F_139": {
+   "sector": "T(1,2)",
+   "locus": [
+    2,
+    2,
+    null
+   ],
+   "rep": "(1,1,-3,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_3|P=2,2,*|junior=(2,1)"
+  },
+  "F_140": {
+   "sector": "T(1,2)",
+   "locus": [
+    2,
+    2,
+    null
+   ],
+   "rep": "(1,1,3,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_3|P=2,2,*|junior=(2,1)"
+  },
+  "F_141": {
+   "sector": "T(1,2)",
+   "locus": [
+    2,
+    2,
+    null
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_3|P=2,2,*|junior=(2,1)"
+  },
+  "F_142": {
+   "sector": "T(1,2)",
+   "locus": [
+    1,
+    2,
+    null
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_3|P=1,2,*|junior=(2,1)"
+  },
+  "F_143": {
+   "sector": "T(1,2)",
+   "locus": [
+    1,
+    2,
+    null
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_3|P=1,2,*|junior=(2,1)"
+  },
+  "F_144": {
+   "sector": "T(1,2)",
+   "locus": [
+    1,
+    2,
+    null
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_3|P=1,2,*|junior=(2,1)"
+  },
+  "F_145": {
+   "sector": "T(1,2)",
+   "locus": [
+    1,
+    2,
+    null
+   ],
+   "rep": "(1,1,-3,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_3|P=1,2,*|junior=(2,1)"
+  },
+  "F_146": {
+   "sector": "T(1,2)",
+   "locus": [
+    1,
+    2,
+    null
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_3|P=1,2,*|junior=(2,1)"
+  },
+  "F_147": {
+   "sector": "T(1,2)",
+   "locus": [
+    1,
+    2,
+    null
+   ],
+   "rep": "(1,1,1,2)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_3|P=1,2,*|junior=(2,1)"
+  },
+  "F_148": {
+   "sector": "T(1,2)",
+   "locus": [
+    1,
+    2,
+    null
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_3|P=1,2,*|junior=(2,1)"
+  },
+  "F_149": {
+   "sector": "T(1,2)",
+   "locus": [
+    1,
+    2,
+    null
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_3|P=1,2,*|junior=(2,1)"
+  },
+  "F_150": {
+   "sector": "T(1,2)",
+   "locus": [
+    1,
+    2,
+    null
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_3|P=1,2,*|junior=(2,1)"
+  },
+  "F_151": {
+   "sector": "T(2,1)",
+   "locus": [
+    0,
+    0,
+    null
+   ],
+   "rep": "(1,3,1,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_3|P=0,0,*|junior=(1,2)"
+  },
+  "F_152": {
+   "sector": "T(2,1)",
+   "locus": [
+    0,
+    0,
+    null
+   ],
+   "rep": "(1,1,1,2)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_3|P=0,0,*|junior=(1,2)"
+  },
+  "F_153": {
+   "sector": "T(2,1)",
+   "locus": [
+    0,
+    0,
+    null
+   ],
+   "rep": "(1,1,1,2)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_3|P=0,0,*|junior=(1,2)"
+  },
+  "F_154": {
+   "sector": "T(2,1)",
+   "locus": [
+    0,
+    0,
+    null
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_3|P=0,0,*|junior=(1,2)"
+  },
+  "F_155": {
+   "sector": "T(2,1)",
+   "locus": [
+    0,
+    0,
+    null
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_3|P=0,0,*|junior=(1,2)"
+  },
+  "F_156": {
+   "sector": "T(2,1)",
+   "locus": [
+    0,
+    0,
+    null
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_3|P=0,0,*|junior=(1,2)"
+  },
+  "F_157": {
+   "sector": "T(2,1)",
+   "locus": [
+    1,
+    0,
+    null
+   ],
+   "rep": "(1,1,3,2)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_3|P=1,0,*|junior=(1,2)"
+  },
+  "F_158": {
+   "sector": "T(2,1)",
+   "locus": [
+    1,
+    0,
+    null
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_3|P=1,0,*|junior=(1,2)"
+  },
+  "F_159": {
+   "sector": "T(2,1)",
+   "locus": [
+    1,
+    0,
+    null
+   ],
+   "rep": "(1,1,-3,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_3|P=1,0,*|junior=(1,2)"
+  },
+  "F_160": {
+   "sector": "T(2,1)",
+   "locus": [
+    1,
+    0,
+    null
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_3|P=1,0,*|junior=(1,2)"
+  },
+  "F_161": {
+   "sector": "T(2,1)",
+   "locus": [
+    1,
+    0,
+    null
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_3|P=1,0,*|junior=(1,2)"
+  },
+  "F_162": {
+   "sector": "T(2,1)",
+   "locus": [
+    2,
+    0,
+    null
+   ],
+   "rep": "(1,-3,1,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_3|P=2,0,*|junior=(1,2)"
+  },
+  "F_163": {
+   "sector": "T(2,1)",
+   "locus": [
+    2,
+    0,
+    null
+   ],
+   "rep": "(1,1,1,2)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_3|P=2,0,*|junior=(1,2)"
+  },
+  "F_164": {
+   "sector": "T(2,1)",
+   "locus": [
+    2,
+    0,
+    null
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_3|P=2,0,*|junior=(1,2)"
+  },
+  "F_165": {
+   "sector": "T(2,1)",
+   "locus": [
+    2,
+    0,
+    null
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_3|P=2,0,*|junior=(1,2)"
+  },
+  "F_166": {
+   "sector": "T(2,1)",
+   "locus": [
+    0,
+    2,
+    null
+   ],
+   "rep": "(1,3,1,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_3|P=0,2,*|junior=(1,2)"
+  },
+  "F_167": {
+   "sector": "T(2,1)",
+   "locus": [
+    0,
+    2,
+    null
+   ],
+   "rep": "(1,1,1,2)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_3|P=0,2,*|junior=(1,2)"
+  },
+  "F_168": {
+   "sector": "T(2,1)",
+   "locus": [
+    0,
+    2,
+    null
+   ],
+   "rep": "(1,1,1,2)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_3|P=0,2,*|junior=(1,2)"
+  },
+  "F_169": {
+   "sector": "T(2,1)",
+   "locus": [
+    0,
+    2,
+    null
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_3|P=0,2,*|junior=(1,2)"
+  },
+  "F_170": {
+   "sector": "T(2,1)",
+   "locus": [
+    0,
+    2,
+    null
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_3|P=0,2,*|junior=(1,2)"
+  },
+  "F_171": {
+   "sector": "T(2,1)",
+   "locus": [
+    0,
+    2,
+    null
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_3|P=0,2,*|junior=(1,2)"
+  },
+  "F_172": {
+   "sector": "T(2,1)",
+   "locus": [
+    1,
+    2,
+    null
+   ],
+   "rep": "(1,1,3,2)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_3|P=1,2,*|junior=(1,2)"
+  },
+  "F_173": {
+   "sector": "T(2,1)",
+   "locus": [
+    1,
+    2,
+    null
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_3|P=1,2,*|junior=(1,2)"
+  },
+  "F_174": {
+   "sector": "T(2,1)",
+   "locus": [
+    1,
+    2,
+    null
+   ],
+   "rep": "(1,1,-3,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_3|P=1,2,*|junior=(1,2)"
+  },
+  "F_175": {
+   "sector": "T(2,1)",
+   "locus": [
+    1,
+    2,
+    null
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_3|P=1,2,*|junior=(1,2)"
+  },
+  "F_176": {
+   "sector": "T(2,1)",
+   "locus": [
+    1,
+    2,
+    null
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_3|P=1,2,*|junior=(1,2)"
+  },
+  "F_177": {
+   "sector": "T(2,1)",
+   "locus": [
+    2,
+    2,
+    null
+   ],
+   "rep": "(1,-3,1,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_3|P=2,2,*|junior=(1,2)"
+  },
+  "F_178": {
+   "sector": "T(2,1)",
+   "locus": [
+    2,
+    2,
+    null
+   ],
+   "rep": "(1,1,1,2)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_3|P=2,2,*|junior=(1,2)"
+  },
+  "F_179": {
+   "sector": "T(2,1)",
+   "locus": [
+    2,
+    2,
+    null
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_3|P=2,2,*|junior=(1,2)"
+  },
+  "F_180": {
+   "sector": "T(2,1)",
+   "locus": [
+    2,
+    2,
+    null
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_3|P=2,2,*|junior=(1,2)"
+  },
+  "F_181": {
+   "sector": "T(2,1)",
+   "locus": [
+    0,
+    1,
+    null
+   ],
+   "rep": "(1,3,1,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_3|P=0,1,*|junior=(1,2)"
+  },
+  "F_182": {
+   "sector": "T(2,1)",
+   "locus": [
+    0,
+    1,
+    null
+   ],
+   "rep": "(1,1,1,2)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_3|P=0,1,*|junior=(1,2)"
+  },
+  "F_183": {
+   "sector": "T(2,1)",
+   "locus": [
+    0,
+    1,
+    null
+   ],
+   "rep": "(1,1,1,2)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_3|P=0,1,*|junior=(1,2)"
+  },
+  "F_184": {
+   "sector": "T(2,1)",
+   "locus": [
+    0,
+    1,
+    null
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_3|P=0,1,*|junior=(1,2)"
+  },
+  "F_185": {
+   "sector": "T(2,1)",
+   "locus": [
+    0,
+    1,
+    null
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_3|P=0,1,*|junior=(1,2)"
+  },
+  "F_186": {
+   "sector": "T(2,1)",
+   "locus": [
+    0,
+    1,
+    null
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_3|P=0,1,*|junior=(1,2)"
+  },
+  "F_187": {
+   "sector": "T(2,1)",
+   "locus": [
+    1,
+    1,
+    null
+   ],
+   "rep": "(1,1,3,2)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_3|P=1,1,*|junior=(1,2)"
+  },
+  "F_188": {
+   "sector": "T(2,1)",
+   "locus": [
+    1,
+    1,
+    null
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_3|P=1,1,*|junior=(1,2)"
+  },
+  "F_189": {
+   "sector": "T(2,1)",
+   "locus": [
+    1,
+    1,
+    null
+   ],
+   "rep": "(1,1,-3,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_3|P=1,1,*|junior=(1,2)"
+  },
+  "F_190": {
+   "sector": "T(2,1)",
+   "locus": [
+    1,
+    1,
+    null
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_3|P=1,1,*|junior=(1,2)"
+  },
+  "F_191": {
+   "sector": "T(2,1)",
+   "locus": [
+    1,
+    1,
+    null
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_3|P=1,1,*|junior=(1,2)"
+  },
+  "F_192": {
+   "sector": "T(2,1)",
+   "locus": [
+    2,
+    1,
+    null
+   ],
+   "rep": "(1,-3,1,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_3|P=2,1,*|junior=(1,2)"
+  },
+  "F_193": {
+   "sector": "T(2,1)",
+   "locus": [
+    2,
+    1,
+    null
+   ],
+   "rep": "(1,1,1,2)",
+   "role": "matter only (non-singlet)",
+   "class_id": "line_par_T2_3|P=2,1,*|junior=(1,2)"
+  },
+  "F_194": {
+   "sector": "T(2,1)",
+   "locus": [
+    2,
+    1,
+    null
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_3|P=2,1,*|junior=(1,2)"
+  },
+  "F_195": {
+   "sector": "T(2,1)",
+   "locus": [
+    2,
+    1,
+    null
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "line_par_T2_3|P=2,1,*|junior=(1,2)"
+  },
+  "F_196": {
+   "sector": "T(2,2)",
+   "locus": [
+    0,
+    0,
+    0
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "point|P=0,0,0|junior=(1,1)"
+  },
+  "F_197": {
+   "sector": "T(2,2)",
+   "locus": [
+    0,
+    0,
+    0
+   ],
+   "rep": "(1,1,3,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "point|P=0,0,0|junior=(1,1)"
+  },
+  "F_198": {
+   "sector": "T(2,2)",
+   "locus": [
+    0,
+    2,
+    0
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "point|P=0,2,0|junior=(1,1)"
+  },
+  "F_199": {
+   "sector": "T(2,2)",
+   "locus": [
+    0,
+    2,
+    0
+   ],
+   "rep": "(1,1,3,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "point|P=0,2,0|junior=(1,1)"
+  },
+  "F_200": {
+   "sector": "T(2,2)",
+   "locus": [
+    0,
+    1,
+    0
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "point|P=0,1,0|junior=(1,1)"
+  },
+  "F_201": {
+   "sector": "T(2,2)",
+   "locus": [
+    0,
+    1,
+    0
+   ],
+   "rep": "(1,1,3,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "point|P=0,1,0|junior=(1,1)"
+  },
+  "F_202": {
+   "sector": "T(2,2)",
+   "locus": [
+    2,
+    0,
+    0
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "point|P=2,0,0|junior=(1,1)"
+  },
+  "F_203": {
+   "sector": "T(2,2)",
+   "locus": [
+    2,
+    0,
+    0
+   ],
+   "rep": "(1,1,-3,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "point|P=2,0,0|junior=(1,1)"
+  },
+  "F_204": {
+   "sector": "T(2,2)",
+   "locus": [
+    2,
+    2,
+    0
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "point|P=2,2,0|junior=(1,1)"
+  },
+  "F_205": {
+   "sector": "T(2,2)",
+   "locus": [
+    2,
+    2,
+    0
+   ],
+   "rep": "(1,1,-3,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "point|P=2,2,0|junior=(1,1)"
+  },
+  "F_206": {
+   "sector": "T(2,2)",
+   "locus": [
+    2,
+    1,
+    0
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "point|P=2,1,0|junior=(1,1)"
+  },
+  "F_207": {
+   "sector": "T(2,2)",
+   "locus": [
+    2,
+    1,
+    0
+   ],
+   "rep": "(1,1,-3,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "point|P=2,1,0|junior=(1,1)"
+  },
+  "F_208": {
+   "sector": "T(2,2)",
+   "locus": [
+    1,
+    0,
+    0
+   ],
+   "rep": "(-4,1,1,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "point|P=1,0,0|junior=(1,1)"
+  },
+  "F_209": {
+   "sector": "T(2,2)",
+   "locus": [
+    1,
+    0,
+    0
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "point|P=1,0,0|junior=(1,1)"
+  },
+  "F_210": {
+   "sector": "T(2,2)",
+   "locus": [
+    1,
+    0,
+    0
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "point|P=1,0,0|junior=(1,1)"
+  },
+  "F_211": {
+   "sector": "T(2,2)",
+   "locus": [
+    1,
+    2,
+    0
+   ],
+   "rep": "(-4,1,1,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "point|P=1,2,0|junior=(1,1)"
+  },
+  "F_212": {
+   "sector": "T(2,2)",
+   "locus": [
+    1,
+    2,
+    0
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "point|P=1,2,0|junior=(1,1)"
+  },
+  "F_213": {
+   "sector": "T(2,2)",
+   "locus": [
+    1,
+    2,
+    0
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "point|P=1,2,0|junior=(1,1)"
+  },
+  "F_214": {
+   "sector": "T(2,2)",
+   "locus": [
+    1,
+    1,
+    0
+   ],
+   "rep": "(-4,1,1,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "point|P=1,1,0|junior=(1,1)"
+  },
+  "F_215": {
+   "sector": "T(2,2)",
+   "locus": [
+    1,
+    1,
+    0
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "point|P=1,1,0|junior=(1,1)"
+  },
+  "F_216": {
+   "sector": "T(2,2)",
+   "locus": [
+    1,
+    1,
+    0
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "point|P=1,1,0|junior=(1,1)"
+  },
+  "F_217": {
+   "sector": "T(2,2)",
+   "locus": [
+    0,
+    0,
+    2
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "point|P=0,0,2|junior=(1,1)"
+  },
+  "F_218": {
+   "sector": "T(2,2)",
+   "locus": [
+    0,
+    0,
+    2
+   ],
+   "rep": "(1,1,3,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "point|P=0,0,2|junior=(1,1)"
+  },
+  "F_219": {
+   "sector": "T(2,2)",
+   "locus": [
+    0,
+    2,
+    2
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "point|P=0,2,2|junior=(1,1)"
+  },
+  "F_220": {
+   "sector": "T(2,2)",
+   "locus": [
+    0,
+    2,
+    2
+   ],
+   "rep": "(1,1,3,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "point|P=0,2,2|junior=(1,1)"
+  },
+  "F_221": {
+   "sector": "T(2,2)",
+   "locus": [
+    0,
+    1,
+    2
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "point|P=0,1,2|junior=(1,1)"
+  },
+  "F_222": {
+   "sector": "T(2,2)",
+   "locus": [
+    0,
+    1,
+    2
+   ],
+   "rep": "(1,1,3,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "point|P=0,1,2|junior=(1,1)"
+  },
+  "F_223": {
+   "sector": "T(2,2)",
+   "locus": [
+    2,
+    0,
+    2
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "point|P=2,0,2|junior=(1,1)"
+  },
+  "F_224": {
+   "sector": "T(2,2)",
+   "locus": [
+    2,
+    0,
+    2
+   ],
+   "rep": "(1,1,-3,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "point|P=2,0,2|junior=(1,1)"
+  },
+  "F_225": {
+   "sector": "T(2,2)",
+   "locus": [
+    2,
+    2,
+    2
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "point|P=2,2,2|junior=(1,1)"
+  },
+  "F_226": {
+   "sector": "T(2,2)",
+   "locus": [
+    2,
+    2,
+    2
+   ],
+   "rep": "(1,1,-3,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "point|P=2,2,2|junior=(1,1)"
+  },
+  "F_227": {
+   "sector": "T(2,2)",
+   "locus": [
+    2,
+    1,
+    2
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "point|P=2,1,2|junior=(1,1)"
+  },
+  "F_228": {
+   "sector": "T(2,2)",
+   "locus": [
+    2,
+    1,
+    2
+   ],
+   "rep": "(1,1,-3,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "point|P=2,1,2|junior=(1,1)"
+  },
+  "F_229": {
+   "sector": "T(2,2)",
+   "locus": [
+    1,
+    0,
+    2
+   ],
+   "rep": "(-4,1,1,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "point|P=1,0,2|junior=(1,1)"
+  },
+  "F_230": {
+   "sector": "T(2,2)",
+   "locus": [
+    1,
+    0,
+    2
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "point|P=1,0,2|junior=(1,1)"
+  },
+  "F_231": {
+   "sector": "T(2,2)",
+   "locus": [
+    1,
+    0,
+    2
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "point|P=1,0,2|junior=(1,1)"
+  },
+  "F_232": {
+   "sector": "T(2,2)",
+   "locus": [
+    1,
+    2,
+    2
+   ],
+   "rep": "(-4,1,1,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "point|P=1,2,2|junior=(1,1)"
+  },
+  "F_233": {
+   "sector": "T(2,2)",
+   "locus": [
+    1,
+    2,
+    2
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "point|P=1,2,2|junior=(1,1)"
+  },
+  "F_234": {
+   "sector": "T(2,2)",
+   "locus": [
+    1,
+    2,
+    2
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "point|P=1,2,2|junior=(1,1)"
+  },
+  "F_235": {
+   "sector": "T(2,2)",
+   "locus": [
+    1,
+    1,
+    2
+   ],
+   "rep": "(-4,1,1,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "point|P=1,1,2|junior=(1,1)"
+  },
+  "F_236": {
+   "sector": "T(2,2)",
+   "locus": [
+    1,
+    1,
+    2
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "point|P=1,1,2|junior=(1,1)"
+  },
+  "F_237": {
+   "sector": "T(2,2)",
+   "locus": [
+    1,
+    1,
+    2
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "point|P=1,1,2|junior=(1,1)"
+  },
+  "F_238": {
+   "sector": "T(2,2)",
+   "locus": [
+    0,
+    0,
+    1
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "point|P=0,0,1|junior=(1,1)"
+  },
+  "F_239": {
+   "sector": "T(2,2)",
+   "locus": [
+    0,
+    0,
+    1
+   ],
+   "rep": "(1,1,3,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "point|P=0,0,1|junior=(1,1)"
+  },
+  "F_240": {
+   "sector": "T(2,2)",
+   "locus": [
+    0,
+    2,
+    1
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "point|P=0,2,1|junior=(1,1)"
+  },
+  "F_241": {
+   "sector": "T(2,2)",
+   "locus": [
+    0,
+    2,
+    1
+   ],
+   "rep": "(1,1,3,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "point|P=0,2,1|junior=(1,1)"
+  },
+  "F_242": {
+   "sector": "T(2,2)",
+   "locus": [
+    0,
+    1,
+    1
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "point|P=0,1,1|junior=(1,1)"
+  },
+  "F_243": {
+   "sector": "T(2,2)",
+   "locus": [
+    0,
+    1,
+    1
+   ],
+   "rep": "(1,1,3,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "point|P=0,1,1|junior=(1,1)"
+  },
+  "F_244": {
+   "sector": "T(2,2)",
+   "locus": [
+    2,
+    0,
+    1
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "point|P=2,0,1|junior=(1,1)"
+  },
+  "F_245": {
+   "sector": "T(2,2)",
+   "locus": [
+    2,
+    0,
+    1
+   ],
+   "rep": "(1,1,-3,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "point|P=2,0,1|junior=(1,1)"
+  },
+  "F_246": {
+   "sector": "T(2,2)",
+   "locus": [
+    2,
+    2,
+    1
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "point|P=2,2,1|junior=(1,1)"
+  },
+  "F_247": {
+   "sector": "T(2,2)",
+   "locus": [
+    2,
+    2,
+    1
+   ],
+   "rep": "(1,1,-3,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "point|P=2,2,1|junior=(1,1)"
+  },
+  "F_248": {
+   "sector": "T(2,2)",
+   "locus": [
+    2,
+    1,
+    1
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "point|P=2,1,1|junior=(1,1)"
+  },
+  "F_249": {
+   "sector": "T(2,2)",
+   "locus": [
+    2,
+    1,
+    1
+   ],
+   "rep": "(1,1,-3,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "point|P=2,1,1|junior=(1,1)"
+  },
+  "F_250": {
+   "sector": "T(2,2)",
+   "locus": [
+    1,
+    0,
+    1
+   ],
+   "rep": "(-4,1,1,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "point|P=1,0,1|junior=(1,1)"
+  },
+  "F_251": {
+   "sector": "T(2,2)",
+   "locus": [
+    1,
+    0,
+    1
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "point|P=1,0,1|junior=(1,1)"
+  },
+  "F_252": {
+   "sector": "T(2,2)",
+   "locus": [
+    1,
+    0,
+    1
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "point|P=1,0,1|junior=(1,1)"
+  },
+  "F_253": {
+   "sector": "T(2,2)",
+   "locus": [
+    1,
+    2,
+    1
+   ],
+   "rep": "(-4,1,1,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "point|P=1,2,1|junior=(1,1)"
+  },
+  "F_254": {
+   "sector": "T(2,2)",
+   "locus": [
+    1,
+    2,
+    1
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "point|P=1,2,1|junior=(1,1)"
+  },
+  "F_255": {
+   "sector": "T(2,2)",
+   "locus": [
+    1,
+    2,
+    1
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "point|P=1,2,1|junior=(1,1)"
+  },
+  "F_256": {
+   "sector": "T(2,2)",
+   "locus": [
+    1,
+    1,
+    1
+   ],
+   "rep": "(-4,1,1,1)",
+   "role": "matter only (non-singlet)",
+   "class_id": "point|P=1,1,1|junior=(1,1)"
+  },
+  "F_257": {
+   "sector": "T(2,2)",
+   "locus": [
+    1,
+    1,
+    1
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "point|P=1,1,1|junior=(1,1)"
+  },
+  "F_258": {
+   "sector": "T(2,2)",
+   "locus": [
+    1,
+    1,
+    1
+   ],
+   "rep": "(1,1,1,1)",
+   "role": "blow-up candidate",
+   "class_id": "point|P=1,1,1|junior=(1,1)"
+  }
+ }
+}

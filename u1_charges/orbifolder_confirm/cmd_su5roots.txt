@@ -1,0 +1,6 @@
+cd MSSM61
+cd vev-config
+analyze config print SU(5) simple roots
+cd ..
+exit
+yes

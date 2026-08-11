@@ -1,0 +1,19 @@
+cd MSSM61
+cd couplings
+create coupling(F_157 F_159 F_14 F F)
+wait(10)
+create coupling(F_157 F_159 F_152 F F)
+wait(10)
+create coupling(F_157 F_159 F_153 F F)
+wait(10)
+create coupling(F_157 F_203 F_14 F F)
+wait(10)
+create coupling(F_172 F_174 F_14 F F)
+wait(10)
+create coupling(F_187 F_189 F_14 F F)
+wait(10)
+print superpotential
+cd ..
+cd ..
+exit
+yes

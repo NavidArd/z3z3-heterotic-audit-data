@@ -1,0 +1,696 @@
+{
+ "meta": {
+  "item": "SP-2",
+  "produced": "2026-08-03",
+  "generated_by": "code/sp2_vd.py",
+  "freeze": "FROZEN 2026-08-03 - Gate SP PASS; amendments applied; changes by dated addendum only. Gate: [internal note] - verdict PASS; blocking B1 (levels k = 2 t.t, k_X = 80, abelian block of V_D halved), B2 (single index convention, pinned against the level-1 non-abelian roots before use), B3 (degree bound split: q_X != 0 at exactly 9; FI-cancelling q_X < 0 in [13,14]); non-blocking N1 (witness computed, not hard-coded), N2, N3, N9. [C6] (k_X = 40) is REJECTED and RETRACTED: the frozen k_X = 80 stands."
+ },
+ "A_spectrum_invariants": {
+  "summary_entries": 82,
+  "summary_total_mult": 258,
+  "summary_mult_histogram": {
+   "1": 15,
+   "3": 60,
+   "9": 7
+  },
+  "summary_all_left": true,
+  "detail_entries": 516,
+  "detail_chirality": {
+   "l": 258,
+   "r": 258
+  },
+  "states_cross_factor": 537,
+  "Tr_Q": [
+   "480",
+   "0",
+   "0",
+   "0",
+   "0",
+   "0",
+   "0",
+   "0"
+  ],
+  "Tr_Q3": [
+   "4800",
+   "0",
+   "0",
+   "0",
+   "0",
+   "0",
+   "0",
+   "0"
+  ],
+  "orbifolder_printed_trQanom": 480.0,
+  "PASS_trQ_matches_printed": true,
+  "PASS_one_anomalous_U1": true,
+  "A_a_mixed": {
+   "SU(4)_hid": "20",
+   "SU(3)_hid": "20",
+   "SU(3)_c": "20",
+   "SU(2)_L": "20"
+  },
+  "Tr_QX_over_24": "20",
+  "PASS_GS_universality_nonabelian": true
+ },
+ "B_u1_levels": {
+  "weight_lines_used": 1074,
+  "lattice_rank": 16,
+  "lstsq_max_residual": 3.1175062531474396e-13,
+  "PASS_exact_rational_reproduction": true,
+  "generators": [
+   [
+    "-3",
+    "0",
+    "0",
+    "0",
+    "-2",
+    "0",
+    "3",
+    "-2",
+    "-1",
+    "-1",
+    "-1",
+    "1",
+    "1",
+    "-3",
+    "0",
+    "0"
+   ],
+   [
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "1",
+    "0",
+    "0",
+    "-1",
+    "2",
+    "0",
+    "0",
+    "0"
+   ],
+   [
+    "5",
+    "0",
+    "0",
+    "6",
+    "-6",
+    "6",
+    "1",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+   ],
+   [
+    "-23",
+    "0",
+    "0",
+    "26",
+    "41",
+    "26",
+    "49",
+    "67",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+   ],
+   [
+    "-3",
+    "0",
+    "0",
+    "0",
+    "-2",
+    "0",
+    "3",
+    "-2",
+    "0",
+    "13",
+    "13",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+   ],
+   [
+    "-9",
+    "0",
+    "0",
+    "0",
+    "-6",
+    "0",
+    "9",
+    "-6",
+    "7",
+    "-3",
+    "-3",
+    "-7",
+    "-7",
+    "21",
+    "0",
+    "0"
+   ],
+   [
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "-1",
+    "0",
+    "0",
+    "1",
+    "1",
+    "1",
+    "4",
+    "0"
+   ],
+   [
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "-1",
+    "0",
+    "0",
+    "1",
+    "1",
+    "1",
+    "-1",
+    "5"
+   ]
+  ],
+  "gram_t_m_dot_t_n_diag": [
+   "40",
+   "6",
+   "134",
+   "10452",
+   "364",
+   "840",
+   "20",
+   "30"
+  ],
+  "PASS_gram_diagonal": true,
+  "level_conversion_check": {
+   "instances": [
+    {
+     "field": "F_111",
+     "rep": [
+      1,
+      1,
+      1,
+      2
+     ],
+     "label": "SU(2)_L",
+     "alpha_norm2": "2",
+     "t_dot_t": "1/2",
+     "charges": [
+      "1/2",
+      "-1/2"
+     ],
+     "sum_p_dot_t_squared": "1/2",
+     "T_R_expected": "1/2",
+     "k_pinned_by_simply_laced_root": 1,
+     "implied_k_over_t_dot_t": "2"
+    },
+    {
+     "field": "F_102",
+     "rep": [
+      1,
+      -3,
+      1,
+      1
+     ],
+     "label": "SU(3)",
+     "alpha_norm2": "2",
+     "t_dot_t": "1/2",
+     "charges": [
+      "1/2",
+      "-1/2",
+      "0"
+     ],
+     "sum_p_dot_t_squared": "1/2",
+     "T_R_expected": "1/2",
+     "k_pinned_by_simply_laced_root": 1,
+     "implied_k_over_t_dot_t": "2"
+    }
+   ],
+   "weight_difference_norm2_histogram_unordered_pairs": {
+    "2": 952,
+    "4": 150
+   },
+   "PASS_index_identity_sum_pt2_eq_TR_k": true,
+   "PASS_conversion_is_k_eq_2_t_dot_t": true,
+   "conversion": "k = 2 (t. t) [B2; the halved pairing (q^2/2, t.t) is REFUTED here]"
+  },
+  "level_matrix_diag": [
+   "80",
+   "12",
+   "268",
+   "20904",
+   "728",
+   "1680",
+   "40",
+   "60"
+  ],
+  "PASS_level_matrix_diagonal": true,
+  "Tr_QX_Qm_Qn_offdiag_all_zero": true,
+  "Tr_QX_Qm2_over_km": [
+   "20",
+   "20",
+   "20",
+   "20",
+   "20",
+   "20",
+   "20"
+  ],
+  "PASS_GS_universality_abelian": true,
+  "NOTE_abelian_channels_blind_to_k": "A_m/k_m is invariant under (index, k) -> (index/2, k/2); B3/B4 below cannot fix the conversion and are not offered as doing so (Gate SP amendment B2).",
+  "k_X_from_cubic_anomaly": "80",
+  "k_X_from_lattice": "80",
+  "PASS_kX_two_derivations_agree": true,
+  "frozen_kX_in_kahler_geometric_3p1": 80,
+  "PASS_kX_matches_frozen_80": true,
+  "RETRACTED_C6": "[C6] (k_X = 40, this pass's original claim) is RETRACTED per Gate SP \u00a71: the two 'independent routes' shared one declaration (index = q^2/2 with k = t.t) and were one route in disguise; the frozen k_X = 80 stands."
+ },
+ "C_charge_matrix": {
+  "basisC_multiplets": 258,
+  "sector_histogram": {
+   "(0, 0)": 15,
+   "(0, 1)": 33,
+   "(0, 2)": 48,
+   "(1, 2)": 54,
+   "(2, 1)": 45,
+   "(2, 2)": 63
+  },
+  "singlets": 135,
+  "singlet_sector_histogram": {
+   "(0, 0)": 3,
+   "(0, 1)": 15,
+   "(0, 2)": 27,
+   "(1, 2)": 30,
+   "(2, 1)": 24,
+   "(2, 2)": 36
+  },
+  "qX_positive": 76,
+  "qX_negative": 56,
+  "qX_zero": 3,
+  "Tr_QX_restricted_to_singlets": "102",
+  "fully_U1_8_neutral_singlets": 0,
+  "FI_inert_singlets": [
+   {
+    "name": "F_52",
+    "sector": "(0, 2)",
+    "q": [
+     "0",
+     "0",
+     "23/3",
+     "-4",
+     "25/3",
+     "-10",
+     "-5/3",
+     "0"
+    ]
+   },
+   {
+    "name": "F_68",
+    "sector": "(0, 2)",
+    "q": [
+     "0",
+     "0",
+     "23/3",
+     "-4",
+     "25/3",
+     "-10",
+     "-5/3",
+     "0"
+    ]
+   },
+   {
+    "name": "F_84",
+    "sector": "(0, 2)",
+    "q": [
+     "0",
+     "0",
+     "23/3",
+     "-4",
+     "25/3",
+     "-10",
+     "-5/3",
+     "0"
+    ]
+   }
+  ],
+  "FI_inert_charged_under": [
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "singlet_charge_matrix_shape": [
+   135,
+   8
+  ],
+  "singlet_charge_matrix_rank": 8,
+  "full_charge_matrix_rank": 8
+ },
+ "D_modular_weights": {
+  "untwisted_count": 15,
+  "untwisted_plane_histogram": {
+   "3": 4,
+   "1": 7,
+   "2": 4
+  },
+  "PASS_untw_planes_474": true,
+  "PASS_beta_sum_minus2_all_twisted": true,
+  "PASS_untw_sum_minus1": true,
+  "sectors_where_Sum_n_differs_alpha_vs_beta": [
+   "(2, 2)"
+  ],
+  "PASS_Sum_n_branch_independent_except_T22": true
+ },
+ "E_VD_assembled": {
+  "isotropic": {
+   "Im_T": [
+    2.005212,
+    2.005212,
+    2.005212
+   ],
+   "y": [
+    4.010424,
+    4.010424,
+    4.010424
+   ],
+   "Y": 3.97888,
+   "kappa_FI": 0.12732374894736428,
+   "delta_GS_X": 0.5066059182116889,
+   "Re_f": [
+    159.1552,
+    23.87328,
+    533.16992,
+    41587.25376,
+    1448.31232,
+    3342.2592,
+    79.5776,
+    119.3664
+   ],
+   "g2": [
+    0.006283175164870516,
+    0.04188783443247011,
+    0.001875574676080751,
+    2.4045829180522452e-05,
+    0.0006904588093264303,
+    0.0002991988173747865,
+    0.012566350329741032,
+    0.008377566886494022
+   ],
+   "Z_beta_distinct": [
+    0.062175519,
+    0.249350193
+   ],
+   "Z_alpha_distinct": [
+    0.062175519,
+    0.249350193
+   ],
+   "V_D_at_test_point": 5.363464572854054e-05,
+   "D_a_at_test_point": [
+    0.13063036322413615,
+    -0.00023499306666858506,
+    -0.000144607108213746,
+    -0.03051509891180196,
+    0.00039763408578356727,
+    0.006317858684147881,
+    0.0007901155022079115,
+    -0.0008954351786888377
+   ]
+  },
+  "flavor_targets": {
+   "Im_T": [
+    2.005212,
+    1.67453,
+    1.343305
+   ],
+   "y": [
+    4.010424,
+    3.34906,
+    2.68661
+   ],
+   "Y": 3.97888,
+   "kappa_FI": 0.12732374894736428,
+   "delta_GS_X": 0.5066059182116889,
+   "Re_f": [
+    159.1552,
+    23.87328,
+    533.16992,
+    41587.25376,
+    1448.31232,
+    3342.2592,
+    79.5776,
+    119.3664
+   ],
+   "g2": [
+    0.006283175164870516,
+    0.04188783443247011,
+    0.001875574676080751,
+    2.4045829180522452e-05,
+    0.0006904588093264303,
+    0.0002991988173747865,
+    0.012566350329741032,
+    0.008377566886494022
+   ],
+   "Z_beta_distinct": [
+    0.085090682,
+    0.091577356,
+    0.097247226,
+    0.098558527,
+    0.104660625,
+    0.249350193,
+    0.298591246,
+    0.372216287
+   ],
+   "Z_alpha_distinct": [
+    0.085090682,
+    0.097247226,
+    0.098558527,
+    0.104660625,
+    0.249350193,
+    0.298591246,
+    0.302617509,
+    0.372216287
+   ],
+   "V_D_at_test_point": 5.497413686248005e-05,
+   "D_a_at_test_point": [
+    0.13223011844814103,
+    -0.0004651690283806704,
+    -0.0005500155140862006,
+    -0.03386863827160042,
+    -4.249483415879365e-05,
+    0.006892791683896859,
+    0.0011584216614367803,
+    -0.0015409448980090127
+   ]
+  },
+  "delta_GS_X_closed_form": "Tr Q_X/(96 pi^2) = 480/(96 pi^2) = 5/pi^2",
+  "delta_GS_X_value": 0.5066059182116889
+ },
+ "F_gauge_invariance": {
+  "F1_U1_phase_invariance_reldiff": 0.0,
+  "F2_D_from_dK_dV_max_absdiff": 3.2955019529240515e-10,
+  "F2_D_analytic": [
+   0.13160998136691557,
+   0.0001180649591312159,
+   9.061678358390956e-05,
+   -0.005739671734375426,
+   -0.0014960877333471258,
+   0.0004430089376943163,
+   0.0001224324520070031,
+   -0.0004289783389841658
+  ],
+  "F3_YX_gauge_invariance_absdiff": 4.440892098500626e-16,
+  "F4_nonabelian_source_sum_on_singlet_config": 0.0,
+  "F4_nonsinglet_multiplet_count": 123,
+  "F4_nonabelian_SU3_invariance_reldiff": 0.0,
+  "F5_generator_rescaling_reldiff": 0.0
+ },
+ "G_dflat_structure": {
+  "LP_feasible": true,
+  "LP_status": 0,
+  "min_L1_support_size": 6,
+  "broken_U1s_on_that_support": 6,
+  "unbroken_U1s_on_that_support": 2,
+  "max_residual_Deq": 3.191891195797325e-16,
+  "phi2_from_x_all_nonneg": true,
+  "scaling_law_LP_feasible_at_lambda": true,
+  "scaling_law_residual": 9.43689570931383e-16,
+  "support_qX_signs": {
+   "neg": 6
+  },
+  "distinct_supports_found_at_fixed_kappa": 6,
+  "cos_angle_between_two_D_flat_shapes": 0.20623947784607635,
+  "shapes_are_non_proportional": true,
+  "S_max_size": 135,
+  "rank_at_generic_D_flat_point": 8,
+  "U1s_unbroken_everywhere_on_locus": 0,
+  "max_unbroken_U1s_found_on_a_stratum": 2,
+  "max_unbroken_U1s_upper_bound": 7,
+  "degree2_U1_8_invariant_monomials": 36,
+  "degree2_invariant_under_7_nonanomalous": 36,
+  "degree2_FI_sourcing": 0,
+  "degree3_U1_8_invariant_monomials": 945,
+  "degree3_FI_sourcing": 0,
+  "monomial_basis_status": "Hilbert basis of {x in Z^135_{>=0} : Q^T x = 0} \u2014 rank-8 torus on 135 variables; NOT enumerable. Degrees 2 and 3 counted exhaustively above.",
+  "distinct_singlet_charge_vectors": 39,
+  "low_degree_7invariant_qX_range": {
+   "2": {
+    "min_3qX": 0,
+    "max_3qX": 0
+   },
+   "3": {
+    "min_3qX": 0,
+    "max_3qX": 0
+   },
+   "4": {
+    "min_3qX": 0,
+    "max_3qX": 0
+   },
+   "5": {
+    "min_3qX": 0,
+    "max_3qX": 0
+   },
+   "6": {
+    "min_3qX": 0,
+    "max_3qX": 0
+   },
+   "7": {
+    "min_3qX": 0,
+    "max_3qX": 0
+   },
+   "8": {
+    "min_3qX": 0,
+    "max_3qX": 0
+   }
+  },
+  "PASS_no_qX_nonzero_7invariant_monomial_below_degree_9": true,
+  "PASS_no_FI_cancelling_monomial_below_degree_9": true,
+  "degree_bound_statement": {
+   "minimal_degree_with_qX_nonzero": "exactly 9 (attained; scanned exhaustively to 12)",
+   "minimal_degree_with_qX_negative": "in [13, 14] (none through 12; witness at 14)",
+   "why_two_statements": "a monomial with q_X > 0 cannot source the FI term: with kappa_FI > 0 D-flatness needs sum_I q_I^X x_I = -kappa_FI < 0, i.e. NET NEGATIVE q_X (\u00a72.1).",
+   "provenance_degrees_9_to_12": "computed at Gate SP by code/gate_sp/gate_deg2.py and gate_deg3.py [internal note]: 3q_X range = [0, +120] at degrees 9, 10, 11, 12, i.e. q_X in [0, +40] \u2014 non-zero attained at 9, negative attained nowhere through 12. NOT recomputed here (~14 min); flagged as external, with its generating script named."
+  },
+  "FI_cancelling_witness": {
+   "support_size": 6,
+   "exact_rank_of_7_constraints": 5,
+   "null_space_dimension": 1,
+   "vectors": [
+    {
+     "exponents": [
+      1,
+      1,
+      6,
+      3,
+      2,
+      1
+     ],
+     "strictly_positive": true,
+     "degree": 14,
+     "qX": "-40",
+     "FI_cancelling": true
+    }
+   ],
+   "note": "computed in this pass from the min-L1 LP support; a strictly positive vector with q_X < 0 is an explicit FI-cancelling D-flat direction, bounding the minimal such degree from above."
+  },
+  "LP_feasible_with_opposite_FI_sign": true,
+  "real_dim_singlet_space": 270,
+  "D_constraints": 8,
+  "real_dim_D_flat_locus": 262,
+  "real_dim_modulo_gauge": 254,
+  "complex_dim_modulo_gauge": 127,
+  "Z_independence_of_flat_locus": "x_I = Z_I |Phi_I|^2 >= 0 iff |Phi_I|^2 >= 0 (Z_I > 0)"
+ },
+ "H_gates": {
+  "q_branch_abs": 2.2967852843122274e-05,
+  "q_branch_expected": 2.2967852843122274e-05,
+  "PASS_q_branch": true,
+  "PASS_q_suppressed": true,
+  "PASS_volume_suppression": true,
+  "CR_residual_ln_eta2": 4.292521583562662e-11,
+  "CR_tolerance": 1e-08,
+  "PASS_CR_ln_eta2": true,
+  "axion_periodicity_reldiff_ln_eta4": 0.0,
+  "PASS_axion_periodicity": true,
+  "no_exponential_in_kappa_FI": "kappa_FI = delta_GS^X / Y is rational in y_S, ln y_a",
+  "gates_5_6_not_run": "V_D is not a term of W (category statement, module docstring)"
+ },
+ "I_domain": {
+  "isotropic": {
+   "Y_positive": true,
+   "Im_T_positive": true,
+   "Re_f_positive": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "regime": "O (orbifold point): Z_I(T) power law, |Phi|^2 << 1 required"
+  },
+  "flavor_targets": {
+   "Y_positive": true,
+   "Im_T_positive": true,
+   "Re_f_positive": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "regime": "O (orbifold point): Z_I(T) power law, |Phi|^2 << 1 required"
+  },
+  "min_over_locus_of_max_phi2": {
+   "kappa_FI at M_P^2 (as derived)": {
+    "status": 0,
+    "min_max_phi2": 0.01298623700306951,
+    "min_max_phi": 0.11395717179304472,
+    "truncation_ok": false
+   },
+   "kappa_FI at M_s^2 (M_s/M_P = 1.7e-2)": {
+    "status": 0,
+    "min_max_phi2": 3.7530224938870884e-06,
+    "min_max_phi": 0.0019372719204817604,
+    "truncation_ok": true
+   }
+  },
+  "regime_G_forbidden_note": "kahler_sector_geometric \u00a72.7.5: at Im T in [1.34, 2.01] the geometric K has no domain of validity in the xi directions; the isotropic ray u_L = u_P is outside the Kaehler cone everywhere (W1)."
+ }
+}

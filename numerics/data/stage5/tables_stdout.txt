@@ -1,0 +1,164 @@
+====================================================================================================
+SEARCH STATISTICS (432 runs = 216 starts x 2 box regimes)
+boxD4 converged_or_maxiter 213
+boxD4 domain_exit_D7 2
+boxD4 hard_failure:LinAlgError 1
+boxEXT converged_or_maxiter 213
+boxEXT domain_exit_D7 2
+boxEXT hard_failure:LinAlgError 1
+boxD4 M_P n=108 V: [2.95e-21.. 2.22e-07] med 2.65e-15 | V<1e-12: 74 | gp<1e-8: 97 | V<0: 0 | D4 ok: 108 | med ImS 4.78, med max|Phi|^2 9.89e-03
+boxD4 M_s n=105 V: [4.14e-42.. 1.93e-11] med 1.16e-15 | V<1e-12: 91 | gp<1e-8: 105 | V<0: 0 | D4 ok: 105 | med ImS 3.33, med max|Phi|^2 3.95e-06
+boxEXT M_P n=108 V: [4.54e-37.. 3.09e-07] med 7.22e-16 | V<1e-12: 102 | gp<1e-8: 108 | V<0: 0 | D4 ok: 12 | med ImS 4.37, med max|Phi|^2 2.28e-02
+boxEXT M_s n=105 V: [4.14e-42.. 1.93e-11] med 1.16e-15 | V<1e-12: 91 | gp<1e-8: 105 | V<0: 0 | D4 ok: 105 | med ImS 3.33, med max|Phi|^2 3.95e-06
+
+by stratum (fraction reaching V < 1e-12):
+boxD4 dflat_LP_maxabs n= 57 frac 0.79 V_min 8.98e-19
+boxD4 dflat_LP_random n= 20 frac 0.55 V_min 4.14e-42
+boxD4 offpatch_generic n= 40 frac 0.82 V_min 1.04e-17
+boxD4 phi_near_zero n= 16 frac 0.81 V_min 2.06e-17
+boxD4 small_generic n= 80 frac 0.79 V_min 1.47e-18
+boxEXT dflat_LP_maxabs n= 57 frac 1.00 V_min 8.98e-19
+boxEXT dflat_LP_random n= 20 frac 0.70 V_min 4.14e-42
+boxEXT offpatch_generic n= 40 frac 0.88 V_min 1.04e-17
+boxEXT phi_near_zero n= 16 frac 0.81 V_min 8.36e-18
+boxEXT small_generic n= 80 frac 0.93 V_min 3.88e-18
+
+====================================================================================================
+REFINED LOCI (36)
+tag V |grad|_can max|dW| maxD max|Phi|^2 null D4
+run103|M_P|boxD4|full|offpatch_generic 1.44e-20 3.36e-14 8.47e-10 1.52e-10 9.76e-03 177 True
+run109|M_s|boxD4|patch|phi_near_zero 3.58e-23 2.13e-17 3.17e-11 7.79e-12 9.20e-06 132 True
+run110|M_s|boxD4|patch|phi_near_zero 1.81e-44 9.03e-26 2.67e-23 6.11e-21 2.29e-06 196 True
+run150|M_s|boxD4|patch|small_generic 4.11e-42 8.87e-24 1.12e-21 4.74e-20 1.39e-05 196 True
+run155|M_s|boxD4|patch|small_generic 8.83e-44 3.92e-25 3.09e-22 1.15e-20 7.00e-06 200 True
+run159|M_s|boxD4|patch|dflat_LP_maxabs 1.06e-28 2.42e-17 1.83e-17 5.68e-14 4.55e-06 188 True
+run164|M_s|boxD4|patch|dflat_LP_random 6.10e-42 1.00e-23 4.14e-49 2.71e-20 4.62e-05 208 True
+run168|M_s|boxD4|patch|dflat_LP_random 5.00e-39 1.97e-22 7.88e-22 4.39e-19 7.79e-05 178 True
+run16|M_P|boxD4|patch|small_generic 3.36e-37 4.42e-20 1.82e-19 1.39e-17 9.69e-03 192 True
+run182|M_s|boxD4|patch|dflat_LP_maxabs 7.91e-44 4.89e-25 4.27e-22 1.02e-20 4.33e-06 196 True
+run199|M_s|boxD4|full|offpatch_generic 5.67e-19 1.08e-13 1.72e-09 6.79e-10 7.16e-06 100 True
+run216|M_P|boxEXT|patch|phi_near_zero 3.73e-21 2.49e-12 1.76e-12 6.85e-10 1.61e-01 192 False
+run220|M_P|boxEXT|patch|phi_near_zero 4.27e-22 1.53e-15 7.80e-11 1.45e-12 3.63e-02 186 False
+run237|M_P|boxEXT|patch|small_generic 5.71e-38 4.73e-21 2.42e-19 2.09e-17 1.32e-02 192 False
+run249|M_P|boxEXT|patch|small_generic 2.57e-37 1.74e-20 2.47e-19 1.39e-17 1.01e-02 196 False
+run276|M_P|boxEXT|patch|dflat_LP_random 5.85e-37 3.88e-20 1.03e-21 1.39e-17 5.54e-02 194 False
+run279|M_P|boxEXT|patch|dflat_LP_maxabs 1.16e-23 1.43e-13 2.39e-13 3.58e-11 5.72e-03 188 True
+run284|M_P|boxEXT|patch|dflat_LP_random 7.30e-38 1.16e-20 5.48e-27 6.94e-18 4.06e-02 204 False
+run286|M_P|boxEXT|patch|dflat_LP_maxabs 7.49e-37 4.35e-20 4.14e-25 6.64e-17 7.21e-03 196 True
+run2|M_P|boxD4|patch|phi_near_zero 7.27e-38 8.97e-21 2.79e-20 1.00e-17 9.96e-03 192 True
+run309|M_P|boxEXT|full|offpatch_generic 7.51e-21 2.51e-15 6.35e-12 4.51e-16 2.38e-02 243 False
+run325|M_s|boxEXT|patch|phi_near_zero 3.58e-23 2.13e-17 3.17e-11 7.79e-12 9.20e-06 132 True
+run326|M_s|boxEXT|patch|phi_near_zero 1.81e-44 9.03e-26 2.67e-23 6.11e-21 2.29e-06 196 True
+run33|M_P|boxD4|patch|small_generic 8.86e-37 3.83e-20 2.03e-19 2.78e-17 6.16e-03 184 True
+run366|M_s|boxEXT|patch|small_generic 4.11e-42 8.87e-24 1.12e-21 4.74e-20 1.39e-05 196 True
+run371|M_s|boxEXT|patch|small_generic 8.83e-44 3.92e-25 3.09e-22 1.15e-20 7.00e-06 200 True
+run375|M_s|boxEXT|patch|dflat_LP_maxabs 1.06e-28 2.42e-17 1.83e-17 5.68e-14 4.55e-06 188 True
+run380|M_s|boxEXT|patch|dflat_LP_random 6.10e-42 1.00e-23 4.14e-49 2.71e-20 4.62e-05 208 True
+run384|M_s|boxEXT|patch|dflat_LP_random 5.00e-39 1.97e-22 7.88e-22 4.39e-19 7.79e-05 178 True
+run398|M_s|boxEXT|patch|dflat_LP_maxabs 7.91e-44 4.89e-25 4.27e-22 1.02e-20 4.33e-06 196 True
+run415|M_s|boxEXT|full|offpatch_generic 5.67e-19 1.08e-13 1.72e-09 6.79e-10 7.16e-06 100 True
+run5|M_P|boxD4|patch|phi_near_zero 1.58e-37 1.61e-20 6.06e-20 2.20e-17 9.95e-03 192 True
+run68|M_P|boxD4|patch|dflat_LP_random 8.15e-38 1.26e-20 1.56e-24 8.26e-18 1.09e-02 200 False
+run70|M_P|boxD4|patch|dflat_LP_maxabs 9.19e-38 1.36e-20 5.17e-25 1.60e-17 6.95e-03 196 True
+run83|M_P|boxD4|patch|dflat_LP_maxabs 3.38e-37 2.79e-20 1.71e-19 3.12e-17 5.14e-03 196 True
+run84|M_P|boxD4|patch|dflat_LP_random 6.62e-38 9.61e-21 4.85e-19 6.94e-18 9.97e-03 180 True
+
+====================================================================================================
+TWIN COMPARISON OF THE CLASSIFICATION (criterion 1e-10 relative)
+moduli_curv worst deviation 1.167e-15 PASS
+lam_max worst deviation 1.103e-15 PASS
+spectrum worst deviation 1.103e-15 PASS
+lam_min_abs worst deviation 8.071e-19 PASS
+grad_can_abs worst deviation 8.319e-22 PASS
+grad_real_norm_abs worst deviation 7.947e-22 PASS
+grad_Phi_max_abs worst deviation 4.111e-22 PASS
+grad_S_abs worst deviation 4.581e-26 PASS
+V_over_lam_max worst deviation 1.663e-28 PASS
+V_D_over_lam_max worst deviation 9.376e-29 PASS
+V_F_over_lam_max worst deviation 5.544e-29 PASS
+V_F_abs worst deviation 1.163e-31 PASS
+V_abs worst deviation 1.163e-31 PASS
+V_D_abs worst deviation 1.629e-34 PASS
+census identical on all loci: True
+
+PER-LOCUS CLASSIFICATION (implementation A numbers; B agrees to the above)
+tag V |g|_can neg zero pos phys_min mod_max
+run103|M_P|boxD4|full|offpatch_generic 1.44e-20 3.36e-14 0 224 300 -1.66e-13 1.17e-05
+run109|M_s|boxD4|patch|phi_near_zero 3.58e-23 2.13e-17 0 380 144 -6.95e-13 1.18e-12
+run110|M_s|boxD4|patch|phi_near_zero 3.41e-44 1.32e-25 0 352 172 -9.91e-23 1.23e-12
+run150|M_s|boxD4|patch|small_generic 2.98e-42 9.15e-24 0 328 196 -5.69e-21 2.22e-10
+run155|M_s|boxD4|patch|small_generic 7.31e-44 3.58e-25 0 340 184 -2.83e-22 2.75e-12
+run159|M_s|boxD4|patch|dflat_LP_maxabs 1.06e-28 2.42e-17 0 361 163 -7.17e-15 6.92e-11
+run164|M_s|boxD4|patch|dflat_LP_random 7.42e-42 9.35e-24 0 433 91 -1.66e-20 3.20e-10
+run168|M_s|boxD4|patch|dflat_LP_random 5.02e-39 2.01e-22 0 410 114 -6.80e-20 7.71e-10
+run16|M_P|boxD4|patch|small_generic 3.36e-37 4.42e-20 0 336 188 -7.45e-19 3.58e-05
+run182|M_s|boxD4|patch|dflat_LP_maxabs 2.59e-43 1.06e-24 0 352 172 -1.61e-21 5.36e-11
+run199|M_s|boxD4|full|offpatch_generic 5.67e-19 1.08e-13 0 345 179 -8.85e-13 1.12e-12
+run216|M_P|boxEXT|patch|phi_near_zero 3.73e-21 2.49e-12 181 22 321 -2.09e-11 7.14e-05
+run220|M_P|boxEXT|patch|phi_near_zero 4.27e-22 1.53e-15 0 352 172 -2.27e-13 4.16e-05
+run237|M_P|boxEXT|patch|small_generic 5.62e-38 4.61e-21 0 344 180 -3.12e-19 1.27e-05
+run249|M_P|boxEXT|patch|small_generic 2.56e-37 1.74e-20 0 332 192 -2.94e-19 1.20e-05
+run276|M_P|boxEXT|patch|dflat_LP_random 5.85e-37 3.88e-20 0 445 79 -2.35e-18 5.44e-05
+run279|M_P|boxEXT|patch|dflat_LP_maxabs 1.16e-23 1.43e-13 7 347 170 -1.25e-12 1.69e-05
+run284|M_P|boxEXT|patch|dflat_LP_random 7.30e-38 1.16e-20 0 421 103 -1.01e-18 1.97e-05
+run286|M_P|boxEXT|patch|dflat_LP_maxabs 7.49e-37 4.35e-20 0 368 156 -3.96e-19 2.43e-05
+run2|M_P|boxD4|patch|phi_near_zero 7.27e-38 8.97e-21 0 348 176 -4.07e-19 1.31e-05
+run309|M_P|boxEXT|full|offpatch_generic 7.51e-21 2.51e-15 0 235 289 -3.40e-15 1.10e-04
+run325|M_s|boxEXT|patch|phi_near_zero 3.58e-23 2.13e-17 0 380 144 -6.95e-13 1.18e-12
+run326|M_s|boxEXT|patch|phi_near_zero 3.41e-44 1.32e-25 0 352 172 -9.91e-23 1.23e-12
+run33|M_P|boxD4|patch|small_generic 8.86e-37 3.83e-20 0 324 200 -3.66e-19 1.28e-05
+run366|M_s|boxEXT|patch|small_generic 2.98e-42 9.15e-24 0 328 196 -5.69e-21 2.22e-10
+run371|M_s|boxEXT|patch|small_generic 7.31e-44 3.58e-25 0 340 184 -2.83e-22 2.75e-12
+run375|M_s|boxEXT|patch|dflat_LP_maxabs 1.06e-28 2.42e-17 0 361 163 -7.17e-15 6.92e-11
+run380|M_s|boxEXT|patch|dflat_LP_random 7.42e-42 9.35e-24 0 433 91 -1.66e-20 3.20e-10
+run384|M_s|boxEXT|patch|dflat_LP_random 5.02e-39 2.01e-22 0 410 114 -6.80e-20 7.71e-10
+run398|M_s|boxEXT|patch|dflat_LP_maxabs 2.59e-43 1.06e-24 0 352 172 -1.61e-21 5.36e-11
+run415|M_s|boxEXT|full|offpatch_generic 5.67e-19 1.08e-13 0 345 179 -8.85e-13 1.12e-12
+run5|M_P|boxD4|patch|phi_near_zero 1.58e-37 1.61e-20 0 352 172 -5.87e-19 1.29e-05
+run68|M_P|boxD4|patch|dflat_LP_random 8.15e-38 1.26e-20 0 400 124 -3.19e-19 1.13e-05
+run70|M_P|boxD4|patch|dflat_LP_maxabs 9.19e-38 1.36e-20 0 368 156 -8.75e-19 2.43e-05
+run83|M_P|boxD4|patch|dflat_LP_maxabs 3.46e-37 2.82e-20 0 352 172 -6.59e-19 3.70e-05
+run84|M_P|boxD4|patch|dflat_LP_random 7.97e-38 1.04e-20 0 389 135 -2.29e-19 1.27e-05
+
+====================================================================================================
+MODULI FLATNESS
+['M_P', 'full'] kscale=1.000e+00
+Hessian null space: 235 (gauge 13, physical 230); |lam|_null <= 2.38e-13; smallest non-null 2.570e-11
+exact cone scan over Im S in [0.60, 6.00], 24 points: V in [7.57e-22, 7.57e-19]; |grad|_can <= 1.37e-13; D4 passes 0/24
+Re S axion scan: V in [7.51e-21, 7.51e-21]
+finite displacement, stiff mode: {'V_eps_0.0001': 2.7454424835193018e-11, 'V_eps_0.001': 2.7460940356916465e-09, 'V_eps_0.01': 2.752731008069458e-07}
+finite displacement along 12 physical null modes, eps up to 1e-2: V in [1.23e-20, 1.71e-10]
+['M_P', 'patch'] kscale=1.000e+00
+Hessian null space: 344 (gauge 8, physical 344); |lam|_null <= 3.78e-14; smallest non-null 6.148e-11
+exact cone scan over Im S in [0.60, 6.00], 24 points: V in [1.17e-38, 2.96e-34]; |grad|_can <= 5.05e-18; D4 passes 0/24
+Re S axion scan: V in [5.71e-38, 5.71e-38]
+finite displacement, stiff mode: {'V_eps_0.0001': 3.718592528189148e-12, 'V_eps_0.001': 3.7149434690006824e-10, 'V_eps_0.01': 3.6788072945266026e-08}
+finite displacement along 12 physical null modes, eps up to 1e-2: V in [5.26e-21, 1.77e-11]
+['M_s', 'full'] kscale=2.890e-04
+Hessian null space: 345 (gauge 13, physical 344); |lam|_null <= 9.65e-13; smallest non-null 1.027e-12
+exact cone scan over Im S in [0.60, 6.00], 24 points: V in [4.53e-19, 4.53e-16]; |grad|_can <= 2.84e-11; D4 passes 24/24
+Re S axion scan: V in [5.67e-19, 5.67e-19]
+finite displacement, stiff mode: {'V_eps_0.0001': 1.6498203192585404e-15, 'V_eps_0.001': 1.6655661341249468e-13, 'V_eps_0.01': 3.3075256214930156e-11}
+finite displacement along 12 physical null modes, eps up to 1e-2: V in [5.71e-19, 4.72e-11]
+['M_s', 'patch'] kscale=2.890e-04
+Hessian null space: 352 (gauge 8, physical 352); |lam|_null <= 7.48e-14; smallest non-null 1.364e-12
+exact cone scan over Im S in [0.60, 6.00], 24 points: V in [9.82e-45, 1.60e-40]; |grad|_can <= 9.59e-23; D4 passes 24/24
+Re S axion scan: V in [1.81e-44, 1.81e-44]
+finite displacement, stiff mode: {'V_eps_0.0001': 1.7116523612493067e-15, 'V_eps_0.001': 1.5150098871495957e-13, 'V_eps_0.01': 8.643417190439915e-12}
+finite displacement along 12 physical null modes, eps up to 1e-2: V in [1.12e-20, 9.14e-11]
+
+====================================================================================================
+SADDLE SWEEP: 72 starts; |grad V| min 4.502e-24 median nan; with |grad| < 1e-8: 36; of those V < 1e-12: 18; V range [4.14e-42, 1.86e-06]
+stationary candidates with V > 1e-12 (i.e. NOT the supersymmetric locus): 18
+i=181 V=5.784e-12 |grad|=4.38e-09 ImS=2.076 max|Phi|^2=2.24e-06
+i=114 V=9.827e-12 |grad|=2.20e-11 ImS=1.505 max|Phi|^2=1.38e-11
+i=137 V=3.385e-11 |grad|=9.23e-09 ImS=1.220 max|Phi|^2=3.00e-06
+i=125 V=3.317e-12 |grad|=1.60e-09 ImS=5.393 max|Phi|^2=3.99e-06
+i=207 V=1.102e-11 |grad|=3.60e-09 ImS=1.887 max|Phi|^2=9.75e-07
+i=198 V=1.340e-11 |grad|=1.05e-09 ImS=1.371 max|Phi|^2=6.61e-08
+i=183 V=3.287e-12 |grad|=2.87e-09 ImS=2.064 max|Phi|^2=2.78e-06
+i=57 V=3.552e-10 |grad|=3.45e-09 ImS=4.006 max|Phi|^2=9.74e-03
+i=202 V=3.954e-12 |grad|=2.12e-09 ImS=4.111 max|Phi|^2=1.21e-06
+i=160 V=3.764e-12 |grad|=3.52e-09 ImS=2.335 max|Phi|^2=1.41e-05
+
+wrote tables.json

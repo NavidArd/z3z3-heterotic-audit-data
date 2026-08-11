@@ -1,0 +1,303 @@
+{
+ "n_fields": 258,
+ "n_singlets": 135,
+ "qX_census": {
+  "neg": 91,
+  "zero": 13,
+  "pos": 154
+ },
+ "real_direction_census": {
+  "neg": 182,
+  "zero_from_matter": 26,
+  "pos": 308
+ },
+ "tachyonic_by_gauge_class": {
+  "non_abelian_singlet": 56,
+  "non_abelian_charged": 35
+ },
+ "tachyonic_by_sector": {
+  "U": 7,
+  "T(0,1)": 3,
+  "T(0,2)": 21,
+  "T(1,2)": 24,
+  "T(2,1)": 18,
+  "T(2,2)": 18
+ },
+ "all_by_sector": {
+  "U": 15,
+  "T(0,1)": 33,
+  "T(0,2)": 48,
+  "T(1,2)": 54,
+  "T(2,1)": 45,
+  "T(2,2)": 63
+ },
+ "qX_values_negative": [
+  -5.0,
+  -4.666666666666667,
+  -4.0,
+  -3.3333333333333335,
+  -3.0,
+  -2.6666666666666665,
+  -2.0,
+  -1.6666666666666667,
+  -1.3333333333333333,
+  -1.0,
+  -0.6666666666666666,
+  -0.3333333333333333
+ ],
+ "distinct_qX": 24,
+ "locus_supports": [
+  {
+   "n_on": 215,
+   "n_on_qXneg": 88,
+   "n_on_qXpos": 120,
+   "n_on_qX0": 7,
+   "n_on_nonsinglet": 91
+  },
+  {
+   "n_on": 131,
+   "n_on_qXneg": 56,
+   "n_on_qXpos": 72,
+   "n_on_qX0": 3,
+   "n_on_nonsinglet": 0
+  },
+  {
+   "n_on": 132,
+   "n_on_qXneg": 53,
+   "n_on_qXpos": 76,
+   "n_on_qX0": 3,
+   "n_on_nonsinglet": 0
+  },
+  {
+   "n_on": 132,
+   "n_on_qXneg": 53,
+   "n_on_qXpos": 76,
+   "n_on_qX0": 3,
+   "n_on_nonsinglet": 0
+  },
+  {
+   "n_on": 123,
+   "n_on_qXneg": 47,
+   "n_on_qXpos": 76,
+   "n_on_qX0": 0,
+   "n_on_nonsinglet": 0
+  },
+  {
+   "n_on": 69,
+   "n_on_qXneg": 47,
+   "n_on_qXpos": 19,
+   "n_on_qX0": 3,
+   "n_on_nonsinglet": 0
+  },
+  {
+   "n_on": 7,
+   "n_on_qXneg": 6,
+   "n_on_qXpos": 0,
+   "n_on_qX0": 1,
+   "n_on_nonsinglet": 0
+  },
+  {
+   "n_on": 7,
+   "n_on_qXneg": 6,
+   "n_on_qXpos": 0,
+   "n_on_qX0": 1,
+   "n_on_nonsinglet": 0
+  },
+  {
+   "n_on": 126,
+   "n_on_qXneg": 53,
+   "n_on_qXpos": 73,
+   "n_on_qX0": 0,
+   "n_on_nonsinglet": 0
+  },
+  {
+   "n_on": 79,
+   "n_on_qXneg": 50,
+   "n_on_qXpos": 26,
+   "n_on_qX0": 3,
+   "n_on_nonsinglet": 0
+  },
+  {
+   "n_on": 257,
+   "n_on_qXneg": 90,
+   "n_on_qXpos": 154,
+   "n_on_qX0": 13,
+   "n_on_nonsinglet": 122
+  },
+  {
+   "n_on": 97,
+   "n_on_qXneg": 44,
+   "n_on_qXpos": 50,
+   "n_on_qX0": 3,
+   "n_on_nonsinglet": 0
+  },
+  {
+   "n_on": 120,
+   "n_on_qXneg": 56,
+   "n_on_qXpos": 61,
+   "n_on_qX0": 3,
+   "n_on_nonsinglet": 0
+  },
+  {
+   "n_on": 126,
+   "n_on_qXneg": 53,
+   "n_on_qXpos": 73,
+   "n_on_qX0": 0,
+   "n_on_nonsinglet": 0
+  },
+  {
+   "n_on": 132,
+   "n_on_qXneg": 53,
+   "n_on_qXpos": 76,
+   "n_on_qX0": 3,
+   "n_on_nonsinglet": 0
+  },
+  {
+   "n_on": 7,
+   "n_on_qXneg": 5,
+   "n_on_qXpos": 1,
+   "n_on_qX0": 1,
+   "n_on_nonsinglet": 0
+  },
+  {
+   "n_on": 62,
+   "n_on_qXneg": 49,
+   "n_on_qXpos": 10,
+   "n_on_qX0": 3,
+   "n_on_nonsinglet": 0
+  },
+  {
+   "n_on": 7,
+   "n_on_qXneg": 5,
+   "n_on_qXpos": 1,
+   "n_on_qX0": 1,
+   "n_on_nonsinglet": 0
+  },
+  {
+   "n_on": 54,
+   "n_on_qXneg": 38,
+   "n_on_qXpos": 13,
+   "n_on_qX0": 3,
+   "n_on_nonsinglet": 0
+  },
+  {
+   "n_on": 117,
+   "n_on_qXneg": 53,
+   "n_on_qXpos": 64,
+   "n_on_qX0": 0,
+   "n_on_nonsinglet": 0
+  },
+  {
+   "n_on": 235,
+   "n_on_qXneg": 85,
+   "n_on_qXpos": 137,
+   "n_on_qX0": 13,
+   "n_on_nonsinglet": 103
+  },
+  {
+   "n_on": 131,
+   "n_on_qXneg": 56,
+   "n_on_qXpos": 72,
+   "n_on_qX0": 3,
+   "n_on_nonsinglet": 0
+  },
+  {
+   "n_on": 132,
+   "n_on_qXneg": 53,
+   "n_on_qXpos": 76,
+   "n_on_qX0": 3,
+   "n_on_nonsinglet": 0
+  },
+  {
+   "n_on": 132,
+   "n_on_qXneg": 53,
+   "n_on_qXpos": 76,
+   "n_on_qX0": 3,
+   "n_on_nonsinglet": 0
+  },
+  {
+   "n_on": 132,
+   "n_on_qXneg": 53,
+   "n_on_qXpos": 76,
+   "n_on_qX0": 3,
+   "n_on_nonsinglet": 0
+  },
+  {
+   "n_on": 123,
+   "n_on_qXneg": 47,
+   "n_on_qXpos": 76,
+   "n_on_qX0": 0,
+   "n_on_nonsinglet": 0
+  },
+  {
+   "n_on": 69,
+   "n_on_qXneg": 47,
+   "n_on_qXpos": 19,
+   "n_on_qX0": 3,
+   "n_on_nonsinglet": 0
+  },
+  {
+   "n_on": 7,
+   "n_on_qXneg": 6,
+   "n_on_qXpos": 0,
+   "n_on_qX0": 1,
+   "n_on_nonsinglet": 0
+  },
+  {
+   "n_on": 7,
+   "n_on_qXneg": 6,
+   "n_on_qXpos": 0,
+   "n_on_qX0": 1,
+   "n_on_nonsinglet": 0
+  },
+  {
+   "n_on": 79,
+   "n_on_qXneg": 50,
+   "n_on_qXpos": 26,
+   "n_on_qX0": 3,
+   "n_on_nonsinglet": 0
+  },
+  {
+   "n_on": 257,
+   "n_on_qXneg": 90,
+   "n_on_qXpos": 154,
+   "n_on_qX0": 13,
+   "n_on_nonsinglet": 122
+  },
+  {
+   "n_on": 115,
+   "n_on_qXneg": 53,
+   "n_on_qXpos": 62,
+   "n_on_qX0": 0,
+   "n_on_nonsinglet": 0
+  },
+  {
+   "n_on": 48,
+   "n_on_qXneg": 14,
+   "n_on_qXpos": 31,
+   "n_on_qX0": 3,
+   "n_on_nonsinglet": 0
+  },
+  {
+   "n_on": 60,
+   "n_on_qXneg": 38,
+   "n_on_qXpos": 19,
+   "n_on_qX0": 3,
+   "n_on_nonsinglet": 0
+  },
+  {
+   "n_on": 61,
+   "n_on_qXneg": 50,
+   "n_on_qXpos": 11,
+   "n_on_qX0": 0,
+   "n_on_nonsinglet": 0
+  },
+  {
+   "n_on": 8,
+   "n_on_qXneg": 7,
+   "n_on_qXpos": 0,
+   "n_on_qX0": 1,
+   "n_on_nonsinglet": 0
+  }
+ ]
+}

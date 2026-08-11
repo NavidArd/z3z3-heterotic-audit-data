@@ -1,0 +1,9 @@
+cd MSSM45
+cd couplings
+create coupling(F F F)
+wait(10)
+print superpotential
+cd ..
+cd ..
+exit
+yes

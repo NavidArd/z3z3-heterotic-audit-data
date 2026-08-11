@@ -1,0 +1,479 @@
+
+  ###########################################################################
+  #  The C++ Orbifolder                                                     #
+  #  Version: 1.2.1                                                         #
+  #  by H.P. Nilles, S. Ramos-Sanchez, P.K.S. Vaudrevange and A. Wingerter  #
+  ###########################################################################
+
+
+  Load orbifolds from file "/orbifolder/Z3xZ3_1_1-1WL-77PatricksModels.txt".
+  77 orbifolds loaded.
+
+/> /MSSM61> /MSSM61/couplings> 
+  New child process "PID 8" from command "create coupling(F_157 F_109 F_4)".
+
+/MSSM61/couplings> 
+  New child process "PID 9" from command "create coupling(F_157 F_127 F_4)".
+
+/MSSM61/couplings> 
+  New child process "PID 10" from command "create coupling(F_157 F_145 F_4)".
+
+/MSSM61/couplings> 
+  New child process "PID 11" from command "create coupling(F_172 F_109 F_4)".
+
+/MSSM61/couplings> 
+  New child process "PID 12" from command "create coupling(F_172 F_127 F_4)".
+
+/MSSM61/couplings> 
+  New child process "PID 13" from command "create coupling(F_172 F_145 F_4)".
+
+/MSSM61/couplings> 
+  Waiting for child processes to finish...
+
+  PID 8 done: "create coupling(F_157 F_109 F_4)" TIME: 00:00:02
+
+  1 couplings created.
+
+
+  PID 9 done: "create coupling(F_157 F_127 F_4)" TIME: 00:00:02
+
+  0 couplings created.
+
+
+  PID 10 done: "create coupling(F_157 F_145 F_4)" TIME: 00:00:01
+
+  0 couplings created.
+
+
+  PID 11 done: "create coupling(F_172 F_109 F_4)" TIME: 00:00:01
+
+  0 couplings created.
+
+
+  PID 12 done: "create coupling(F_172 F_127 F_4)" TIME: 00:00:01
+
+  0 couplings created.
+
+
+  PID 13 done: "create coupling(F_172 F_145 F_4)" TIME: 00:00:01
+
+  1 couplings created.
+
+  waiting done.
+/MSSM61/couplings> 
+  New child process "PID 38" from command "create coupling(F_187 F_109 F_4)".
+
+/MSSM61/couplings> 
+  New child process "PID 39" from command "create coupling(F_187 F_127 F_4)".
+
+/MSSM61/couplings> 
+  New child process "PID 40" from command "create coupling(F_187 F_145 F_4)".
+
+/MSSM61/couplings> 
+  New child process "PID 41" from command "create coupling(F_111 F_158 F_4)".
+
+/MSSM61/couplings> 
+  New child process "PID 42" from command "create coupling(F_111 F_173 F_4)".
+
+/MSSM61/couplings> 
+  New child process "PID 43" from command "create coupling(F_111 F_188 F_4)".
+
+/MSSM61/couplings> 
+  Waiting for child processes to finish...
+
+  PID 38 done: "create coupling(F_187 F_109 F_4)" TIME: 00:00:01
+
+  0 couplings created.
+
+
+  PID 39 done: "create coupling(F_187 F_127 F_4)" TIME: 00:00:01
+
+  1 couplings created.
+
+
+  PID 40 done: "create coupling(F_187 F_145 F_4)" TIME: 00:00:01
+
+  0 couplings created.
+
+
+  PID 41 done: "create coupling(F_111 F_158 F_4)" TIME: 00:00:01
+
+  1 couplings created.
+
+
+  PID 42 done: "create coupling(F_111 F_173 F_4)" TIME: 00:00:01
+
+  0 couplings created.
+
+
+  PID 43 done: "create coupling(F_111 F_188 F_4)" TIME: 00:00:01
+
+  0 couplings created.
+
+  waiting done.
+/MSSM61/couplings> 
+  New child process "PID 68" from command "create coupling(F_129 F_158 F_4)".
+
+/MSSM61/couplings> 
+  New child process "PID 69" from command "create coupling(F_129 F_173 F_4)".
+
+/MSSM61/couplings> 
+  New child process "PID 70" from command "create coupling(F_129 F_188 F_4)".
+
+/MSSM61/couplings> 
+  New child process "PID 71" from command "create coupling(F_147 F_158 F_4)".
+
+/MSSM61/couplings> 
+  New child process "PID 72" from command "create coupling(F_147 F_173 F_4)".
+
+/MSSM61/couplings> 
+  New child process "PID 73" from command "create coupling(F_147 F_188 F_4)".
+
+/MSSM61/couplings> 
+  Waiting for child processes to finish...
+
+  PID 68 done: "create coupling(F_129 F_158 F_4)" TIME: 00:00:01
+
+  0 couplings created.
+
+
+  PID 69 done: "create coupling(F_129 F_173 F_4)" TIME: 00:00:01
+
+  0 couplings created.
+
+
+  PID 70 done: "create coupling(F_129 F_188 F_4)" TIME: 00:00:01
+
+  1 couplings created.
+
+
+  PID 71 done: "create coupling(F_147 F_158 F_4)" TIME: 00:00:01
+
+  0 couplings created.
+
+
+  PID 72 done: "create coupling(F_147 F_173 F_4)" TIME: 00:00:01
+
+  1 couplings created.
+
+
+  PID 73 done: "create coupling(F_147 F_188 F_4)" TIME: 00:00:01
+
+  0 couplings created.
+
+  waiting done.
+/MSSM61/couplings> 
+  New child process "PID 98" from command "create coupling(F_157 F_159 F_14)".
+
+/MSSM61/couplings> 
+  New child process "PID 99" from command "create coupling(F_157 F_174 F_14)".
+
+/MSSM61/couplings> 
+  New child process "PID 100" from command "create coupling(F_157 F_189 F_14)".
+
+/MSSM61/couplings> 
+  New child process "PID 101" from command "create coupling(F_172 F_159 F_14)".
+
+/MSSM61/couplings> 
+  New child process "PID 102" from command "create coupling(F_172 F_174 F_14)".
+
+/MSSM61/couplings> 
+  New child process "PID 103" from command "create coupling(F_172 F_189 F_14)".
+
+/MSSM61/couplings> 
+  Waiting for child processes to finish...
+
+  PID 98 done: "create coupling(F_157 F_159 F_14)" TIME: 00:00:01
+
+  0 couplings created.
+
+
+  PID 100 done: "create coupling(F_157 F_189 F_14)" TIME: 00:00:01
+
+  0 couplings created.
+
+
+  PID 101 done: "create coupling(F_172 F_159 F_14)" TIME: 00:00:01
+
+  0 couplings created.
+
+
+  PID 102 done: "create coupling(F_172 F_174 F_14)" TIME: 00:00:01
+
+  0 couplings created.
+
+
+  PID 103 done: "create coupling(F_172 F_189 F_14)" TIME: 00:00:01
+
+  0 couplings created.
+
+.
+  PID 99 done: "create coupling(F_157 F_174 F_14)" TIME: 00:00:03
+
+  0 couplings created.
+
+  waiting done.
+/MSSM61/couplings> 
+  New child process "PID 128" from command "create coupling(F_187 F_159 F_14)".
+
+/MSSM61/couplings> 
+  New child process "PID 129" from command "create coupling(F_187 F_174 F_14)".
+
+/MSSM61/couplings> 
+  New child process "PID 130" from command "create coupling(F_187 F_189 F_14)".
+
+/MSSM61/couplings> 
+  New child process "PID 131" from command "create coupling(F_13 F_15 F_14)".
+
+/MSSM61/couplings> 
+  Waiting for child processes to finish...
+
+  PID 128 done: "create coupling(F_187 F_159 F_14)" TIME: 00:00:01
+
+  0 couplings created.
+
+
+  PID 129 done: "create coupling(F_187 F_174 F_14)" TIME: 00:00:01
+
+  0 couplings created.
+
+
+  PID 130 done: "create coupling(F_187 F_189 F_14)" TIME: 00:00:01
+
+  0 couplings created.
+
+
+  PID 131 done: "create coupling(F_13 F_15 F_14)" TIME: 00:00:01
+
+  1 couplings created.
+
+  waiting done.
+/MSSM61/couplings> 
+  New child process "PID 148" from command "create coupling(F_157 F_159 F_152)".
+
+/MSSM61/couplings> 
+  New child process "PID 149" from command "create coupling(F_157 F_159 F_153)".
+
+/MSSM61/couplings> 
+  New child process "PID 150" from command "create coupling(F_157 F_159 F_167)".
+
+/MSSM61/couplings> 
+  New child process "PID 151" from command "create coupling(F_157 F_159 F_168)".
+
+/MSSM61/couplings> 
+  New child process "PID 152" from command "create coupling(F_157 F_159 F_182)".
+
+/MSSM61/couplings> 
+  New child process "PID 153" from command "create coupling(F_157 F_159 F_183)".
+
+/MSSM61/couplings> 
+  Waiting for child processes to finish...
+
+  PID 148 done: "create coupling(F_157 F_159 F_152)" TIME: 00:00:01
+
+  0 couplings created.
+
+
+  PID 149 done: "create coupling(F_157 F_159 F_153)" TIME: 00:00:01
+
+  0 couplings created.
+
+
+  PID 150 done: "create coupling(F_157 F_159 F_167)" TIME: 00:00:01
+
+  0 couplings created.
+
+
+  PID 151 done: "create coupling(F_157 F_159 F_168)" TIME: 00:00:01
+
+  0 couplings created.
+
+
+  PID 152 done: "create coupling(F_157 F_159 F_182)" TIME: 00:00:01
+
+  0 couplings created.
+
+
+  PID 153 done: "create coupling(F_157 F_159 F_183)" TIME: 00:00:01
+
+  0 couplings created.
+
+  waiting done.
+/MSSM61/couplings> 
+  New child process "PID 178" from command "create coupling(F_157 F_51 F_4)".
+
+/MSSM61/couplings> 
+  New child process "PID 179" from command "create coupling(F_157 F_57 F_4)".
+
+/MSSM61/couplings> 
+  New child process "PID 180" from command "create coupling(F_157 F_67 F_4)".
+
+/MSSM61/couplings> 
+  New child process "PID 181" from command "create coupling(F_172 F_51 F_4)".
+
+/MSSM61/couplings> 
+  New child process "PID 182" from command "create coupling(F_172 F_57 F_4)".
+
+/MSSM61/couplings> 
+  New child process "PID 183" from command "create coupling(F_172 F_67 F_4)".
+
+/MSSM61/couplings> 
+  Waiting for child processes to finish...
+
+  PID 180 done: "create coupling(F_157 F_67 F_4)" TIME: 00:00:01
+
+  0 couplings created.
+
+
+  PID 181 done: "create coupling(F_172 F_51 F_4)" TIME: 00:00:01
+
+  0 couplings created.
+
+
+  PID 182 done: "create coupling(F_172 F_57 F_4)" TIME: 00:00:01
+
+  0 couplings created.
+
+
+  PID 183 done: "create coupling(F_172 F_67 F_4)" TIME: 00:00:01
+
+  0 couplings created.
+
+.
+  PID 178 done: "create coupling(F_157 F_51 F_4)" TIME: 00:00:03
+
+  0 couplings created.
+
+
+  PID 179 done: "create coupling(F_157 F_57 F_4)" TIME: 00:00:03
+
+  0 couplings created.
+
+  waiting done.
+/MSSM61/couplings> 
+  New child process "PID 208" from command "create coupling(F_187 F_51 F_4)".
+
+/MSSM61/couplings> 
+  New child process "PID 209" from command "create coupling(F_187 F_57 F_4)".
+
+/MSSM61/couplings> 
+  New child process "PID 210" from command "create coupling(F_187 F_67 F_4)".
+
+/MSSM61/couplings> 
+  New child process "PID 211" from command "create coupling(F_16 F_210 F_4)".
+
+/MSSM61/couplings> 
+  New child process "PID 212" from command "create coupling(F_16 F_231 F_4)".
+
+/MSSM61/couplings> 
+  New child process "PID 213" from command "create coupling(F_16 F_252 F_4)".
+
+/MSSM61/couplings> 
+  Waiting for child processes to finish...
+
+  PID 208 done: "create coupling(F_187 F_51 F_4)" TIME: 00:00:01
+
+  0 couplings created.
+
+
+  PID 209 done: "create coupling(F_187 F_57 F_4)" TIME: 00:00:01
+
+  0 couplings created.
+
+
+  PID 210 done: "create coupling(F_187 F_67 F_4)" TIME: 00:00:01
+
+  0 couplings created.
+
+
+  PID 211 done: "create coupling(F_16 F_210 F_4)" TIME: 00:00:01
+
+  0 couplings created.
+
+
+  PID 212 done: "create coupling(F_16 F_231 F_4)" TIME: 00:00:01
+
+  0 couplings created.
+
+
+  PID 213 done: "create coupling(F_16 F_252 F_4)" TIME: 00:00:01
+
+  0 couplings created.
+
+  waiting done.
+/MSSM61/couplings> 
+  New child process "PID 238" from command "create coupling(F_27 F_210 F_4)".
+
+/MSSM61/couplings> 
+  New child process "PID 239" from command "create coupling(F_27 F_231 F_4)".
+
+/MSSM61/couplings> 
+  New child process "PID 240" from command "create coupling(F_27 F_252 F_4)".
+
+/MSSM61/couplings> 
+  New child process "PID 241" from command "create coupling(F_38 F_210 F_4)".
+
+/MSSM61/couplings> 
+  New child process "PID 242" from command "create coupling(F_38 F_231 F_4)".
+
+/MSSM61/couplings> 
+  New child process "PID 243" from command "create coupling(F_38 F_252 F_4)".
+
+/MSSM61/couplings> 
+  Waiting for child processes to finish...
+
+  PID 238 done: "create coupling(F_27 F_210 F_4)" TIME: 00:00:01
+
+  0 couplings created.
+
+
+  PID 239 done: "create coupling(F_27 F_231 F_4)" TIME: 00:00:01
+
+  0 couplings created.
+
+
+  PID 240 done: "create coupling(F_27 F_252 F_4)" TIME: 00:00:01
+
+  0 couplings created.
+
+
+  PID 241 done: "create coupling(F_38 F_210 F_4)" TIME: 00:00:01
+
+  0 couplings created.
+
+
+  PID 242 done: "create coupling(F_38 F_231 F_4)" TIME: 00:00:01
+
+  0 couplings created.
+
+
+  PID 243 done: "create coupling(F_38 F_252 F_4)" TIME: 00:00:01
+
+  0 couplings created.
+
+  waiting done.
+/MSSM61/couplings> 
+  W = F_4 F_109 F_157 + F_4 F_145 F_172 + F_4 F_127 F_187 + F_4 F_111 F_158 + F_4 F_129 F_188
+      + F_4 F_147 F_173 + F_13 F_14 F_15
+
+/MSSM61/couplings> 
+  Couplings involving F_157 F_109:
+
+  W = F_4 F_109 F_157
+
+/MSSM61/couplings> 
+  Couplings involving F_111 F_158:
+
+  W = F_4 F_111 F_158
+
+/MSSM61/couplings> 
+  Couplings involving F_13 F_15:
+
+  W = F_13 F_14 F_15
+
+/MSSM61/couplings> /MSSM61> /> 
+  Do you really want to quit? Type "yes" to quit or "no" to continue.
+
+/> 
+  End.
+

@@ -1,0 +1,27 @@
+saddle candidates with V > 1e-12 and |grad| < 1e-7 : 23 of 72
+1/23 i=125 V 3.317e-12 -> 3.317e-12 | |g| 1.60e-09 -> 1.60e-09 | wall 0 (KKT-active 0) | neg 165 zero 5 | 9 s
+2/23 i=137 V 3.385e-11 -> 2.913e-11 | |g| 9.23e-09 -> 8.17e-09 | wall 0 (KKT-active 0) | neg 145 zero 4 | 10 s
+3/23 i=201 V 3.233e-11 -> 3.220e-11 | |g| 1.13e-08 -> 1.12e-08 | wall 0 (KKT-active 0) | neg 117 zero 3 | 10 s
+4/23 i= 62 V 2.679e-09 -> 2.679e-09 | |g| 4.53e-08 -> 4.53e-08 | wall 0 (KKT-active 0) | neg 141 zero 4 | 11 s
+5/23 i=207 V 1.102e-11 -> 1.010e-11 | |g| 3.60e-09 -> 3.23e-09 | wall 0 (KKT-active 0) | neg 127 zero 4 | 14 s
+6/23 i=181 V 5.784e-12 -> 1.490e-12 | |g| 4.38e-09 -> 2.21e-09 | wall 0 (KKT-active 0) | neg 209 zero 5 | 16 s
+7/23 i=198 V 1.340e-11 -> 1.014e-11 | |g| 1.05e-09 -> 8.63e-10 | wall 0 (KKT-active 0) | neg 162 zero 7 | 16 s
+8/23 i=183 V 3.287e-12 -> 2.127e-12 | |g| 2.87e-09 -> 2.51e-09 | wall 0 (KKT-active 0) | neg 276 zero 5 | 16 s
+9/23 i= 54 V 4.591e-11 -> 4.591e-11 | |g| 7.10e-09 -> 7.10e-09 | wall 0 (KKT-active 0) | neg 157 zero 4 | 18 s
+10/23 i= 57 V 3.552e-10 -> 3.344e-10 | |g| 3.45e-09 -> 3.32e-09 | wall 0 (KKT-active 0) | neg 162 zero 3 | 19 s
+11/23 i=160 V 3.764e-12 -> 6.992e-13 | |g| 3.52e-09 -> 3.74e-10 | wall 0 (KKT-active 0) | neg 180 zero 7 | 20 s
+12/23 i=124 V 4.661e-12 -> 5.141e-12 | |g| 2.32e-09 -> 2.23e-09 | wall 0 (KKT-active 0) | neg 152 zero 5 | 24 s
+13/23 i= 49 V 5.904e-10 -> 5.904e-10 | |g| 9.00e-09 -> 9.00e-09 | wall 0 (KKT-active 0) | neg 136 zero 4 | 26 s
+14/23 i=143 V 1.087e-10 -> 1.233e-11 | |g| 2.88e-08 -> 6.46e-09 | wall 0 (KKT-active 0) | neg 170 zero 4 | 26 s
+15/23 i=165 V 1.147e-12 -> 5.223e-14 | |g| 1.13e-09 -> 1.50e-10 | wall 0 (KKT-active 0) | neg 190 zero 8 | 28 s
+16/23 i=197 V 3.097e-10 -> 3.363e-10 | |g| 5.84e-08 -> 5.67e-08 | wall 0 (KKT-active 0) | neg 121 zero 3 | 30 s
+17/23 i=114 V 9.827e-12 -> 1.551e-13 | |g| 2.20e-11 -> 7.75e-14 | wall 0 (KKT-active 0) | neg 182 zero 33 | 31 s
+18/23 i=126 V 6.443e-11 -> 1.119e-13 | |g| 1.91e-08 -> 1.49e-11 | wall 0 (KKT-active 0) | neg 165 zero 7 | 33 s
+19/23 i=128 V 1.929e-11 -> 9.974e-13 | |g| 4.53e-10 -> 8.66e-11 | wall 0 (KKT-active 0) | neg 168 zero 7 | 36 s
+20/23 i=210 V 1.295e-12 -> 3.978e-13 | |g| 3.21e-10 -> 9.13e-11 | wall 0 (KKT-active 0) | neg 140 zero 7 | 38 s
+21/23 i=170 V 1.052e-12 -> 5.111e-14 | |g| 1.03e-09 -> 4.59e-11 | wall 0 (KKT-active 0) | neg 170 zero 8 | 42 s
+22/23 i=202 V 3.954e-12 -> 1.732e-13 | |g| 2.12e-09 -> 9.92e-11 | wall 0 (KKT-active 0) | neg 102 zero 6 | 43 s
+23/23 i=158 V 7.795e-12 -> 1.398e-16 | |g| 5.77e-09 -> 3.84e-12 | wall 0 (KKT-active 0) | neg 291 zero 8 | 48 s
+
+GENUINE non-supersymmetric stationary points (|grad| < 1e-12, no active box constraint, V > 1e-12): 0 of 23
+KKT-active (box wall) candidates: 0; unconverged (|grad| >= 1e-12): 22

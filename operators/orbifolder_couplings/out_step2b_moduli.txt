@@ -1,0 +1,86 @@
+
+  ###########################################################################
+  #  The C++ Orbifolder                                                     #
+  #  Version: 1.2.1                                                         #
+  #  by H.P. Nilles, S. Ramos-Sanchez, P.K.S. Vaudrevange and A. Wingerter  #
+  ###########################################################################
+
+
+  Load orbifolds from file "/orbifolder/Z3xZ3_1_1-1WL-77PatricksModels.txt".
+  77 orbifolds loaded.
+
+/> /MSSM61> /MSSM61/couplings> 
+  New child process "PID 8" from command "create coupling(F_157 F_109 F_4)".
+
+/MSSM61/couplings> 
+  New child process "PID 9" from command "create coupling(F_172 F_145 F_4)".
+
+/MSSM61/couplings> 
+  New child process "PID 10" from command "create coupling(F_187 F_127 F_4)".
+
+/MSSM61/couplings> 
+  New child process "PID 11" from command "create coupling(F_111 F_158 F_4)".
+
+/MSSM61/couplings> 
+  New child process "PID 12" from command "create coupling(F_129 F_188 F_4)".
+
+/MSSM61/couplings> 
+  New child process "PID 13" from command "create coupling(F_147 F_173 F_4)".
+
+/MSSM61/couplings> 
+  New child process "PID 14" from command "create coupling(F_13 F_15 F_14)".
+
+/MSSM61/couplings> 
+  Waiting for child processes to finish...
+
+  PID 8 done: "create coupling(F_157 F_109 F_4)" TIME: 00:00:01
+
+  1 couplings created.
+
+
+  PID 9 done: "create coupling(F_172 F_145 F_4)" TIME: 00:00:01
+
+  1 couplings created.
+
+
+  PID 10 done: "create coupling(F_187 F_127 F_4)" TIME: 00:00:01
+
+  1 couplings created.
+
+
+  PID 11 done: "create coupling(F_111 F_158 F_4)" TIME: 00:00:01
+
+  1 couplings created.
+
+
+  PID 12 done: "create coupling(F_129 F_188 F_4)" TIME: 00:00:01
+
+  1 couplings created.
+
+
+  PID 13 done: "create coupling(F_147 F_173 F_4)" TIME: 00:00:01
+
+  1 couplings created.
+
+
+  PID 14 done: "create coupling(F_13 F_15 F_14)" TIME: 00:00:01
+
+  1 couplings created.
+
+  waiting done.
+/MSSM61/couplings> 
+  W = F_4 F_109 F_157 + F_4 F_145 F_172 + F_4 F_127 F_187
+      + F_4 F_111 F_158 + F_4 F_129 F_188 + F_4 F_147 F_173
+      + F_13 F_14 F_15
+
+/MSSM61/couplings> 
+  W_eff = F_4 F_109 F_157 + F_4 F_145 F_172 + F_4 F_127 F_187
+          + F_4 F_111 F_158 + F_4 F_129 F_188 + F_4 F_147 F_173
+          + F_13 F_14 F_15
+
+/MSSM61/couplings> /MSSM61> /> 
+  Do you really want to quit? Type "yes" to quit or "no" to continue.
+
+/> 
+  End.
+

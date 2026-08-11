@@ -1,0 +1,202 @@
+
+  ###########################################################################
+  #  The C++ Orbifolder                                                     #
+  #  Version: 1.2.1                                                         #
+  #  by H.P. Nilles, S. Ramos-Sanchez, P.K.S. Vaudrevange and A. Wingerter  #
+  ###########################################################################
+
+
+  Load orbifolds from file "/orbifolder/Z3xZ3_1_1-1WL-77PatricksModels.txt".
+  77 orbifolds loaded.
+
+/> /MSSM16> /MSSM16/gauge group> 
+  Gauge group in vev-configuration "TestConfig1": SU(3) x SU(2) and SU(4) x SU(2) x SU(2) and U(1)_1 x U(1)_2 x U(1)_3 x U(1)_4 x U(1)_5 x U(1)_6 x U(1)_7 x U(1)_8
+
+/MSSM16/gauge group> 
+  U(1) generators:
+    (    5,     0,     0,     0,    -1,     1,     5,    -2),  (    0,    -1,    -1,     2,     0,     0,     0,     0)  
+    (   -1,    -2,     0,     0,     0,     0,     1,     0),  (    0,     0,     0,     0,     0,     0,     0,     0)  
+    (   13,   -10,    30,    30,    30,     0,    -7,     0),  (    0,     0,     0,     0,     0,     0,     0,     0)  
+    (  -65,    50,  -150,  -150,   353,   503,    35,     0),  (    0,     0,     0,     0,     0,     0,     0,     0)  
+    (   23,     7,   -21,   -21,    43,   -43,    37,   107),  (    0,     0,     0,     0,     0,     0,     0,     0)  
+    (  -15,     0,     0,     0,     3,    -3,   -15,     6),  (    0,   -28,   -28,    56,     0,     0,     0,     0)  
+    (    0,     0,     0,     0,     0,     0,     0,     0),  (    0,     2,     2,     2,     3,     3,     0,     0)  
+    (    0,     0,     0,     0,     0,     0,     0,     0),  (    5,     1,     1,     1,    -1,    -1,     5,     5)  
+
+/MSSM16/gauge group> 
+  Simple roots:
+    (    0,     0,     1,    -1,     0,     0,     0,     0),  (    0,     0,     0,     0,     0,     0,     0,     0)
+    (  1/2,  -1/2,  -1/2,   1/2,  -1/2,   1/2,  -1/2,   1/2),  (    0,     0,     0,     0,     0,     0,     0,     0)
+    (  1/2,  -1/2,  -1/2,  -1/2,   1/2,  -1/2,  -1/2,  -1/2),  (    0,     0,     0,     0,     0,     0,     0,     0)
+    (    0,     0,     0,     0,     0,     0,     0,     0),  (    0,     0,     0,     0,     0,     0,     1,    -1)
+    (    0,     0,     0,     0,     0,     0,     0,     0),  (  1/2,  -1/2,  -1/2,  -1/2,   1/2,   1/2,  -1/2,   1/2)
+    (    0,     0,     0,     0,     0,     0,     0,     0),  (  1/2,   1/2,   1/2,   1/2,  -1/2,  -1/2,  -1/2,  -1/2)
+    (    0,     0,     0,     0,     0,     0,     0,     0),  (    0,     1,    -1,     0,     0,     0,     0,     0)
+    (    0,     0,     0,     0,     0,     0,     0,     0),  (    0,     0,     0,     0,     1,    -1,     0,     0)
+
+/MSSM16/gauge group> 
+  SU(N)^3 anomaly:
+    1-th gauge group factor A2: tr cubic    = 0/1
+    2-th gauge group factor A1: #(doublets) = 90
+    3-th gauge group factor A3: tr cubic    = 0/1
+    4-th gauge group factor A1: #(doublets) = 54
+    5-th gauge group factor A1: #(doublets) = 60
+
+  U(1)_i - U(1)_i - U(1)_i, U(1)_i - U(1)_j - U(1)_j and U(1)_i - grav. - grav. anomalies:
+    tr Q_1       = 744/1
+    tr Q_1^3     = 11532/1
+    tr Q_1 Q_2^2 = 372/1
+    tr Q_1 Q_3^2 = 187116/1
+    tr Q_1 Q_4^2 = 26695216/1
+    tr Q_1 Q_5^2 = 1114512/1
+    tr Q_1 Q_6^2 = 322896/1
+    tr Q_1 Q_7^2 = 1860/1
+    tr Q_1 Q_8^2 = 4960/1
+    tr Q_2       = 0/1
+    tr Q_2^3     = 0/1
+    tr Q_2 Q_1^2 = 0/1
+    tr Q_2 Q_3^2 = 0/1
+    tr Q_2 Q_4^2 = 0/1
+    tr Q_2 Q_5^2 = 0/1
+    tr Q_2 Q_6^2 = 0/1
+    tr Q_2 Q_7^2 = 0/1
+    tr Q_2 Q_8^2 = 0/1
+    tr Q_3       = 0/1
+    tr Q_3^3     = 0/1
+    tr Q_3 Q_1^2 = 0/1
+    tr Q_3 Q_2^2 = 0/1
+    tr Q_3 Q_4^2 = 0/1
+    tr Q_3 Q_5^2 = 0/1
+    tr Q_3 Q_6^2 = 0/1
+    tr Q_3 Q_7^2 = 0/1
+    tr Q_3 Q_8^2 = 0/1
+    tr Q_4       = 0/1
+    tr Q_4^3     = 0/1
+    tr Q_4 Q_1^2 = 0/1
+    tr Q_4 Q_2^2 = 0/1
+    tr Q_4 Q_3^2 = 0/1
+    tr Q_4 Q_5^2 = 0/1
+    tr Q_4 Q_6^2 = 0/1
+    tr Q_4 Q_7^2 = 0/1
+    tr Q_4 Q_8^2 = 0/1
+    tr Q_5       = 0/1
+    tr Q_5^3     = 0/1
+    tr Q_5 Q_1^2 = 0/1
+    tr Q_5 Q_2^2 = 0/1
+    tr Q_5 Q_3^2 = 0/1
+    tr Q_5 Q_4^2 = 0/1
+    tr Q_5 Q_6^2 = 0/1
+    tr Q_5 Q_7^2 = 0/1
+    tr Q_5 Q_8^2 = 0/1
+    tr Q_6       = 0/1
+    tr Q_6^3     = 0/1
+    tr Q_6 Q_1^2 = 0/1
+    tr Q_6 Q_2^2 = 0/1
+    tr Q_6 Q_3^2 = 0/1
+    tr Q_6 Q_4^2 = 0/1
+    tr Q_6 Q_5^2 = 0/1
+    tr Q_6 Q_7^2 = 0/1
+    tr Q_6 Q_8^2 = 0/1
+    tr Q_7       = 0/1
+    tr Q_7^3     = 0/1
+    tr Q_7 Q_1^2 = 0/1
+    tr Q_7 Q_2^2 = 0/1
+    tr Q_7 Q_3^2 = 0/1
+    tr Q_7 Q_4^2 = 0/1
+    tr Q_7 Q_5^2 = 0/1
+    tr Q_7 Q_6^2 = 0/1
+    tr Q_7 Q_8^2 = 0/1
+    tr Q_8       = 0/1
+    tr Q_8^3     = 0/1
+    tr Q_8 Q_1^2 = 0/1
+    tr Q_8 Q_2^2 = 0/1
+    tr Q_8 Q_3^2 = 0/1
+    tr Q_8 Q_4^2 = 0/1
+    tr Q_8 Q_5^2 = 0/1
+    tr Q_8 Q_6^2 = 0/1
+    tr Q_8 Q_7^2 = 0/1
+
+  G - G - U(1)_j anomalies for G = SU(N), SO(N) or E_N:
+    tr l(rep. of A2) Q_1 = 62/1
+    tr l(rep. of A2) Q_2 = 0/1
+    tr l(rep. of A2) Q_3 = 0/1
+    tr l(rep. of A2) Q_4 = 0/1
+    tr l(rep. of A2) Q_5 = 0/1
+    tr l(rep. of A2) Q_6 = 0/1
+    tr l(rep. of A2) Q_7 = 0/1
+    tr l(rep. of A2) Q_8 = 0/1
+    tr l(rep. of A1) Q_1 = 62/1
+    tr l(rep. of A1) Q_2 = 0/1
+    tr l(rep. of A1) Q_3 = 0/1
+    tr l(rep. of A1) Q_4 = 0/1
+    tr l(rep. of A1) Q_5 = 0/1
+    tr l(rep. of A1) Q_6 = 0/1
+    tr l(rep. of A1) Q_7 = 0/1
+    tr l(rep. of A1) Q_8 = 0/1
+    tr l(rep. of A3) Q_1 = 62/1
+    tr l(rep. of A3) Q_2 = 0/1
+    tr l(rep. of A3) Q_3 = 0/1
+    tr l(rep. of A3) Q_4 = 0/1
+    tr l(rep. of A3) Q_5 = 0/1
+    tr l(rep. of A3) Q_6 = 0/1
+    tr l(rep. of A3) Q_7 = 0/1
+    tr l(rep. of A3) Q_8 = 0/1
+    tr l(rep. of A1) Q_1 = 62/1
+    tr l(rep. of A1) Q_2 = 0/1
+    tr l(rep. of A1) Q_3 = 0/1
+    tr l(rep. of A1) Q_4 = 0/1
+    tr l(rep. of A1) Q_5 = 0/1
+    tr l(rep. of A1) Q_6 = 0/1
+    tr l(rep. of A1) Q_7 = 0/1
+    tr l(rep. of A1) Q_8 = 0/1
+    tr l(rep. of A1) Q_1 = 62/1
+    tr l(rep. of A1) Q_2 = 0/1
+    tr l(rep. of A1) Q_3 = 0/1
+    tr l(rep. of A1) Q_4 = 0/1
+    tr l(rep. of A1) Q_5 = 0/1
+    tr l(rep. of A1) Q_6 = 0/1
+    tr l(rep. of A1) Q_7 = 0/1
+    tr l(rep. of A1) Q_8 = 0/1
+
+  All anomalies are universal, i.e. their ratios are OK.
+
+/MSSM16/gauge group> /MSSM16> /MSSM16/vev-config> 
+  Analyzing vev-configuration "TestConfig1" ...
+
+  Hypercharge generator:
+( -5/12,  -7/12,  -1/4,  -1/4,  -1/12,   1/12,   5/12,   1/12),  (    0,     0,     0,     0,     0,     0,     0,     0)
+  SU(5) origin:
+(    0,     0,     1,    -1,     0,     0,     0,     0),  (    0,     0,     0,     0,     0,     0,     0,     0)
+(  1/2,  -1/2,  -1/2,   1/2,  -1/2,   1/2,  -1/2,   1/2),  (    0,     0,     0,     0,     0,     0,     0,     0)
+(  1/2,  -1/2,  -1/2,  -1/2,   1/2,  -1/2,  -1/2,  -1/2),  (    0,     0,     0,     0,     0,     0,     0,     0)
+(   -1,     0,     0,     0,     0,     0,     1,     0),  (    0,     0,     0,     0,     0,     0,     0,     0)
+  One vev-configuration identified, labeled "SMConfig1" and selected.
+  Using label #2 of the fields.
+
+  Gauge group in vev-configuration "SMConfig1": SU(3)_C x SU(2)_L and U(1)_Y
+
+    7 (  3,  1)_l  U(1) : (  1/3)  d_1 - d_7 
+  136 (  1,  1)_l  U(1) : (    0)  n_1 - n_68 
+   10 ( -3,  1)_l  U(1) : ( -1/3)  bd_1 - bd_7 
+    1 (  1,  1)_l  U(1) : (    1)  e_1 
+    1 ( -3,  2)_l  U(1) : (  1/6)  bq_1 
+    4 (  3,  2)_l  U(1) : ( -1/6)  q_1 - q_4 
+    4 (  1,  1)_l  U(1) : (   -1)  be_1 - be_4 
+    3 ( -3,  1)_l  U(1) : (  1/3)  v_1 - v_3 
+   78 (  1,  1)_l  U(1) : ( -1/3)  w_1 - w_57 
+   30 (  1,  2)_l  U(1) : (  1/6)  x_1 - x_27 
+   78 (  1,  1)_l  U(1) : (  1/3)  bw_1 - bw_42 
+   30 (  1,  2)_l  U(1) : ( -1/6)  bx_1 - bx_15 
+    9 (  1,  2)_l  U(1) : (  1/2)  l_1 - l_6 
+    3 (  1,  1)_l  U(1) : ( -2/3)  y_1 - y_3 
+    3 (  3,  1)_l  U(1) : ( -1/3)  bv_1 - bv_3 
+    6 (  1,  2)_l  U(1) : ( -1/2)  bl_1 - bl_6 
+    3 (  1,  1)_l  U(1) : (  2/3)  by_1 - by_3 
+    3 ( -3,  1)_l  U(1) : (  2/3)  bu_1 - bu_3 
+
+/MSSM16/vev-config> /MSSM16> 
+  Do you really want to quit? Type "yes" to quit or "no" to continue.
+
+/MSSM16> 
+  End.
+

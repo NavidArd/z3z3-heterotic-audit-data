@@ -1,0 +1,193 @@
+
+  ###########################################################################
+  #  The C++ Orbifolder                                                     #
+  #  Version: 1.2.1                                                         #
+  #  by H.P. Nilles, S. Ramos-Sanchez, P.K.S. Vaudrevange and A. Wingerter  #
+  ###########################################################################
+
+
+  Load orbifolds from file "/orbifolder/Z3xZ3_1_1-1WL-77PatricksModels.txt".
+  77 orbifolds loaded.
+
+/> /MSSM25> /MSSM25/gauge group> 
+  Gauge group in vev-configuration "TestConfig1": SU(3) x SU(2) x SU(2) and SU(5) and U(1)_1 x U(1)_2 x U(1)_3 x U(1)_4 x U(1)_5 x U(1)_6 x U(1)_7 x U(1)_8
+
+/MSSM25/gauge group> 
+  U(1) generators:
+    ( -1/2,  -1/2,   1/2,  -5/2,   5/2,  -1/2,  -1/2,  -5/2),  (    0,    -2,    -3,     1,     1,     2,    -1,     0)  
+    (    0,     0,     0,    -1,     0,     0,     0,     1),  (    0,     0,     0,     0,     0,     0,     0,     0)  
+    (    0,     0,     0,     0,     0,     0,     0,     0),  (    0,     1,     0,     0,     0,     1,     0,     0)  
+    (    0,     0,     0,     0,     0,     0,     0,     0),  (   -1,     0,     0,     0,     0,     0,     0,     1)  
+    (    5,     0,     0,     2,     6,     5,     0,     2),  (    0,     0,     0,     0,     0,     0,     0,     0)  
+    (  -20,     0,     0,   -55,    70,   -20,     0,   -55),  (    0,    47,    94,     0,     0,   -47,     0,     0)  
+    (  -87,   133,  -133,    60,   105,   -87,   133,    60),  (    0,   -15,   -30,     0,     0,    15,     0,     0)  
+    (   -1,    -1,     1,    -5,     5,    -1,    -1,    -5),  (    0,     4,   -14,   -22,   -22,    -4,    22,     0)  
+
+/MSSM25/gauge group> 
+  Simple roots:
+    (    0,     0,     1,     0,     0,     0,     1,     0),  (    0,     0,     0,     0,     0,     0,     0,     0)
+    (    0,     1,     0,     0,     0,     0,    -1,     0),  (    0,     0,     0,     0,     0,     0,     0,     0)
+    (    1,     0,     0,     0,     0,    -1,     0,     0),  (    0,     0,     0,     0,     0,     0,     0,     0)
+    (  1/2,   1/2,  -1/2,  -1/2,  -1/2,   1/2,   1/2,  -1/2),  (    0,     0,     0,     0,     0,     0,     0,     0)
+    (    0,     0,     0,     0,     0,     0,     0,     0),  (  1/2,  -1/2,   1/2,  -1/2,  -1/2,   1/2,  -1/2,   1/2)
+    (    0,     0,     0,     0,     0,     0,     0,     0),  (    0,     0,     0,     0,     1,     0,     1,     0)
+    (    0,     0,     0,     0,     0,     0,     0,     0),  (    0,     0,     0,     1,    -1,     0,     0,     0)
+    (    0,     0,     0,     0,     0,     0,     0,     0),  (  1/2,   1/2,  -1/2,  -1/2,   1/2,  -1/2,  -1/2,   1/2)
+
+/MSSM25/gauge group> 
+  SU(N)^3 anomaly:
+    1-th gauge group factor A2: tr cubic    = 0/1
+    2-th gauge group factor A1: #(doublets) = 42
+    3-th gauge group factor A1: #(doublets) = 48
+    4-th gauge group factor A4: tr cubic    = 0/1
+
+  U(1)_i - U(1)_i - U(1)_i, U(1)_i - U(1)_j - U(1)_j and U(1)_i - grav. - grav. anomalies:
+    tr Q_1       = 480/1
+    tr Q_1^3     = 4800/1
+    tr Q_1 Q_2^2 = 80/1
+    tr Q_1 Q_3^2 = 80/1
+    tr Q_1 Q_4^2 = 80/1
+    tr Q_1 Q_5^2 = 3760/1
+    tr Q_1 Q_6^2 = 1000160/1
+    tr Q_1 Q_7^2 = 3511200/1
+    tr Q_1 Q_8^2 = 70400/1
+    tr Q_2       = 0/1
+    tr Q_2^3     = 0/1
+    tr Q_2 Q_1^2 = 0/1
+    tr Q_2 Q_3^2 = 0/1
+    tr Q_2 Q_4^2 = 0/1
+    tr Q_2 Q_5^2 = 0/1
+    tr Q_2 Q_6^2 = 0/1
+    tr Q_2 Q_7^2 = 0/1
+    tr Q_2 Q_8^2 = 0/1
+    tr Q_3       = 0/1
+    tr Q_3^3     = 0/1
+    tr Q_3 Q_1^2 = 0/1
+    tr Q_3 Q_2^2 = 0/1
+    tr Q_3 Q_4^2 = 0/1
+    tr Q_3 Q_5^2 = 0/1
+    tr Q_3 Q_6^2 = 0/1
+    tr Q_3 Q_7^2 = 0/1
+    tr Q_3 Q_8^2 = 0/1
+    tr Q_4       = 0/1
+    tr Q_4^3     = 0/1
+    tr Q_4 Q_1^2 = 0/1
+    tr Q_4 Q_2^2 = 0/1
+    tr Q_4 Q_3^2 = 0/1
+    tr Q_4 Q_5^2 = 0/1
+    tr Q_4 Q_6^2 = 0/1
+    tr Q_4 Q_7^2 = 0/1
+    tr Q_4 Q_8^2 = 0/1
+    tr Q_5       = 0/1
+    tr Q_5^3     = 0/1
+    tr Q_5 Q_1^2 = 0/1
+    tr Q_5 Q_2^2 = 0/1
+    tr Q_5 Q_3^2 = 0/1
+    tr Q_5 Q_4^2 = 0/1
+    tr Q_5 Q_6^2 = 0/1
+    tr Q_5 Q_7^2 = 0/1
+    tr Q_5 Q_8^2 = 0/1
+    tr Q_6       = 0/1
+    tr Q_6^3     = 0/1
+    tr Q_6 Q_1^2 = 0/1
+    tr Q_6 Q_2^2 = 0/1
+    tr Q_6 Q_3^2 = 0/1
+    tr Q_6 Q_4^2 = 0/1
+    tr Q_6 Q_5^2 = 0/1
+    tr Q_6 Q_7^2 = 0/1
+    tr Q_6 Q_8^2 = 0/1
+    tr Q_7       = 0/1
+    tr Q_7^3     = 0/1
+    tr Q_7 Q_1^2 = 0/1
+    tr Q_7 Q_2^2 = 0/1
+    tr Q_7 Q_3^2 = 0/1
+    tr Q_7 Q_4^2 = 0/1
+    tr Q_7 Q_5^2 = 0/1
+    tr Q_7 Q_6^2 = 0/1
+    tr Q_7 Q_8^2 = 0/1
+    tr Q_8       = 0/1
+    tr Q_8^3     = 0/1
+    tr Q_8 Q_1^2 = 0/1
+    tr Q_8 Q_2^2 = 0/1
+    tr Q_8 Q_3^2 = 0/1
+    tr Q_8 Q_4^2 = 0/1
+    tr Q_8 Q_5^2 = 0/1
+    tr Q_8 Q_6^2 = 0/1
+    tr Q_8 Q_7^2 = 0/1
+
+  G - G - U(1)_j anomalies for G = SU(N), SO(N) or E_N:
+    tr l(rep. of A2) Q_1 = 40/1
+    tr l(rep. of A2) Q_2 = 0/1
+    tr l(rep. of A2) Q_3 = 0/1
+    tr l(rep. of A2) Q_4 = 0/1
+    tr l(rep. of A2) Q_5 = 0/1
+    tr l(rep. of A2) Q_6 = 0/1
+    tr l(rep. of A2) Q_7 = 0/1
+    tr l(rep. of A2) Q_8 = 0/1
+    tr l(rep. of A1) Q_1 = 40/1
+    tr l(rep. of A1) Q_2 = 0/1
+    tr l(rep. of A1) Q_3 = 0/1
+    tr l(rep. of A1) Q_4 = 0/1
+    tr l(rep. of A1) Q_5 = 0/1
+    tr l(rep. of A1) Q_6 = 0/1
+    tr l(rep. of A1) Q_7 = 0/1
+    tr l(rep. of A1) Q_8 = 0/1
+    tr l(rep. of A1) Q_1 = 40/1
+    tr l(rep. of A1) Q_2 = 0/1
+    tr l(rep. of A1) Q_3 = 0/1
+    tr l(rep. of A1) Q_4 = 0/1
+    tr l(rep. of A1) Q_5 = 0/1
+    tr l(rep. of A1) Q_6 = 0/1
+    tr l(rep. of A1) Q_7 = 0/1
+    tr l(rep. of A1) Q_8 = 0/1
+    tr l(rep. of A4) Q_1 = 40/1
+    tr l(rep. of A4) Q_2 = 0/1
+    tr l(rep. of A4) Q_3 = 0/1
+    tr l(rep. of A4) Q_4 = 0/1
+    tr l(rep. of A4) Q_5 = 0/1
+    tr l(rep. of A4) Q_6 = 0/1
+    tr l(rep. of A4) Q_7 = 0/1
+    tr l(rep. of A4) Q_8 = 0/1
+
+  All anomalies are universal, i.e. their ratios are OK.
+
+/MSSM25/gauge group> /MSSM25> /MSSM25/vev-config> 
+  Analyzing vev-configuration "TestConfig1" ...
+
+  Hypercharge generator:
+( -1/2,   1/3,  -1/3,     0,     0,  -1/2,   1/3,     0),  (    0,     0,     0,     0,     0,     0,     0,     0)
+  SU(5) origin:
+(    0,     0,     1,     0,     0,     0,     1,     0),  (    0,     0,     0,     0,     0,     0,     0,     0)
+(    0,     1,     0,     0,     0,     0,    -1,     0),  (    0,     0,     0,     0,     0,     0,     0,     0)
+(    1,     0,     0,     0,     0,    -1,     0,     0),  (    0,     0,     0,     0,     0,     0,     0,     0)
+(   -1,     0,    -1,     0,     0,     0,     0,     0),  (    0,     0,     0,     0,     0,     0,     0,     0)
+  One vev-configuration identified, labeled "SMConfig1" and selected.
+  Using label #2 of the fields.
+
+  Gauge group in vev-configuration "SMConfig1": SU(3)_C x SU(2)_L and U(1)_Y
+
+    3 (  1,  1)_l  U(1) : (    1)  be_1 be_2 
+    3 (  1,  2)_l  U(1) : (  1/2)  bl_1 bl_2 
+  174 (  1,  1)_l  U(1) : (    0)  n_1 - n_96 
+    9 ( -3,  1)_l  U(1) : (  1/3)  v_1 - v_8 
+   12 (  1,  2)_l  U(1) : ( -1/6)  w_1 - w_12 
+   15 (  3,  1)_l  U(1) : (    0)  x_1 - x_12 
+   12 (  1,  1)_l  U(1) : ( -2/3)  y_1 - y_12 
+   12 (  1,  1)_l  U(1) : (  2/3)  by_1 - by_12 
+   45 (  1,  1)_l  U(1) : ( -1/3)  z_1 - z_33 
+   12 (  1,  2)_l  U(1) : (  1/6)  bw_1 - bw_12 
+   15 ( -3,  1)_l  U(1) : (    0)  bx_1 - bx_12 
+    9 (  3,  1)_l  U(1) : ( -1/3)  bv_1 - bv_9 
+   45 (  1,  1)_l  U(1) : (  1/3)  bz_1 - bz_42 
+    6 ( -3,  1)_l  U(1) : ( -1/3)  d_1 - d_6 
+    6 (  1,  2)_l  U(1) : ( -1/2)  l_1 - l_6 
+    3 ( -3,  2)_l  U(1) : (  1/6)  q_1 - q_3 
+    3 (  3,  1)_l  U(1) : ( -2/3)  bu_1 - bu_3 
+    9 (  3,  1)_l  U(1) : (  1/3)  bd_1 - bd_9 
+
+/MSSM25/vev-config> /MSSM25> 
+  Do you really want to quit? Type "yes" to quit or "no" to continue.
+
+/MSSM25> 
+  End.
+

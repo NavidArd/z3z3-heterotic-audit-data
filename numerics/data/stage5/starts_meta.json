@@ -1,0 +1,30 @@
+{
+ "seed": 20260804,
+ "n_starts": 216,
+ "kappa_arrangements": {
+  "M_P": 1.0,
+  "M_s": 0.00028900000000000003
+ },
+ "box": {
+  "Re_S": 3.0,
+  "Im_S": [
+   0.6,
+   6.0
+  ],
+  "Re_T": 1.6,
+  "Im_T": [
+   0.9,
+   4.0
+  ],
+  "phi": 0.0706,
+  "phi_ext": 0.3
+ },
+ "n_singlets": 135,
+ "strata": {
+  "dflat_LP_maxabs": 60,
+  "dflat_LP_random": 20,
+  "offpatch_generic": 40,
+  "phi_near_zero": 16,
+  "small_generic": 80
+ }
+}

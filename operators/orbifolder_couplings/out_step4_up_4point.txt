@@ -1,0 +1,152 @@
+
+  ###########################################################################
+  #  The C++ Orbifolder                                                     #
+  #  Version: 1.2.1                                                         #
+  #  by H.P. Nilles, S. Ramos-Sanchez, P.K.S. Vaudrevange and A. Wingerter  #
+  ###########################################################################
+
+
+  Load orbifolds from file "/orbifolder/Z3xZ3_1_1-1WL-77PatricksModels.txt".
+  77 orbifolds loaded.
+
+/> /MSSM61> /MSSM61/couplings> 
+  New child process "PID 8" from command "create coupling(F_157 F_159 F_14 F)".
+
+/MSSM61/couplings> 
+  Waiting for child processes to finish.....
+
+  PID 8 done: "create coupling(F_157 F_159 F_14 F)" TIME: 00:00:11
+
+  0 couplings created.
+
+  waiting done.
+/MSSM61/couplings> 
+  New child process "PID 13" from command "create coupling(F_172 F_174 F_14 F)".
+
+/MSSM61/couplings> 
+  Waiting for child processes to finish.....
+
+  PID 13 done: "create coupling(F_172 F_174 F_14 F)" TIME: 00:00:11
+
+  0 couplings created.
+
+  waiting done.
+/MSSM61/couplings> 
+  New child process "PID 18" from command "create coupling(F_187 F_189 F_14 F)".
+
+/MSSM61/couplings> 
+  Waiting for child processes to finish....
+
+  PID 18 done: "create coupling(F_187 F_189 F_14 F)" TIME: 00:00:06
+
+  0 couplings created.
+
+  waiting done.
+/MSSM61/couplings> 
+  New child process "PID 23" from command "create coupling(F_157 F_174 F_14 F)".
+
+/MSSM61/couplings> 
+  Waiting for child processes to finish....
+
+  PID 23 done: "create coupling(F_157 F_174 F_14 F)" TIME: 00:00:06
+
+  0 couplings created.
+
+  waiting done.
+/MSSM61/couplings> 
+  New child process "PID 28" from command "create coupling(F_157 F_189 F_14 F)".
+
+/MSSM61/couplings> 
+  Waiting for child processes to finish....
+
+  PID 28 done: "create coupling(F_157 F_189 F_14 F)" TIME: 00:00:06
+
+  0 couplings created.
+
+  waiting done.
+/MSSM61/couplings> 
+  New child process "PID 33" from command "create coupling(F_157 F_159 F_152 F)".
+
+/MSSM61/couplings> 
+  Waiting for child processes to finish....
+
+  PID 33 done: "create coupling(F_157 F_159 F_152 F)" TIME: 00:00:06
+
+  0 couplings created.
+
+  waiting done.
+/MSSM61/couplings> 
+  New child process "PID 38" from command "create coupling(F_157 F_159 F_153 F)".
+
+/MSSM61/couplings> 
+  Waiting for child processes to finish....
+
+  PID 38 done: "create coupling(F_157 F_159 F_153 F)" TIME: 00:00:06
+
+  0 couplings created.
+
+  waiting done.
+/MSSM61/couplings> 
+  New child process "PID 43" from command "create coupling(F_157 F_203 F_14 F)".
+
+/MSSM61/couplings> 
+  Waiting for child processes to finish....
+
+  PID 43 done: "create coupling(F_157 F_203 F_14 F)" TIME: 00:00:06
+
+  0 couplings created.
+
+  waiting done.
+/MSSM61/couplings> 
+  New child process "PID 48" from command "create coupling(F_157 F_203 F_152 F)".
+
+/MSSM61/couplings> 
+  Waiting for child processes to finish....
+
+  PID 48 done: "create coupling(F_157 F_203 F_152 F)" TIME: 00:00:06
+
+  1 couplings created.
+
+  waiting done.
+/MSSM61/couplings> 
+  New child process "PID 53" from command "create coupling(F_157 F_203 F_153 F)".
+
+/MSSM61/couplings> 
+  Waiting for child processes to finish....
+
+  PID 53 done: "create coupling(F_157 F_203 F_153 F)" TIME: 00:00:06
+
+  1 couplings created.
+
+  waiting done.
+/MSSM61/couplings> 
+  New child process "PID 58" from command "create coupling(F_157 F_224 F_152 F)".
+
+/MSSM61/couplings> 
+  Waiting for child processes to finish....
+
+  PID 58 done: "create coupling(F_157 F_224 F_152 F)" TIME: 00:00:06
+
+  1 couplings created.
+
+  waiting done.
+/MSSM61/couplings> 
+  New child process "PID 63" from command "create coupling(F_157 F_15 F_14 F)".
+
+/MSSM61/couplings> 
+  Waiting for child processes to finish....
+
+  PID 63 done: "create coupling(F_157 F_15 F_14 F)" TIME: 00:00:06
+
+  1 couplings created.
+
+  waiting done.
+/MSSM61/couplings> 
+  W = F_54 F_152 F_157 F_203 + F_58 F_153 F_157 F_203 + F_86 F_152 F_157 F_224 + F_14 F_15 F_113 F_157
+
+/MSSM61/couplings> /MSSM61> /> 
+  Do you really want to quit? Type "yes" to quit or "no" to continue.
+
+/> 
+  End.
+

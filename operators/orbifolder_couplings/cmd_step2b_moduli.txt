@@ -1,0 +1,16 @@
+cd MSSM61
+cd couplings
+create coupling(F_157 F_109 F_4)
+create coupling(F_172 F_145 F_4)
+create coupling(F_187 F_127 F_4)
+create coupling(F_111 F_158 F_4)
+create coupling(F_129 F_188 F_4)
+create coupling(F_147 F_173 F_4)
+create coupling(F_13 F_15 F_14)
+wait(2)
+print superpotential with moduli
+print effective superpotential with moduli
+cd ..
+cd ..
+exit
+yes

@@ -1,0 +1,12 @@
+cd MSSM58
+cd gauge group
+print gauge group
+print U1 generators
+print simple roots
+print anomaly info
+cd ..
+cd vev-config
+analyze config print SU(5) simple roots
+cd ..
+exit
+yes

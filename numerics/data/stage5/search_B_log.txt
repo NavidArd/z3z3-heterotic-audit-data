@@ -1,0 +1,36 @@
+launching 432 runs on 6 workers
+20/432 (32 s)
+40/432 (59 s)
+60/432 (83 s)
+80/432 (98 s)
+100/432 (177 s)
+120/432 (195 s)
+140/432 (219 s)
+the reproduction package\code\stage4_impl_B\potential.py:288: RuntimeWarning: invalid value encountered in scalar divide
+H[0, 1 + c] = -1j * dY_dT[c] / Y ** 2
+the reproduction package\code\stage4_impl_B\potential.py:297: RuntimeWarning: invalid value encountered in scalar divide
+v += 1j * d[a] / EIGHT_PI2 * (-dY_dT[b] / (Y ** 2 * y[a])
+the reproduction package\code\stage4_impl_B\potential.py:304: RuntimeWarning: invalid value encountered in divide
+row = -1j * Z * self.n[:, a] * np.conj(pt.Phi) / y[a] # K_{T_a Phi_L}
+160/432 (225 s)
+180/432 (227 s)
+200/432 (231 s)
+220/432 (240 s)
+240/432 (275 s)
+260/432 (316 s)
+280/432 (343 s)
+300/432 (371 s)
+320/432 (492 s)
+340/432 (502 s)
+360/432 (512 s)
+the reproduction package\code\stage4_impl_B\potential.py:288: RuntimeWarning: invalid value encountered in scalar divide
+H[0, 1 + c] = -1j * dY_dT[c] / Y ** 2
+the reproduction package\code\stage4_impl_B\potential.py:297: RuntimeWarning: invalid value encountered in scalar divide
+v += 1j * d[a] / EIGHT_PI2 * (-dY_dT[b] / (Y ** 2 * y[a])
+the reproduction package\code\stage4_impl_B\potential.py:304: RuntimeWarning: invalid value encountered in divide
+row = -1j * Z * self.n[:, a] * np.conj(pt.Phi) / y[a] # K_{T_a Phi_L}
+380/432 (518 s)
+400/432 (521 s)
+420/432 (524 s)
+done in 530 s
+wrote search_B.json (432 runs) and search_B_endpoints.npz

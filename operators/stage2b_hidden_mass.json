@@ -1,0 +1,44 @@
+{
+ "SU(4)_hid": {
+  "C2": 4,
+  "n_fund": 13,
+  "n_antifund": 13,
+  "n_mass_operators_3pt": 37,
+  "distinct_field_pairs": 37,
+  "structural_rank_3pt": 10,
+  "N_f_light_upper_bound": 3,
+  "ADS_condition": "0 < N_f < 4"
+ },
+ "SU(3)_hid": {
+  "C2": 3,
+  "n_fund": 13,
+  "n_antifund": 13,
+  "n_mass_operators_3pt": 3,
+  "distinct_field_pairs": 3,
+  "structural_rank_3pt": 1,
+  "N_f_light_upper_bound": 12,
+  "ADS_condition": "0 < N_f < 3"
+ },
+ "SU(4)_sextets": {
+  "n_sextets": 3,
+  "n_majorana_3pt_operators": 0,
+  "note": "6 of SU(4) is self-conjugate; a mass term is s*6*6 (symmetric)."
+ },
+ "census": {
+  "n_left_chiral": 258,
+  "n_hidden_charged": 49,
+  "sum_T_R_SU4": 16.0,
+  "sum_T_R_SU3hid": 13.0,
+  "b0_SU4": -4.0,
+  "b0_SU3hid": -4.0
+ },
+ "W360": {
+  "n_terms": 360,
+  "n_two_hidden_one_singlet": 40
+ },
+ "provenance": {
+  "spectrum": "spectrum/mssm61_raw_block.txt (raw orbifolder slice)",
+  "couplings": "operators/orbifolder_couplings/out_step3_all_trilinears.txt",
+  "rank_meaning": "max bipartite matching = generic rank; 3-pt only, so a LOWER bound on the achievable rank and an UPPER bound on N_f_light"
+ }
+}

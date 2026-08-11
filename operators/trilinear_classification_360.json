@@ -1,0 +1,5270 @@
+{
+ "n_terms": 360,
+ "census": {
+  "(-3,2)_-0.1667 * L_or_Hd * anti_u_c": 4,
+  "anti_d_c * d_c * singlet": 46,
+  "hidden_SMcharged * hidden_SMcharged * singlet": 28,
+  "hidden_SMcharged * hidden_SMcharged * hidden_SMsinglet": 4,
+  "L_or_Hd * Q * d_c": 10,
+  "(-3,2)_-0.1667 * Q * singlet": 4,
+  "(-3,2)_-0.1667 * Hu_type * anti_d_c": 4,
+  "anti_u_c * singlet * u_c": 25,
+  "Hu_type * Q * u_c": 1,
+  "hidden_SMsinglet * hidden_SMsinglet * hidden_SMsinglet": 3,
+  "Hu_type * L_or_Hd * singlet": 6,
+  "anti_e_c * hidden_SMcharged * hidden_SMsinglet": 3,
+  "L_or_Hd * L_or_Hd * e_c": 3,
+  "anti_e_c * anti_u_c * d_c": 12,
+  "singlet * singlet * singlet": 45,
+  "anti_d_c * anti_d_c * anti_u_c": 9,
+  "anti_e_c * hidden_SMcharged * hidden_SMcharged": 9,
+  "anti_e_c * e_c * singlet": 36,
+  "d_c * d_c * u_c": 18,
+  "hidden_SMcharged * hidden_SMcharged * hidden_SMcharged": 9,
+  "anti_d_c * e_c * u_c": 81
+ },
+ "up_type": [
+  {
+   "term": "F_13 F_14 F_15",
+   "labels": [
+    "F_13",
+    "F_14",
+    "F_15"
+   ],
+   "roles": [
+    "F_13:Q@T(0, 0)",
+    "F_14:Hu_type@T(0, 0)",
+    "F_15:u_c@T(0, 0)"
+   ],
+   "signature": "Hu_type * Q * u_c"
+  }
+ ],
+ "down_type": [
+  {
+   "term": "F_4 F_7 F_13",
+   "labels": [
+    "F_4",
+    "F_7",
+    "F_13"
+   ],
+   "roles": [
+    "F_4:L_or_Hd@T(0, 0)",
+    "F_7:d_c@T(0, 0)",
+    "F_13:Q@T(0, 0)"
+   ],
+   "signature": "L_or_Hd * Q * d_c"
+  },
+  {
+   "term": "F_13 F_16 F_51",
+   "labels": [
+    "F_13",
+    "F_16",
+    "F_51"
+   ],
+   "roles": [
+    "F_13:Q@T(0, 0)",
+    "F_16:L_or_Hd@T(0, 1)",
+    "F_51:d_c@T(0, 2)"
+   ],
+   "signature": "L_or_Hd * Q * d_c"
+  },
+  {
+   "term": "F_13 F_22 F_57",
+   "labels": [
+    "F_13",
+    "F_22",
+    "F_57"
+   ],
+   "roles": [
+    "F_13:Q@T(0, 0)",
+    "F_22:L_or_Hd@T(0, 1)",
+    "F_57:d_c@T(0, 2)"
+   ],
+   "signature": "L_or_Hd * Q * d_c"
+  },
+  {
+   "term": "F_13 F_38 F_67",
+   "labels": [
+    "F_13",
+    "F_38",
+    "F_67"
+   ],
+   "roles": [
+    "F_13:Q@T(0, 0)",
+    "F_38:L_or_Hd@T(0, 1)",
+    "F_67:d_c@T(0, 2)"
+   ],
+   "signature": "L_or_Hd * Q * d_c"
+  },
+  {
+   "term": "F_13 F_44 F_73",
+   "labels": [
+    "F_13",
+    "F_44",
+    "F_73"
+   ],
+   "roles": [
+    "F_13:Q@T(0, 0)",
+    "F_44:L_or_Hd@T(0, 1)",
+    "F_73:d_c@T(0, 2)"
+   ],
+   "signature": "L_or_Hd * Q * d_c"
+  },
+  {
+   "term": "F_13 F_27 F_83",
+   "labels": [
+    "F_13",
+    "F_27",
+    "F_83"
+   ],
+   "roles": [
+    "F_13:Q@T(0, 0)",
+    "F_27:L_or_Hd@T(0, 1)",
+    "F_83:d_c@T(0, 2)"
+   ],
+   "signature": "L_or_Hd * Q * d_c"
+  },
+  {
+   "term": "F_13 F_33 F_89",
+   "labels": [
+    "F_13",
+    "F_33",
+    "F_89"
+   ],
+   "roles": [
+    "F_13:Q@T(0, 0)",
+    "F_33:L_or_Hd@T(0, 1)",
+    "F_89:d_c@T(0, 2)"
+   ],
+   "signature": "L_or_Hd * Q * d_c"
+  },
+  {
+   "term": "F_4 F_109 F_157",
+   "labels": [
+    "F_4",
+    "F_109",
+    "F_157"
+   ],
+   "roles": [
+    "F_4:L_or_Hd@T(0, 0)",
+    "F_109:d_c@T(1, 2)",
+    "F_157:Q@T(2, 1)"
+   ],
+   "signature": "L_or_Hd * Q * d_c"
+  },
+  {
+   "term": "F_4 F_145 F_172",
+   "labels": [
+    "F_4",
+    "F_145",
+    "F_172"
+   ],
+   "roles": [
+    "F_4:L_or_Hd@T(0, 0)",
+    "F_145:d_c@T(1, 2)",
+    "F_172:Q@T(2, 1)"
+   ],
+   "signature": "L_or_Hd * Q * d_c"
+  },
+  {
+   "term": "F_4 F_127 F_187",
+   "labels": [
+    "F_4",
+    "F_127",
+    "F_187"
+   ],
+   "roles": [
+    "F_4:L_or_Hd@T(0, 0)",
+    "F_127:d_c@T(1, 2)",
+    "F_187:Q@T(2, 1)"
+   ],
+   "signature": "L_or_Hd * Q * d_c"
+  }
+ ],
+ "lepton_type": [
+  {
+   "term": "F_4 F_111 F_158",
+   "labels": [
+    "F_4",
+    "F_111",
+    "F_158"
+   ],
+   "roles": [
+    "F_4:L_or_Hd@T(0, 0)",
+    "F_111:L_or_Hd@T(1, 2)",
+    "F_158:e_c@T(2, 1)"
+   ],
+   "signature": "L_or_Hd * L_or_Hd * e_c"
+  },
+  {
+   "term": "F_4 F_147 F_173",
+   "labels": [
+    "F_4",
+    "F_147",
+    "F_173"
+   ],
+   "roles": [
+    "F_4:L_or_Hd@T(0, 0)",
+    "F_147:L_or_Hd@T(1, 2)",
+    "F_173:e_c@T(2, 1)"
+   ],
+   "signature": "L_or_Hd * L_or_Hd * e_c"
+  },
+  {
+   "term": "F_4 F_129 F_188",
+   "labels": [
+    "F_4",
+    "F_129",
+    "F_188"
+   ],
+   "roles": [
+    "F_4:L_or_Hd@T(0, 0)",
+    "F_129:L_or_Hd@T(1, 2)",
+    "F_188:e_c@T(2, 1)"
+   ],
+   "signature": "L_or_Hd * L_or_Hd * e_c"
+  }
+ ],
+ "all_terms": [
+  {
+   "term": "F_2 F_3 F_4",
+   "labels": [
+    "F_2",
+    "F_3",
+    "F_4"
+   ],
+   "roles": [
+    "F_2:(-3,2)_-0.1667@T(0, 0)",
+    "F_3:anti_u_c@T(0, 0)",
+    "F_4:L_or_Hd@T(0, 0)"
+   ],
+   "signature": "(-3,2)_-0.1667 * L_or_Hd * anti_u_c"
+  },
+  {
+   "term": "F_7 F_8 F_9",
+   "labels": [
+    "F_7",
+    "F_8",
+    "F_9"
+   ],
+   "roles": [
+    "F_7:d_c@T(0, 0)",
+    "F_8:anti_d_c@T(0, 0)",
+    "F_9:singlet@T(0, 0)"
+   ],
+   "signature": "anti_d_c * d_c * singlet"
+  },
+  {
+   "term": "F_5 F_6 F_11",
+   "labels": [
+    "F_5",
+    "F_6",
+    "F_11"
+   ],
+   "roles": [
+    "F_5:hidden_SMcharged@T(0, 0)",
+    "F_6:singlet@T(0, 0)",
+    "F_11:hidden_SMcharged@T(0, 0)"
+   ],
+   "signature": "hidden_SMcharged * hidden_SMcharged * singlet"
+  },
+  {
+   "term": "F_1 F_11 F_12",
+   "labels": [
+    "F_1",
+    "F_11",
+    "F_12"
+   ],
+   "roles": [
+    "F_1:hidden_SMcharged@T(0, 0)",
+    "F_11:hidden_SMcharged@T(0, 0)",
+    "F_12:hidden_SMsinglet@T(0, 0)"
+   ],
+   "signature": "hidden_SMcharged * hidden_SMcharged * hidden_SMsinglet"
+  },
+  {
+   "term": "F_4 F_7 F_13",
+   "labels": [
+    "F_4",
+    "F_7",
+    "F_13"
+   ],
+   "roles": [
+    "F_4:L_or_Hd@T(0, 0)",
+    "F_7:d_c@T(0, 0)",
+    "F_13:Q@T(0, 0)"
+   ],
+   "signature": "L_or_Hd * Q * d_c"
+  },
+  {
+   "term": "F_2 F_10 F_13",
+   "labels": [
+    "F_2",
+    "F_10",
+    "F_13"
+   ],
+   "roles": [
+    "F_2:(-3,2)_-0.1667@T(0, 0)",
+    "F_10:singlet@T(0, 0)",
+    "F_13:Q@T(0, 0)"
+   ],
+   "signature": "(-3,2)_-0.1667 * Q * singlet"
+  },
+  {
+   "term": "F_2 F_8 F_14",
+   "labels": [
+    "F_2",
+    "F_8",
+    "F_14"
+   ],
+   "roles": [
+    "F_2:(-3,2)_-0.1667@T(0, 0)",
+    "F_8:anti_d_c@T(0, 0)",
+    "F_14:Hu_type@T(0, 0)"
+   ],
+   "signature": "(-3,2)_-0.1667 * Hu_type * anti_d_c"
+  },
+  {
+   "term": "F_3 F_9 F_15",
+   "labels": [
+    "F_3",
+    "F_9",
+    "F_15"
+   ],
+   "roles": [
+    "F_3:anti_u_c@T(0, 0)",
+    "F_9:singlet@T(0, 0)",
+    "F_15:u_c@T(0, 0)"
+   ],
+   "signature": "anti_u_c * singlet * u_c"
+  },
+  {
+   "term": "F_13 F_14 F_15",
+   "labels": [
+    "F_13",
+    "F_14",
+    "F_15"
+   ],
+   "roles": [
+    "F_13:Q@T(0, 0)",
+    "F_14:Hu_type@T(0, 0)",
+    "F_15:u_c@T(0, 0)"
+   ],
+   "signature": "Hu_type * Q * u_c"
+  },
+  {
+   "term": "F_12 F_19 F_49",
+   "labels": [
+    "F_12",
+    "F_19",
+    "F_49"
+   ],
+   "roles": [
+    "F_12:hidden_SMsinglet@T(0, 0)",
+    "F_19:hidden_SMsinglet@T(0, 1)",
+    "F_49:hidden_SMsinglet@T(0, 2)"
+   ],
+   "signature": "hidden_SMsinglet * hidden_SMsinglet * hidden_SMsinglet"
+  },
+  {
+   "term": "F_15 F_18 F_50",
+   "labels": [
+    "F_15",
+    "F_18",
+    "F_50"
+   ],
+   "roles": [
+    "F_15:u_c@T(0, 0)",
+    "F_18:singlet@T(0, 1)",
+    "F_50:anti_u_c@T(0, 2)"
+   ],
+   "signature": "anti_u_c * singlet * u_c"
+  },
+  {
+   "term": "F_13 F_16 F_51",
+   "labels": [
+    "F_13",
+    "F_16",
+    "F_51"
+   ],
+   "roles": [
+    "F_13:Q@T(0, 0)",
+    "F_16:L_or_Hd@T(0, 1)",
+    "F_51:d_c@T(0, 2)"
+   ],
+   "signature": "L_or_Hd * Q * d_c"
+  },
+  {
+   "term": "F_14 F_21 F_54",
+   "labels": [
+    "F_14",
+    "F_21",
+    "F_54"
+   ],
+   "roles": [
+    "F_14:Hu_type@T(0, 0)",
+    "F_21:L_or_Hd@T(0, 1)",
+    "F_54:singlet@T(0, 2)"
+   ],
+   "signature": "Hu_type * L_or_Hd * singlet"
+  },
+  {
+   "term": "F_12 F_25 F_55",
+   "labels": [
+    "F_12",
+    "F_25",
+    "F_55"
+   ],
+   "roles": [
+    "F_12:hidden_SMsinglet@T(0, 0)",
+    "F_25:hidden_SMcharged@T(0, 1)",
+    "F_55:anti_e_c@T(0, 2)"
+   ],
+   "signature": "anti_e_c * hidden_SMcharged * hidden_SMsinglet"
+  },
+  {
+   "term": "F_13 F_22 F_57",
+   "labels": [
+    "F_13",
+    "F_22",
+    "F_57"
+   ],
+   "roles": [
+    "F_13:Q@T(0, 0)",
+    "F_22:L_or_Hd@T(0, 1)",
+    "F_57:d_c@T(0, 2)"
+   ],
+   "signature": "L_or_Hd * Q * d_c"
+  },
+  {
+   "term": "F_12 F_41 F_65",
+   "labels": [
+    "F_12",
+    "F_41",
+    "F_65"
+   ],
+   "roles": [
+    "F_12:hidden_SMsinglet@T(0, 0)",
+    "F_41:hidden_SMsinglet@T(0, 1)",
+    "F_65:hidden_SMsinglet@T(0, 2)"
+   ],
+   "signature": "hidden_SMsinglet * hidden_SMsinglet * hidden_SMsinglet"
+  },
+  {
+   "term": "F_15 F_40 F_66",
+   "labels": [
+    "F_15",
+    "F_40",
+    "F_66"
+   ],
+   "roles": [
+    "F_15:u_c@T(0, 0)",
+    "F_40:singlet@T(0, 1)",
+    "F_66:anti_u_c@T(0, 2)"
+   ],
+   "signature": "anti_u_c * singlet * u_c"
+  },
+  {
+   "term": "F_13 F_38 F_67",
+   "labels": [
+    "F_13",
+    "F_38",
+    "F_67"
+   ],
+   "roles": [
+    "F_13:Q@T(0, 0)",
+    "F_38:L_or_Hd@T(0, 1)",
+    "F_67:d_c@T(0, 2)"
+   ],
+   "signature": "L_or_Hd * Q * d_c"
+  },
+  {
+   "term": "F_14 F_43 F_70",
+   "labels": [
+    "F_14",
+    "F_43",
+    "F_70"
+   ],
+   "roles": [
+    "F_14:Hu_type@T(0, 0)",
+    "F_43:L_or_Hd@T(0, 1)",
+    "F_70:singlet@T(0, 2)"
+   ],
+   "signature": "Hu_type * L_or_Hd * singlet"
+  },
+  {
+   "term": "F_12 F_47 F_71",
+   "labels": [
+    "F_12",
+    "F_47",
+    "F_71"
+   ],
+   "roles": [
+    "F_12:hidden_SMsinglet@T(0, 0)",
+    "F_47:hidden_SMcharged@T(0, 1)",
+    "F_71:anti_e_c@T(0, 2)"
+   ],
+   "signature": "anti_e_c * hidden_SMcharged * hidden_SMsinglet"
+  },
+  {
+   "term": "F_13 F_44 F_73",
+   "labels": [
+    "F_13",
+    "F_44",
+    "F_73"
+   ],
+   "roles": [
+    "F_13:Q@T(0, 0)",
+    "F_44:L_or_Hd@T(0, 1)",
+    "F_73:d_c@T(0, 2)"
+   ],
+   "signature": "L_or_Hd * Q * d_c"
+  },
+  {
+   "term": "F_12 F_30 F_81",
+   "labels": [
+    "F_12",
+    "F_30",
+    "F_81"
+   ],
+   "roles": [
+    "F_12:hidden_SMsinglet@T(0, 0)",
+    "F_30:hidden_SMsinglet@T(0, 1)",
+    "F_81:hidden_SMsinglet@T(0, 2)"
+   ],
+   "signature": "hidden_SMsinglet * hidden_SMsinglet * hidden_SMsinglet"
+  },
+  {
+   "term": "F_15 F_29 F_82",
+   "labels": [
+    "F_15",
+    "F_29",
+    "F_82"
+   ],
+   "roles": [
+    "F_15:u_c@T(0, 0)",
+    "F_29:singlet@T(0, 1)",
+    "F_82:anti_u_c@T(0, 2)"
+   ],
+   "signature": "anti_u_c * singlet * u_c"
+  },
+  {
+   "term": "F_13 F_27 F_83",
+   "labels": [
+    "F_13",
+    "F_27",
+    "F_83"
+   ],
+   "roles": [
+    "F_13:Q@T(0, 0)",
+    "F_27:L_or_Hd@T(0, 1)",
+    "F_83:d_c@T(0, 2)"
+   ],
+   "signature": "L_or_Hd * Q * d_c"
+  },
+  {
+   "term": "F_14 F_32 F_86",
+   "labels": [
+    "F_14",
+    "F_32",
+    "F_86"
+   ],
+   "roles": [
+    "F_14:Hu_type@T(0, 0)",
+    "F_32:L_or_Hd@T(0, 1)",
+    "F_86:singlet@T(0, 2)"
+   ],
+   "signature": "Hu_type * L_or_Hd * singlet"
+  },
+  {
+   "term": "F_12 F_36 F_87",
+   "labels": [
+    "F_12",
+    "F_36",
+    "F_87"
+   ],
+   "roles": [
+    "F_12:hidden_SMsinglet@T(0, 0)",
+    "F_36:hidden_SMcharged@T(0, 1)",
+    "F_87:anti_e_c@T(0, 2)"
+   ],
+   "signature": "anti_e_c * hidden_SMcharged * hidden_SMsinglet"
+  },
+  {
+   "term": "F_13 F_33 F_89",
+   "labels": [
+    "F_13",
+    "F_33",
+    "F_89"
+   ],
+   "roles": [
+    "F_13:Q@T(0, 0)",
+    "F_33:L_or_Hd@T(0, 1)",
+    "F_89:d_c@T(0, 2)"
+   ],
+   "signature": "L_or_Hd * Q * d_c"
+  },
+  {
+   "term": "F_1 F_100 F_151",
+   "labels": [
+    "F_1",
+    "F_100",
+    "F_151"
+   ],
+   "roles": [
+    "F_1:hidden_SMcharged@T(0, 0)",
+    "F_100:hidden_SMcharged@T(1, 2)",
+    "F_151:hidden_SMsinglet@T(2, 1)"
+   ],
+   "signature": "hidden_SMcharged * hidden_SMcharged * hidden_SMsinglet"
+  },
+  {
+   "term": "F_2 F_99 F_152",
+   "labels": [
+    "F_2",
+    "F_99",
+    "F_152"
+   ],
+   "roles": [
+    "F_2:(-3,2)_-0.1667@T(0, 0)",
+    "F_99:anti_d_c@T(1, 2)",
+    "F_152:Hu_type@T(2, 1)"
+   ],
+   "signature": "(-3,2)_-0.1667 * Hu_type * anti_d_c"
+  },
+  {
+   "term": "F_4 F_98 F_153",
+   "labels": [
+    "F_4",
+    "F_98",
+    "F_153"
+   ],
+   "roles": [
+    "F_4:L_or_Hd@T(0, 0)",
+    "F_98:singlet@T(1, 2)",
+    "F_153:Hu_type@T(2, 1)"
+   ],
+   "signature": "Hu_type * L_or_Hd * singlet"
+  },
+  {
+   "term": "F_4 F_109 F_157",
+   "labels": [
+    "F_4",
+    "F_109",
+    "F_157"
+   ],
+   "roles": [
+    "F_4:L_or_Hd@T(0, 0)",
+    "F_109:d_c@T(1, 2)",
+    "F_157:Q@T(2, 1)"
+   ],
+   "signature": "L_or_Hd * Q * d_c"
+  },
+  {
+   "term": "F_2 F_110 F_157",
+   "labels": [
+    "F_2",
+    "F_110",
+    "F_157"
+   ],
+   "roles": [
+    "F_2:(-3,2)_-0.1667@T(0, 0)",
+    "F_110:singlet@T(1, 2)",
+    "F_157:Q@T(2, 1)"
+   ],
+   "signature": "(-3,2)_-0.1667 * Q * singlet"
+  },
+  {
+   "term": "F_4 F_111 F_158",
+   "labels": [
+    "F_4",
+    "F_111",
+    "F_158"
+   ],
+   "roles": [
+    "F_4:L_or_Hd@T(0, 0)",
+    "F_111:L_or_Hd@T(1, 2)",
+    "F_158:e_c@T(2, 1)"
+   ],
+   "signature": "L_or_Hd * L_or_Hd * e_c"
+  },
+  {
+   "term": "F_3 F_107 F_159",
+   "labels": [
+    "F_3",
+    "F_107",
+    "F_159"
+   ],
+   "roles": [
+    "F_3:anti_u_c@T(0, 0)",
+    "F_107:singlet@T(1, 2)",
+    "F_159:u_c@T(2, 1)"
+   ],
+   "signature": "anti_u_c * singlet * u_c"
+  },
+  {
+   "term": "F_2 F_104 F_163",
+   "labels": [
+    "F_2",
+    "F_104",
+    "F_163"
+   ],
+   "roles": [
+    "F_2:(-3,2)_-0.1667@T(0, 0)",
+    "F_104:anti_u_c@T(1, 2)",
+    "F_163:L_or_Hd@T(2, 1)"
+   ],
+   "signature": "(-3,2)_-0.1667 * L_or_Hd * anti_u_c"
+  },
+  {
+   "term": "F_3 F_103 F_165",
+   "labels": [
+    "F_3",
+    "F_103",
+    "F_165"
+   ],
+   "roles": [
+    "F_3:anti_u_c@T(0, 0)",
+    "F_103:d_c@T(1, 2)",
+    "F_165:anti_e_c@T(2, 1)"
+   ],
+   "signature": "anti_e_c * anti_u_c * d_c"
+  },
+  {
+   "term": "F_1 F_136 F_166",
+   "labels": [
+    "F_1",
+    "F_136",
+    "F_166"
+   ],
+   "roles": [
+    "F_1:hidden_SMcharged@T(0, 0)",
+    "F_136:hidden_SMcharged@T(1, 2)",
+    "F_166:hidden_SMsinglet@T(2, 1)"
+   ],
+   "signature": "hidden_SMcharged * hidden_SMcharged * hidden_SMsinglet"
+  },
+  {
+   "term": "F_2 F_135 F_167",
+   "labels": [
+    "F_2",
+    "F_135",
+    "F_167"
+   ],
+   "roles": [
+    "F_2:(-3,2)_-0.1667@T(0, 0)",
+    "F_135:anti_d_c@T(1, 2)",
+    "F_167:Hu_type@T(2, 1)"
+   ],
+   "signature": "(-3,2)_-0.1667 * Hu_type * anti_d_c"
+  },
+  {
+   "term": "F_4 F_134 F_168",
+   "labels": [
+    "F_4",
+    "F_134",
+    "F_168"
+   ],
+   "roles": [
+    "F_4:L_or_Hd@T(0, 0)",
+    "F_134:singlet@T(1, 2)",
+    "F_168:Hu_type@T(2, 1)"
+   ],
+   "signature": "Hu_type * L_or_Hd * singlet"
+  },
+  {
+   "term": "F_4 F_145 F_172",
+   "labels": [
+    "F_4",
+    "F_145",
+    "F_172"
+   ],
+   "roles": [
+    "F_4:L_or_Hd@T(0, 0)",
+    "F_145:d_c@T(1, 2)",
+    "F_172:Q@T(2, 1)"
+   ],
+   "signature": "L_or_Hd * Q * d_c"
+  },
+  {
+   "term": "F_2 F_146 F_172",
+   "labels": [
+    "F_2",
+    "F_146",
+    "F_172"
+   ],
+   "roles": [
+    "F_2:(-3,2)_-0.1667@T(0, 0)",
+    "F_146:singlet@T(1, 2)",
+    "F_172:Q@T(2, 1)"
+   ],
+   "signature": "(-3,2)_-0.1667 * Q * singlet"
+  },
+  {
+   "term": "F_4 F_147 F_173",
+   "labels": [
+    "F_4",
+    "F_147",
+    "F_173"
+   ],
+   "roles": [
+    "F_4:L_or_Hd@T(0, 0)",
+    "F_147:L_or_Hd@T(1, 2)",
+    "F_173:e_c@T(2, 1)"
+   ],
+   "signature": "L_or_Hd * L_or_Hd * e_c"
+  },
+  {
+   "term": "F_3 F_143 F_174",
+   "labels": [
+    "F_3",
+    "F_143",
+    "F_174"
+   ],
+   "roles": [
+    "F_3:anti_u_c@T(0, 0)",
+    "F_143:singlet@T(1, 2)",
+    "F_174:u_c@T(2, 1)"
+   ],
+   "signature": "anti_u_c * singlet * u_c"
+  },
+  {
+   "term": "F_2 F_140 F_178",
+   "labels": [
+    "F_2",
+    "F_140",
+    "F_178"
+   ],
+   "roles": [
+    "F_2:(-3,2)_-0.1667@T(0, 0)",
+    "F_140:anti_u_c@T(1, 2)",
+    "F_178:L_or_Hd@T(2, 1)"
+   ],
+   "signature": "(-3,2)_-0.1667 * L_or_Hd * anti_u_c"
+  },
+  {
+   "term": "F_3 F_139 F_180",
+   "labels": [
+    "F_3",
+    "F_139",
+    "F_180"
+   ],
+   "roles": [
+    "F_3:anti_u_c@T(0, 0)",
+    "F_139:d_c@T(1, 2)",
+    "F_180:anti_e_c@T(2, 1)"
+   ],
+   "signature": "anti_e_c * anti_u_c * d_c"
+  },
+  {
+   "term": "F_1 F_118 F_181",
+   "labels": [
+    "F_1",
+    "F_118",
+    "F_181"
+   ],
+   "roles": [
+    "F_1:hidden_SMcharged@T(0, 0)",
+    "F_118:hidden_SMcharged@T(1, 2)",
+    "F_181:hidden_SMsinglet@T(2, 1)"
+   ],
+   "signature": "hidden_SMcharged * hidden_SMcharged * hidden_SMsinglet"
+  },
+  {
+   "term": "F_2 F_117 F_182",
+   "labels": [
+    "F_2",
+    "F_117",
+    "F_182"
+   ],
+   "roles": [
+    "F_2:(-3,2)_-0.1667@T(0, 0)",
+    "F_117:anti_d_c@T(1, 2)",
+    "F_182:Hu_type@T(2, 1)"
+   ],
+   "signature": "(-3,2)_-0.1667 * Hu_type * anti_d_c"
+  },
+  {
+   "term": "F_4 F_116 F_183",
+   "labels": [
+    "F_4",
+    "F_116",
+    "F_183"
+   ],
+   "roles": [
+    "F_4:L_or_Hd@T(0, 0)",
+    "F_116:singlet@T(1, 2)",
+    "F_183:Hu_type@T(2, 1)"
+   ],
+   "signature": "Hu_type * L_or_Hd * singlet"
+  },
+  {
+   "term": "F_4 F_127 F_187",
+   "labels": [
+    "F_4",
+    "F_127",
+    "F_187"
+   ],
+   "roles": [
+    "F_4:L_or_Hd@T(0, 0)",
+    "F_127:d_c@T(1, 2)",
+    "F_187:Q@T(2, 1)"
+   ],
+   "signature": "L_or_Hd * Q * d_c"
+  },
+  {
+   "term": "F_2 F_128 F_187",
+   "labels": [
+    "F_2",
+    "F_128",
+    "F_187"
+   ],
+   "roles": [
+    "F_2:(-3,2)_-0.1667@T(0, 0)",
+    "F_128:singlet@T(1, 2)",
+    "F_187:Q@T(2, 1)"
+   ],
+   "signature": "(-3,2)_-0.1667 * Q * singlet"
+  },
+  {
+   "term": "F_4 F_129 F_188",
+   "labels": [
+    "F_4",
+    "F_129",
+    "F_188"
+   ],
+   "roles": [
+    "F_4:L_or_Hd@T(0, 0)",
+    "F_129:L_or_Hd@T(1, 2)",
+    "F_188:e_c@T(2, 1)"
+   ],
+   "signature": "L_or_Hd * L_or_Hd * e_c"
+  },
+  {
+   "term": "F_3 F_125 F_189",
+   "labels": [
+    "F_3",
+    "F_125",
+    "F_189"
+   ],
+   "roles": [
+    "F_3:anti_u_c@T(0, 0)",
+    "F_125:singlet@T(1, 2)",
+    "F_189:u_c@T(2, 1)"
+   ],
+   "signature": "anti_u_c * singlet * u_c"
+  },
+  {
+   "term": "F_2 F_122 F_193",
+   "labels": [
+    "F_2",
+    "F_122",
+    "F_193"
+   ],
+   "roles": [
+    "F_2:(-3,2)_-0.1667@T(0, 0)",
+    "F_122:anti_u_c@T(1, 2)",
+    "F_193:L_or_Hd@T(2, 1)"
+   ],
+   "signature": "(-3,2)_-0.1667 * L_or_Hd * anti_u_c"
+  },
+  {
+   "term": "F_3 F_121 F_195",
+   "labels": [
+    "F_3",
+    "F_121",
+    "F_195"
+   ],
+   "roles": [
+    "F_3:anti_u_c@T(0, 0)",
+    "F_121:d_c@T(1, 2)",
+    "F_195:anti_e_c@T(2, 1)"
+   ],
+   "signature": "anti_e_c * anti_u_c * d_c"
+  },
+  {
+   "term": "F_51 F_99 F_196",
+   "labels": [
+    "F_51",
+    "F_99",
+    "F_196"
+   ],
+   "roles": [
+    "F_51:d_c@T(0, 2)",
+    "F_99:anti_d_c@T(1, 2)",
+    "F_196:singlet@T(2, 2)"
+   ],
+   "signature": "anti_d_c * d_c * singlet"
+  },
+  {
+   "term": "F_58 F_106 F_196",
+   "labels": [
+    "F_58",
+    "F_106",
+    "F_196"
+   ],
+   "roles": [
+    "F_58:singlet@T(0, 2)",
+    "F_106:singlet@T(1, 2)",
+    "F_196:singlet@T(2, 2)"
+   ],
+   "signature": "singlet * singlet * singlet"
+  },
+  {
+   "term": "F_56 F_112 F_196",
+   "labels": [
+    "F_56",
+    "F_112",
+    "F_196"
+   ],
+   "roles": [
+    "F_56:singlet@T(0, 2)",
+    "F_112:singlet@T(1, 2)",
+    "F_196:singlet@T(2, 2)"
+   ],
+   "signature": "singlet * singlet * singlet"
+  },
+  {
+   "term": "F_51 F_98 F_197",
+   "labels": [
+    "F_51",
+    "F_98",
+    "F_197"
+   ],
+   "roles": [
+    "F_51:d_c@T(0, 2)",
+    "F_98:singlet@T(1, 2)",
+    "F_197:anti_d_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * d_c * singlet"
+  },
+  {
+   "term": "F_50 F_99 F_197",
+   "labels": [
+    "F_50",
+    "F_99",
+    "F_197"
+   ],
+   "roles": [
+    "F_50:anti_u_c@T(0, 2)",
+    "F_99:anti_d_c@T(1, 2)",
+    "F_197:anti_d_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * anti_d_c * anti_u_c"
+  },
+  {
+   "term": "F_60 F_103 F_197",
+   "labels": [
+    "F_60",
+    "F_103",
+    "F_197"
+   ],
+   "roles": [
+    "F_60:singlet@T(0, 2)",
+    "F_103:d_c@T(1, 2)",
+    "F_197:anti_d_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * d_c * singlet"
+  },
+  {
+   "term": "F_57 F_108 F_197",
+   "labels": [
+    "F_57",
+    "F_108",
+    "F_197"
+   ],
+   "roles": [
+    "F_57:d_c@T(0, 2)",
+    "F_108:singlet@T(1, 2)",
+    "F_197:anti_d_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * d_c * singlet"
+  },
+  {
+   "term": "F_56 F_109 F_197",
+   "labels": [
+    "F_56",
+    "F_109",
+    "F_197"
+   ],
+   "roles": [
+    "F_56:singlet@T(0, 2)",
+    "F_109:d_c@T(1, 2)",
+    "F_197:anti_d_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * d_c * singlet"
+  },
+  {
+   "term": "F_51 F_135 F_198",
+   "labels": [
+    "F_51",
+    "F_135",
+    "F_198"
+   ],
+   "roles": [
+    "F_51:d_c@T(0, 2)",
+    "F_135:anti_d_c@T(1, 2)",
+    "F_198:singlet@T(2, 2)"
+   ],
+   "signature": "anti_d_c * d_c * singlet"
+  },
+  {
+   "term": "F_58 F_142 F_198",
+   "labels": [
+    "F_58",
+    "F_142",
+    "F_198"
+   ],
+   "roles": [
+    "F_58:singlet@T(0, 2)",
+    "F_142:singlet@T(1, 2)",
+    "F_198:singlet@T(2, 2)"
+   ],
+   "signature": "singlet * singlet * singlet"
+  },
+  {
+   "term": "F_56 F_148 F_198",
+   "labels": [
+    "F_56",
+    "F_148",
+    "F_198"
+   ],
+   "roles": [
+    "F_56:singlet@T(0, 2)",
+    "F_148:singlet@T(1, 2)",
+    "F_198:singlet@T(2, 2)"
+   ],
+   "signature": "singlet * singlet * singlet"
+  },
+  {
+   "term": "F_51 F_134 F_199",
+   "labels": [
+    "F_51",
+    "F_134",
+    "F_199"
+   ],
+   "roles": [
+    "F_51:d_c@T(0, 2)",
+    "F_134:singlet@T(1, 2)",
+    "F_199:anti_d_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * d_c * singlet"
+  },
+  {
+   "term": "F_50 F_135 F_199",
+   "labels": [
+    "F_50",
+    "F_135",
+    "F_199"
+   ],
+   "roles": [
+    "F_50:anti_u_c@T(0, 2)",
+    "F_135:anti_d_c@T(1, 2)",
+    "F_199:anti_d_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * anti_d_c * anti_u_c"
+  },
+  {
+   "term": "F_60 F_139 F_199",
+   "labels": [
+    "F_60",
+    "F_139",
+    "F_199"
+   ],
+   "roles": [
+    "F_60:singlet@T(0, 2)",
+    "F_139:d_c@T(1, 2)",
+    "F_199:anti_d_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * d_c * singlet"
+  },
+  {
+   "term": "F_57 F_144 F_199",
+   "labels": [
+    "F_57",
+    "F_144",
+    "F_199"
+   ],
+   "roles": [
+    "F_57:d_c@T(0, 2)",
+    "F_144:singlet@T(1, 2)",
+    "F_199:anti_d_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * d_c * singlet"
+  },
+  {
+   "term": "F_56 F_145 F_199",
+   "labels": [
+    "F_56",
+    "F_145",
+    "F_199"
+   ],
+   "roles": [
+    "F_56:singlet@T(0, 2)",
+    "F_145:d_c@T(1, 2)",
+    "F_199:anti_d_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * d_c * singlet"
+  },
+  {
+   "term": "F_51 F_117 F_200",
+   "labels": [
+    "F_51",
+    "F_117",
+    "F_200"
+   ],
+   "roles": [
+    "F_51:d_c@T(0, 2)",
+    "F_117:anti_d_c@T(1, 2)",
+    "F_200:singlet@T(2, 2)"
+   ],
+   "signature": "anti_d_c * d_c * singlet"
+  },
+  {
+   "term": "F_58 F_124 F_200",
+   "labels": [
+    "F_58",
+    "F_124",
+    "F_200"
+   ],
+   "roles": [
+    "F_58:singlet@T(0, 2)",
+    "F_124:singlet@T(1, 2)",
+    "F_200:singlet@T(2, 2)"
+   ],
+   "signature": "singlet * singlet * singlet"
+  },
+  {
+   "term": "F_56 F_130 F_200",
+   "labels": [
+    "F_56",
+    "F_130",
+    "F_200"
+   ],
+   "roles": [
+    "F_56:singlet@T(0, 2)",
+    "F_130:singlet@T(1, 2)",
+    "F_200:singlet@T(2, 2)"
+   ],
+   "signature": "singlet * singlet * singlet"
+  },
+  {
+   "term": "F_51 F_116 F_201",
+   "labels": [
+    "F_51",
+    "F_116",
+    "F_201"
+   ],
+   "roles": [
+    "F_51:d_c@T(0, 2)",
+    "F_116:singlet@T(1, 2)",
+    "F_201:anti_d_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * d_c * singlet"
+  },
+  {
+   "term": "F_50 F_117 F_201",
+   "labels": [
+    "F_50",
+    "F_117",
+    "F_201"
+   ],
+   "roles": [
+    "F_50:anti_u_c@T(0, 2)",
+    "F_117:anti_d_c@T(1, 2)",
+    "F_201:anti_d_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * anti_d_c * anti_u_c"
+  },
+  {
+   "term": "F_60 F_121 F_201",
+   "labels": [
+    "F_60",
+    "F_121",
+    "F_201"
+   ],
+   "roles": [
+    "F_60:singlet@T(0, 2)",
+    "F_121:d_c@T(1, 2)",
+    "F_201:anti_d_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * d_c * singlet"
+  },
+  {
+   "term": "F_57 F_126 F_201",
+   "labels": [
+    "F_57",
+    "F_126",
+    "F_201"
+   ],
+   "roles": [
+    "F_57:d_c@T(0, 2)",
+    "F_126:singlet@T(1, 2)",
+    "F_201:anti_d_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * d_c * singlet"
+  },
+  {
+   "term": "F_56 F_127 F_201",
+   "labels": [
+    "F_56",
+    "F_127",
+    "F_201"
+   ],
+   "roles": [
+    "F_56:singlet@T(0, 2)",
+    "F_127:d_c@T(1, 2)",
+    "F_201:anti_d_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * d_c * singlet"
+  },
+  {
+   "term": "F_63 F_100 F_202",
+   "labels": [
+    "F_63",
+    "F_100",
+    "F_202"
+   ],
+   "roles": [
+    "F_63:hidden_SMcharged@T(0, 2)",
+    "F_100:hidden_SMcharged@T(1, 2)",
+    "F_202:anti_e_c@T(2, 2)"
+   ],
+   "signature": "anti_e_c * hidden_SMcharged * hidden_SMcharged"
+  },
+  {
+   "term": "F_57 F_104 F_202",
+   "labels": [
+    "F_57",
+    "F_104",
+    "F_202"
+   ],
+   "roles": [
+    "F_57:d_c@T(0, 2)",
+    "F_104:anti_u_c@T(1, 2)",
+    "F_202:anti_e_c@T(2, 2)"
+   ],
+   "signature": "anti_e_c * anti_u_c * d_c"
+  },
+  {
+   "term": "F_52 F_114 F_202",
+   "labels": [
+    "F_52",
+    "F_114",
+    "F_202"
+   ],
+   "roles": [
+    "F_52:e_c@T(0, 2)",
+    "F_114:singlet@T(1, 2)",
+    "F_202:anti_e_c@T(2, 2)"
+   ],
+   "signature": "anti_e_c * e_c * singlet"
+  },
+  {
+   "term": "F_57 F_103 F_203",
+   "labels": [
+    "F_57",
+    "F_103",
+    "F_203"
+   ],
+   "roles": [
+    "F_57:d_c@T(0, 2)",
+    "F_103:d_c@T(1, 2)",
+    "F_203:u_c@T(2, 2)"
+   ],
+   "signature": "d_c * d_c * u_c"
+  },
+  {
+   "term": "F_54 F_104 F_203",
+   "labels": [
+    "F_54",
+    "F_104",
+    "F_203"
+   ],
+   "roles": [
+    "F_54:singlet@T(0, 2)",
+    "F_104:anti_u_c@T(1, 2)",
+    "F_203:u_c@T(2, 2)"
+   ],
+   "signature": "anti_u_c * singlet * u_c"
+  },
+  {
+   "term": "F_51 F_109 F_203",
+   "labels": [
+    "F_51",
+    "F_109",
+    "F_203"
+   ],
+   "roles": [
+    "F_51:d_c@T(0, 2)",
+    "F_109:d_c@T(1, 2)",
+    "F_203:u_c@T(2, 2)"
+   ],
+   "signature": "d_c * d_c * u_c"
+  },
+  {
+   "term": "F_50 F_112 F_203",
+   "labels": [
+    "F_50",
+    "F_112",
+    "F_203"
+   ],
+   "roles": [
+    "F_50:anti_u_c@T(0, 2)",
+    "F_112:singlet@T(1, 2)",
+    "F_203:u_c@T(2, 2)"
+   ],
+   "signature": "anti_u_c * singlet * u_c"
+  },
+  {
+   "term": "F_63 F_136 F_204",
+   "labels": [
+    "F_63",
+    "F_136",
+    "F_204"
+   ],
+   "roles": [
+    "F_63:hidden_SMcharged@T(0, 2)",
+    "F_136:hidden_SMcharged@T(1, 2)",
+    "F_204:anti_e_c@T(2, 2)"
+   ],
+   "signature": "anti_e_c * hidden_SMcharged * hidden_SMcharged"
+  },
+  {
+   "term": "F_57 F_140 F_204",
+   "labels": [
+    "F_57",
+    "F_140",
+    "F_204"
+   ],
+   "roles": [
+    "F_57:d_c@T(0, 2)",
+    "F_140:anti_u_c@T(1, 2)",
+    "F_204:anti_e_c@T(2, 2)"
+   ],
+   "signature": "anti_e_c * anti_u_c * d_c"
+  },
+  {
+   "term": "F_52 F_150 F_204",
+   "labels": [
+    "F_52",
+    "F_150",
+    "F_204"
+   ],
+   "roles": [
+    "F_52:e_c@T(0, 2)",
+    "F_150:singlet@T(1, 2)",
+    "F_204:anti_e_c@T(2, 2)"
+   ],
+   "signature": "anti_e_c * e_c * singlet"
+  },
+  {
+   "term": "F_57 F_139 F_205",
+   "labels": [
+    "F_57",
+    "F_139",
+    "F_205"
+   ],
+   "roles": [
+    "F_57:d_c@T(0, 2)",
+    "F_139:d_c@T(1, 2)",
+    "F_205:u_c@T(2, 2)"
+   ],
+   "signature": "d_c * d_c * u_c"
+  },
+  {
+   "term": "F_54 F_140 F_205",
+   "labels": [
+    "F_54",
+    "F_140",
+    "F_205"
+   ],
+   "roles": [
+    "F_54:singlet@T(0, 2)",
+    "F_140:anti_u_c@T(1, 2)",
+    "F_205:u_c@T(2, 2)"
+   ],
+   "signature": "anti_u_c * singlet * u_c"
+  },
+  {
+   "term": "F_51 F_145 F_205",
+   "labels": [
+    "F_51",
+    "F_145",
+    "F_205"
+   ],
+   "roles": [
+    "F_51:d_c@T(0, 2)",
+    "F_145:d_c@T(1, 2)",
+    "F_205:u_c@T(2, 2)"
+   ],
+   "signature": "d_c * d_c * u_c"
+  },
+  {
+   "term": "F_50 F_148 F_205",
+   "labels": [
+    "F_50",
+    "F_148",
+    "F_205"
+   ],
+   "roles": [
+    "F_50:anti_u_c@T(0, 2)",
+    "F_148:singlet@T(1, 2)",
+    "F_205:u_c@T(2, 2)"
+   ],
+   "signature": "anti_u_c * singlet * u_c"
+  },
+  {
+   "term": "F_63 F_118 F_206",
+   "labels": [
+    "F_63",
+    "F_118",
+    "F_206"
+   ],
+   "roles": [
+    "F_63:hidden_SMcharged@T(0, 2)",
+    "F_118:hidden_SMcharged@T(1, 2)",
+    "F_206:anti_e_c@T(2, 2)"
+   ],
+   "signature": "anti_e_c * hidden_SMcharged * hidden_SMcharged"
+  },
+  {
+   "term": "F_57 F_122 F_206",
+   "labels": [
+    "F_57",
+    "F_122",
+    "F_206"
+   ],
+   "roles": [
+    "F_57:d_c@T(0, 2)",
+    "F_122:anti_u_c@T(1, 2)",
+    "F_206:anti_e_c@T(2, 2)"
+   ],
+   "signature": "anti_e_c * anti_u_c * d_c"
+  },
+  {
+   "term": "F_52 F_132 F_206",
+   "labels": [
+    "F_52",
+    "F_132",
+    "F_206"
+   ],
+   "roles": [
+    "F_52:e_c@T(0, 2)",
+    "F_132:singlet@T(1, 2)",
+    "F_206:anti_e_c@T(2, 2)"
+   ],
+   "signature": "anti_e_c * e_c * singlet"
+  },
+  {
+   "term": "F_57 F_121 F_207",
+   "labels": [
+    "F_57",
+    "F_121",
+    "F_207"
+   ],
+   "roles": [
+    "F_57:d_c@T(0, 2)",
+    "F_121:d_c@T(1, 2)",
+    "F_207:u_c@T(2, 2)"
+   ],
+   "signature": "d_c * d_c * u_c"
+  },
+  {
+   "term": "F_54 F_122 F_207",
+   "labels": [
+    "F_54",
+    "F_122",
+    "F_207"
+   ],
+   "roles": [
+    "F_54:singlet@T(0, 2)",
+    "F_122:anti_u_c@T(1, 2)",
+    "F_207:u_c@T(2, 2)"
+   ],
+   "signature": "anti_u_c * singlet * u_c"
+  },
+  {
+   "term": "F_51 F_127 F_207",
+   "labels": [
+    "F_51",
+    "F_127",
+    "F_207"
+   ],
+   "roles": [
+    "F_51:d_c@T(0, 2)",
+    "F_127:d_c@T(1, 2)",
+    "F_207:u_c@T(2, 2)"
+   ],
+   "signature": "d_c * d_c * u_c"
+  },
+  {
+   "term": "F_50 F_130 F_207",
+   "labels": [
+    "F_50",
+    "F_130",
+    "F_207"
+   ],
+   "roles": [
+    "F_50:anti_u_c@T(0, 2)",
+    "F_130:singlet@T(1, 2)",
+    "F_207:u_c@T(2, 2)"
+   ],
+   "signature": "anti_u_c * singlet * u_c"
+  },
+  {
+   "term": "F_58 F_97 F_208",
+   "labels": [
+    "F_58",
+    "F_97",
+    "F_208"
+   ],
+   "roles": [
+    "F_58:singlet@T(0, 2)",
+    "F_97:hidden_SMcharged@T(1, 2)",
+    "F_208:hidden_SMcharged@T(2, 2)"
+   ],
+   "signature": "hidden_SMcharged * hidden_SMcharged * singlet"
+  },
+  {
+   "term": "F_53 F_100 F_208",
+   "labels": [
+    "F_53",
+    "F_100",
+    "F_208"
+   ],
+   "roles": [
+    "F_53:hidden_SMcharged@T(0, 2)",
+    "F_100:hidden_SMcharged@T(1, 2)",
+    "F_208:hidden_SMcharged@T(2, 2)"
+   ],
+   "signature": "hidden_SMcharged * hidden_SMcharged * hidden_SMcharged"
+  },
+  {
+   "term": "F_63 F_107 F_208",
+   "labels": [
+    "F_63",
+    "F_107",
+    "F_208"
+   ],
+   "roles": [
+    "F_63:hidden_SMcharged@T(0, 2)",
+    "F_107:singlet@T(1, 2)",
+    "F_208:hidden_SMcharged@T(2, 2)"
+   ],
+   "signature": "hidden_SMcharged * hidden_SMcharged * singlet"
+  },
+  {
+   "term": "F_62 F_110 F_208",
+   "labels": [
+    "F_62",
+    "F_110",
+    "F_208"
+   ],
+   "roles": [
+    "F_62:hidden_SMcharged@T(0, 2)",
+    "F_110:singlet@T(1, 2)",
+    "F_208:hidden_SMcharged@T(2, 2)"
+   ],
+   "signature": "hidden_SMcharged * hidden_SMcharged * singlet"
+  },
+  {
+   "term": "F_58 F_101 F_209",
+   "labels": [
+    "F_58",
+    "F_101",
+    "F_209"
+   ],
+   "roles": [
+    "F_58:singlet@T(0, 2)",
+    "F_101:singlet@T(1, 2)",
+    "F_209:singlet@T(2, 2)"
+   ],
+   "signature": "singlet * singlet * singlet"
+  },
+  {
+   "term": "F_60 F_107 F_209",
+   "labels": [
+    "F_60",
+    "F_107",
+    "F_209"
+   ],
+   "roles": [
+    "F_60:singlet@T(0, 2)",
+    "F_107:singlet@T(1, 2)",
+    "F_209:singlet@T(2, 2)"
+   ],
+   "signature": "singlet * singlet * singlet"
+  },
+  {
+   "term": "F_64 F_110 F_209",
+   "labels": [
+    "F_64",
+    "F_110",
+    "F_209"
+   ],
+   "roles": [
+    "F_64:singlet@T(0, 2)",
+    "F_110:singlet@T(1, 2)",
+    "F_209:singlet@T(2, 2)"
+   ],
+   "signature": "singlet * singlet * singlet"
+  },
+  {
+   "term": "F_55 F_101 F_210",
+   "labels": [
+    "F_55",
+    "F_101",
+    "F_210"
+   ],
+   "roles": [
+    "F_55:anti_e_c@T(0, 2)",
+    "F_101:singlet@T(1, 2)",
+    "F_210:e_c@T(2, 2)"
+   ],
+   "signature": "anti_e_c * e_c * singlet"
+  },
+  {
+   "term": "F_61 F_107 F_210",
+   "labels": [
+    "F_61",
+    "F_107",
+    "F_210"
+   ],
+   "roles": [
+    "F_61:anti_e_c@T(0, 2)",
+    "F_107:singlet@T(1, 2)",
+    "F_210:e_c@T(2, 2)"
+   ],
+   "signature": "anti_e_c * e_c * singlet"
+  },
+  {
+   "term": "F_59 F_110 F_210",
+   "labels": [
+    "F_59",
+    "F_110",
+    "F_210"
+   ],
+   "roles": [
+    "F_59:anti_e_c@T(0, 2)",
+    "F_110:singlet@T(1, 2)",
+    "F_210:e_c@T(2, 2)"
+   ],
+   "signature": "anti_e_c * e_c * singlet"
+  },
+  {
+   "term": "F_58 F_133 F_211",
+   "labels": [
+    "F_58",
+    "F_133",
+    "F_211"
+   ],
+   "roles": [
+    "F_58:singlet@T(0, 2)",
+    "F_133:hidden_SMcharged@T(1, 2)",
+    "F_211:hidden_SMcharged@T(2, 2)"
+   ],
+   "signature": "hidden_SMcharged * hidden_SMcharged * singlet"
+  },
+  {
+   "term": "F_53 F_136 F_211",
+   "labels": [
+    "F_53",
+    "F_136",
+    "F_211"
+   ],
+   "roles": [
+    "F_53:hidden_SMcharged@T(0, 2)",
+    "F_136:hidden_SMcharged@T(1, 2)",
+    "F_211:hidden_SMcharged@T(2, 2)"
+   ],
+   "signature": "hidden_SMcharged * hidden_SMcharged * hidden_SMcharged"
+  },
+  {
+   "term": "F_63 F_143 F_211",
+   "labels": [
+    "F_63",
+    "F_143",
+    "F_211"
+   ],
+   "roles": [
+    "F_63:hidden_SMcharged@T(0, 2)",
+    "F_143:singlet@T(1, 2)",
+    "F_211:hidden_SMcharged@T(2, 2)"
+   ],
+   "signature": "hidden_SMcharged * hidden_SMcharged * singlet"
+  },
+  {
+   "term": "F_62 F_146 F_211",
+   "labels": [
+    "F_62",
+    "F_146",
+    "F_211"
+   ],
+   "roles": [
+    "F_62:hidden_SMcharged@T(0, 2)",
+    "F_146:singlet@T(1, 2)",
+    "F_211:hidden_SMcharged@T(2, 2)"
+   ],
+   "signature": "hidden_SMcharged * hidden_SMcharged * singlet"
+  },
+  {
+   "term": "F_58 F_137 F_212",
+   "labels": [
+    "F_58",
+    "F_137",
+    "F_212"
+   ],
+   "roles": [
+    "F_58:singlet@T(0, 2)",
+    "F_137:singlet@T(1, 2)",
+    "F_212:singlet@T(2, 2)"
+   ],
+   "signature": "singlet * singlet * singlet"
+  },
+  {
+   "term": "F_60 F_143 F_212",
+   "labels": [
+    "F_60",
+    "F_143",
+    "F_212"
+   ],
+   "roles": [
+    "F_60:singlet@T(0, 2)",
+    "F_143:singlet@T(1, 2)",
+    "F_212:singlet@T(2, 2)"
+   ],
+   "signature": "singlet * singlet * singlet"
+  },
+  {
+   "term": "F_64 F_146 F_212",
+   "labels": [
+    "F_64",
+    "F_146",
+    "F_212"
+   ],
+   "roles": [
+    "F_64:singlet@T(0, 2)",
+    "F_146:singlet@T(1, 2)",
+    "F_212:singlet@T(2, 2)"
+   ],
+   "signature": "singlet * singlet * singlet"
+  },
+  {
+   "term": "F_55 F_137 F_213",
+   "labels": [
+    "F_55",
+    "F_137",
+    "F_213"
+   ],
+   "roles": [
+    "F_55:anti_e_c@T(0, 2)",
+    "F_137:singlet@T(1, 2)",
+    "F_213:e_c@T(2, 2)"
+   ],
+   "signature": "anti_e_c * e_c * singlet"
+  },
+  {
+   "term": "F_61 F_143 F_213",
+   "labels": [
+    "F_61",
+    "F_143",
+    "F_213"
+   ],
+   "roles": [
+    "F_61:anti_e_c@T(0, 2)",
+    "F_143:singlet@T(1, 2)",
+    "F_213:e_c@T(2, 2)"
+   ],
+   "signature": "anti_e_c * e_c * singlet"
+  },
+  {
+   "term": "F_59 F_146 F_213",
+   "labels": [
+    "F_59",
+    "F_146",
+    "F_213"
+   ],
+   "roles": [
+    "F_59:anti_e_c@T(0, 2)",
+    "F_146:singlet@T(1, 2)",
+    "F_213:e_c@T(2, 2)"
+   ],
+   "signature": "anti_e_c * e_c * singlet"
+  },
+  {
+   "term": "F_58 F_115 F_214",
+   "labels": [
+    "F_58",
+    "F_115",
+    "F_214"
+   ],
+   "roles": [
+    "F_58:singlet@T(0, 2)",
+    "F_115:hidden_SMcharged@T(1, 2)",
+    "F_214:hidden_SMcharged@T(2, 2)"
+   ],
+   "signature": "hidden_SMcharged * hidden_SMcharged * singlet"
+  },
+  {
+   "term": "F_53 F_118 F_214",
+   "labels": [
+    "F_53",
+    "F_118",
+    "F_214"
+   ],
+   "roles": [
+    "F_53:hidden_SMcharged@T(0, 2)",
+    "F_118:hidden_SMcharged@T(1, 2)",
+    "F_214:hidden_SMcharged@T(2, 2)"
+   ],
+   "signature": "hidden_SMcharged * hidden_SMcharged * hidden_SMcharged"
+  },
+  {
+   "term": "F_63 F_125 F_214",
+   "labels": [
+    "F_63",
+    "F_125",
+    "F_214"
+   ],
+   "roles": [
+    "F_63:hidden_SMcharged@T(0, 2)",
+    "F_125:singlet@T(1, 2)",
+    "F_214:hidden_SMcharged@T(2, 2)"
+   ],
+   "signature": "hidden_SMcharged * hidden_SMcharged * singlet"
+  },
+  {
+   "term": "F_62 F_128 F_214",
+   "labels": [
+    "F_62",
+    "F_128",
+    "F_214"
+   ],
+   "roles": [
+    "F_62:hidden_SMcharged@T(0, 2)",
+    "F_128:singlet@T(1, 2)",
+    "F_214:hidden_SMcharged@T(2, 2)"
+   ],
+   "signature": "hidden_SMcharged * hidden_SMcharged * singlet"
+  },
+  {
+   "term": "F_58 F_119 F_215",
+   "labels": [
+    "F_58",
+    "F_119",
+    "F_215"
+   ],
+   "roles": [
+    "F_58:singlet@T(0, 2)",
+    "F_119:singlet@T(1, 2)",
+    "F_215:singlet@T(2, 2)"
+   ],
+   "signature": "singlet * singlet * singlet"
+  },
+  {
+   "term": "F_60 F_125 F_215",
+   "labels": [
+    "F_60",
+    "F_125",
+    "F_215"
+   ],
+   "roles": [
+    "F_60:singlet@T(0, 2)",
+    "F_125:singlet@T(1, 2)",
+    "F_215:singlet@T(2, 2)"
+   ],
+   "signature": "singlet * singlet * singlet"
+  },
+  {
+   "term": "F_64 F_128 F_215",
+   "labels": [
+    "F_64",
+    "F_128",
+    "F_215"
+   ],
+   "roles": [
+    "F_64:singlet@T(0, 2)",
+    "F_128:singlet@T(1, 2)",
+    "F_215:singlet@T(2, 2)"
+   ],
+   "signature": "singlet * singlet * singlet"
+  },
+  {
+   "term": "F_55 F_119 F_216",
+   "labels": [
+    "F_55",
+    "F_119",
+    "F_216"
+   ],
+   "roles": [
+    "F_55:anti_e_c@T(0, 2)",
+    "F_119:singlet@T(1, 2)",
+    "F_216:e_c@T(2, 2)"
+   ],
+   "signature": "anti_e_c * e_c * singlet"
+  },
+  {
+   "term": "F_61 F_125 F_216",
+   "labels": [
+    "F_61",
+    "F_125",
+    "F_216"
+   ],
+   "roles": [
+    "F_61:anti_e_c@T(0, 2)",
+    "F_125:singlet@T(1, 2)",
+    "F_216:e_c@T(2, 2)"
+   ],
+   "signature": "anti_e_c * e_c * singlet"
+  },
+  {
+   "term": "F_59 F_128 F_216",
+   "labels": [
+    "F_59",
+    "F_128",
+    "F_216"
+   ],
+   "roles": [
+    "F_59:anti_e_c@T(0, 2)",
+    "F_128:singlet@T(1, 2)",
+    "F_216:e_c@T(2, 2)"
+   ],
+   "signature": "anti_e_c * e_c * singlet"
+  },
+  {
+   "term": "F_83 F_99 F_217",
+   "labels": [
+    "F_83",
+    "F_99",
+    "F_217"
+   ],
+   "roles": [
+    "F_83:d_c@T(0, 2)",
+    "F_99:anti_d_c@T(1, 2)",
+    "F_217:singlet@T(2, 2)"
+   ],
+   "signature": "anti_d_c * d_c * singlet"
+  },
+  {
+   "term": "F_90 F_106 F_217",
+   "labels": [
+    "F_90",
+    "F_106",
+    "F_217"
+   ],
+   "roles": [
+    "F_90:singlet@T(0, 2)",
+    "F_106:singlet@T(1, 2)",
+    "F_217:singlet@T(2, 2)"
+   ],
+   "signature": "singlet * singlet * singlet"
+  },
+  {
+   "term": "F_88 F_112 F_217",
+   "labels": [
+    "F_88",
+    "F_112",
+    "F_217"
+   ],
+   "roles": [
+    "F_88:singlet@T(0, 2)",
+    "F_112:singlet@T(1, 2)",
+    "F_217:singlet@T(2, 2)"
+   ],
+   "signature": "singlet * singlet * singlet"
+  },
+  {
+   "term": "F_83 F_98 F_218",
+   "labels": [
+    "F_83",
+    "F_98",
+    "F_218"
+   ],
+   "roles": [
+    "F_83:d_c@T(0, 2)",
+    "F_98:singlet@T(1, 2)",
+    "F_218:anti_d_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * d_c * singlet"
+  },
+  {
+   "term": "F_82 F_99 F_218",
+   "labels": [
+    "F_82",
+    "F_99",
+    "F_218"
+   ],
+   "roles": [
+    "F_82:anti_u_c@T(0, 2)",
+    "F_99:anti_d_c@T(1, 2)",
+    "F_218:anti_d_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * anti_d_c * anti_u_c"
+  },
+  {
+   "term": "F_92 F_103 F_218",
+   "labels": [
+    "F_92",
+    "F_103",
+    "F_218"
+   ],
+   "roles": [
+    "F_92:singlet@T(0, 2)",
+    "F_103:d_c@T(1, 2)",
+    "F_218:anti_d_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * d_c * singlet"
+  },
+  {
+   "term": "F_89 F_108 F_218",
+   "labels": [
+    "F_89",
+    "F_108",
+    "F_218"
+   ],
+   "roles": [
+    "F_89:d_c@T(0, 2)",
+    "F_108:singlet@T(1, 2)",
+    "F_218:anti_d_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * d_c * singlet"
+  },
+  {
+   "term": "F_88 F_109 F_218",
+   "labels": [
+    "F_88",
+    "F_109",
+    "F_218"
+   ],
+   "roles": [
+    "F_88:singlet@T(0, 2)",
+    "F_109:d_c@T(1, 2)",
+    "F_218:anti_d_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * d_c * singlet"
+  },
+  {
+   "term": "F_83 F_135 F_219",
+   "labels": [
+    "F_83",
+    "F_135",
+    "F_219"
+   ],
+   "roles": [
+    "F_83:d_c@T(0, 2)",
+    "F_135:anti_d_c@T(1, 2)",
+    "F_219:singlet@T(2, 2)"
+   ],
+   "signature": "anti_d_c * d_c * singlet"
+  },
+  {
+   "term": "F_90 F_142 F_219",
+   "labels": [
+    "F_90",
+    "F_142",
+    "F_219"
+   ],
+   "roles": [
+    "F_90:singlet@T(0, 2)",
+    "F_142:singlet@T(1, 2)",
+    "F_219:singlet@T(2, 2)"
+   ],
+   "signature": "singlet * singlet * singlet"
+  },
+  {
+   "term": "F_88 F_148 F_219",
+   "labels": [
+    "F_88",
+    "F_148",
+    "F_219"
+   ],
+   "roles": [
+    "F_88:singlet@T(0, 2)",
+    "F_148:singlet@T(1, 2)",
+    "F_219:singlet@T(2, 2)"
+   ],
+   "signature": "singlet * singlet * singlet"
+  },
+  {
+   "term": "F_83 F_134 F_220",
+   "labels": [
+    "F_83",
+    "F_134",
+    "F_220"
+   ],
+   "roles": [
+    "F_83:d_c@T(0, 2)",
+    "F_134:singlet@T(1, 2)",
+    "F_220:anti_d_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * d_c * singlet"
+  },
+  {
+   "term": "F_82 F_135 F_220",
+   "labels": [
+    "F_82",
+    "F_135",
+    "F_220"
+   ],
+   "roles": [
+    "F_82:anti_u_c@T(0, 2)",
+    "F_135:anti_d_c@T(1, 2)",
+    "F_220:anti_d_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * anti_d_c * anti_u_c"
+  },
+  {
+   "term": "F_92 F_139 F_220",
+   "labels": [
+    "F_92",
+    "F_139",
+    "F_220"
+   ],
+   "roles": [
+    "F_92:singlet@T(0, 2)",
+    "F_139:d_c@T(1, 2)",
+    "F_220:anti_d_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * d_c * singlet"
+  },
+  {
+   "term": "F_89 F_144 F_220",
+   "labels": [
+    "F_89",
+    "F_144",
+    "F_220"
+   ],
+   "roles": [
+    "F_89:d_c@T(0, 2)",
+    "F_144:singlet@T(1, 2)",
+    "F_220:anti_d_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * d_c * singlet"
+  },
+  {
+   "term": "F_88 F_145 F_220",
+   "labels": [
+    "F_88",
+    "F_145",
+    "F_220"
+   ],
+   "roles": [
+    "F_88:singlet@T(0, 2)",
+    "F_145:d_c@T(1, 2)",
+    "F_220:anti_d_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * d_c * singlet"
+  },
+  {
+   "term": "F_83 F_117 F_221",
+   "labels": [
+    "F_83",
+    "F_117",
+    "F_221"
+   ],
+   "roles": [
+    "F_83:d_c@T(0, 2)",
+    "F_117:anti_d_c@T(1, 2)",
+    "F_221:singlet@T(2, 2)"
+   ],
+   "signature": "anti_d_c * d_c * singlet"
+  },
+  {
+   "term": "F_90 F_124 F_221",
+   "labels": [
+    "F_90",
+    "F_124",
+    "F_221"
+   ],
+   "roles": [
+    "F_90:singlet@T(0, 2)",
+    "F_124:singlet@T(1, 2)",
+    "F_221:singlet@T(2, 2)"
+   ],
+   "signature": "singlet * singlet * singlet"
+  },
+  {
+   "term": "F_88 F_130 F_221",
+   "labels": [
+    "F_88",
+    "F_130",
+    "F_221"
+   ],
+   "roles": [
+    "F_88:singlet@T(0, 2)",
+    "F_130:singlet@T(1, 2)",
+    "F_221:singlet@T(2, 2)"
+   ],
+   "signature": "singlet * singlet * singlet"
+  },
+  {
+   "term": "F_83 F_116 F_222",
+   "labels": [
+    "F_83",
+    "F_116",
+    "F_222"
+   ],
+   "roles": [
+    "F_83:d_c@T(0, 2)",
+    "F_116:singlet@T(1, 2)",
+    "F_222:anti_d_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * d_c * singlet"
+  },
+  {
+   "term": "F_82 F_117 F_222",
+   "labels": [
+    "F_82",
+    "F_117",
+    "F_222"
+   ],
+   "roles": [
+    "F_82:anti_u_c@T(0, 2)",
+    "F_117:anti_d_c@T(1, 2)",
+    "F_222:anti_d_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * anti_d_c * anti_u_c"
+  },
+  {
+   "term": "F_92 F_121 F_222",
+   "labels": [
+    "F_92",
+    "F_121",
+    "F_222"
+   ],
+   "roles": [
+    "F_92:singlet@T(0, 2)",
+    "F_121:d_c@T(1, 2)",
+    "F_222:anti_d_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * d_c * singlet"
+  },
+  {
+   "term": "F_89 F_126 F_222",
+   "labels": [
+    "F_89",
+    "F_126",
+    "F_222"
+   ],
+   "roles": [
+    "F_89:d_c@T(0, 2)",
+    "F_126:singlet@T(1, 2)",
+    "F_222:anti_d_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * d_c * singlet"
+  },
+  {
+   "term": "F_88 F_127 F_222",
+   "labels": [
+    "F_88",
+    "F_127",
+    "F_222"
+   ],
+   "roles": [
+    "F_88:singlet@T(0, 2)",
+    "F_127:d_c@T(1, 2)",
+    "F_222:anti_d_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * d_c * singlet"
+  },
+  {
+   "term": "F_95 F_100 F_223",
+   "labels": [
+    "F_95",
+    "F_100",
+    "F_223"
+   ],
+   "roles": [
+    "F_95:hidden_SMcharged@T(0, 2)",
+    "F_100:hidden_SMcharged@T(1, 2)",
+    "F_223:anti_e_c@T(2, 2)"
+   ],
+   "signature": "anti_e_c * hidden_SMcharged * hidden_SMcharged"
+  },
+  {
+   "term": "F_89 F_104 F_223",
+   "labels": [
+    "F_89",
+    "F_104",
+    "F_223"
+   ],
+   "roles": [
+    "F_89:d_c@T(0, 2)",
+    "F_104:anti_u_c@T(1, 2)",
+    "F_223:anti_e_c@T(2, 2)"
+   ],
+   "signature": "anti_e_c * anti_u_c * d_c"
+  },
+  {
+   "term": "F_84 F_114 F_223",
+   "labels": [
+    "F_84",
+    "F_114",
+    "F_223"
+   ],
+   "roles": [
+    "F_84:e_c@T(0, 2)",
+    "F_114:singlet@T(1, 2)",
+    "F_223:anti_e_c@T(2, 2)"
+   ],
+   "signature": "anti_e_c * e_c * singlet"
+  },
+  {
+   "term": "F_89 F_103 F_224",
+   "labels": [
+    "F_89",
+    "F_103",
+    "F_224"
+   ],
+   "roles": [
+    "F_89:d_c@T(0, 2)",
+    "F_103:d_c@T(1, 2)",
+    "F_224:u_c@T(2, 2)"
+   ],
+   "signature": "d_c * d_c * u_c"
+  },
+  {
+   "term": "F_86 F_104 F_224",
+   "labels": [
+    "F_86",
+    "F_104",
+    "F_224"
+   ],
+   "roles": [
+    "F_86:singlet@T(0, 2)",
+    "F_104:anti_u_c@T(1, 2)",
+    "F_224:u_c@T(2, 2)"
+   ],
+   "signature": "anti_u_c * singlet * u_c"
+  },
+  {
+   "term": "F_83 F_109 F_224",
+   "labels": [
+    "F_83",
+    "F_109",
+    "F_224"
+   ],
+   "roles": [
+    "F_83:d_c@T(0, 2)",
+    "F_109:d_c@T(1, 2)",
+    "F_224:u_c@T(2, 2)"
+   ],
+   "signature": "d_c * d_c * u_c"
+  },
+  {
+   "term": "F_82 F_112 F_224",
+   "labels": [
+    "F_82",
+    "F_112",
+    "F_224"
+   ],
+   "roles": [
+    "F_82:anti_u_c@T(0, 2)",
+    "F_112:singlet@T(1, 2)",
+    "F_224:u_c@T(2, 2)"
+   ],
+   "signature": "anti_u_c * singlet * u_c"
+  },
+  {
+   "term": "F_95 F_136 F_225",
+   "labels": [
+    "F_95",
+    "F_136",
+    "F_225"
+   ],
+   "roles": [
+    "F_95:hidden_SMcharged@T(0, 2)",
+    "F_136:hidden_SMcharged@T(1, 2)",
+    "F_225:anti_e_c@T(2, 2)"
+   ],
+   "signature": "anti_e_c * hidden_SMcharged * hidden_SMcharged"
+  },
+  {
+   "term": "F_89 F_140 F_225",
+   "labels": [
+    "F_89",
+    "F_140",
+    "F_225"
+   ],
+   "roles": [
+    "F_89:d_c@T(0, 2)",
+    "F_140:anti_u_c@T(1, 2)",
+    "F_225:anti_e_c@T(2, 2)"
+   ],
+   "signature": "anti_e_c * anti_u_c * d_c"
+  },
+  {
+   "term": "F_84 F_150 F_225",
+   "labels": [
+    "F_84",
+    "F_150",
+    "F_225"
+   ],
+   "roles": [
+    "F_84:e_c@T(0, 2)",
+    "F_150:singlet@T(1, 2)",
+    "F_225:anti_e_c@T(2, 2)"
+   ],
+   "signature": "anti_e_c * e_c * singlet"
+  },
+  {
+   "term": "F_89 F_139 F_226",
+   "labels": [
+    "F_89",
+    "F_139",
+    "F_226"
+   ],
+   "roles": [
+    "F_89:d_c@T(0, 2)",
+    "F_139:d_c@T(1, 2)",
+    "F_226:u_c@T(2, 2)"
+   ],
+   "signature": "d_c * d_c * u_c"
+  },
+  {
+   "term": "F_86 F_140 F_226",
+   "labels": [
+    "F_86",
+    "F_140",
+    "F_226"
+   ],
+   "roles": [
+    "F_86:singlet@T(0, 2)",
+    "F_140:anti_u_c@T(1, 2)",
+    "F_226:u_c@T(2, 2)"
+   ],
+   "signature": "anti_u_c * singlet * u_c"
+  },
+  {
+   "term": "F_83 F_145 F_226",
+   "labels": [
+    "F_83",
+    "F_145",
+    "F_226"
+   ],
+   "roles": [
+    "F_83:d_c@T(0, 2)",
+    "F_145:d_c@T(1, 2)",
+    "F_226:u_c@T(2, 2)"
+   ],
+   "signature": "d_c * d_c * u_c"
+  },
+  {
+   "term": "F_82 F_148 F_226",
+   "labels": [
+    "F_82",
+    "F_148",
+    "F_226"
+   ],
+   "roles": [
+    "F_82:anti_u_c@T(0, 2)",
+    "F_148:singlet@T(1, 2)",
+    "F_226:u_c@T(2, 2)"
+   ],
+   "signature": "anti_u_c * singlet * u_c"
+  },
+  {
+   "term": "F_95 F_118 F_227",
+   "labels": [
+    "F_95",
+    "F_118",
+    "F_227"
+   ],
+   "roles": [
+    "F_95:hidden_SMcharged@T(0, 2)",
+    "F_118:hidden_SMcharged@T(1, 2)",
+    "F_227:anti_e_c@T(2, 2)"
+   ],
+   "signature": "anti_e_c * hidden_SMcharged * hidden_SMcharged"
+  },
+  {
+   "term": "F_89 F_122 F_227",
+   "labels": [
+    "F_89",
+    "F_122",
+    "F_227"
+   ],
+   "roles": [
+    "F_89:d_c@T(0, 2)",
+    "F_122:anti_u_c@T(1, 2)",
+    "F_227:anti_e_c@T(2, 2)"
+   ],
+   "signature": "anti_e_c * anti_u_c * d_c"
+  },
+  {
+   "term": "F_84 F_132 F_227",
+   "labels": [
+    "F_84",
+    "F_132",
+    "F_227"
+   ],
+   "roles": [
+    "F_84:e_c@T(0, 2)",
+    "F_132:singlet@T(1, 2)",
+    "F_227:anti_e_c@T(2, 2)"
+   ],
+   "signature": "anti_e_c * e_c * singlet"
+  },
+  {
+   "term": "F_89 F_121 F_228",
+   "labels": [
+    "F_89",
+    "F_121",
+    "F_228"
+   ],
+   "roles": [
+    "F_89:d_c@T(0, 2)",
+    "F_121:d_c@T(1, 2)",
+    "F_228:u_c@T(2, 2)"
+   ],
+   "signature": "d_c * d_c * u_c"
+  },
+  {
+   "term": "F_86 F_122 F_228",
+   "labels": [
+    "F_86",
+    "F_122",
+    "F_228"
+   ],
+   "roles": [
+    "F_86:singlet@T(0, 2)",
+    "F_122:anti_u_c@T(1, 2)",
+    "F_228:u_c@T(2, 2)"
+   ],
+   "signature": "anti_u_c * singlet * u_c"
+  },
+  {
+   "term": "F_83 F_127 F_228",
+   "labels": [
+    "F_83",
+    "F_127",
+    "F_228"
+   ],
+   "roles": [
+    "F_83:d_c@T(0, 2)",
+    "F_127:d_c@T(1, 2)",
+    "F_228:u_c@T(2, 2)"
+   ],
+   "signature": "d_c * d_c * u_c"
+  },
+  {
+   "term": "F_82 F_130 F_228",
+   "labels": [
+    "F_82",
+    "F_130",
+    "F_228"
+   ],
+   "roles": [
+    "F_82:anti_u_c@T(0, 2)",
+    "F_130:singlet@T(1, 2)",
+    "F_228:u_c@T(2, 2)"
+   ],
+   "signature": "anti_u_c * singlet * u_c"
+  },
+  {
+   "term": "F_90 F_97 F_229",
+   "labels": [
+    "F_90",
+    "F_97",
+    "F_229"
+   ],
+   "roles": [
+    "F_90:singlet@T(0, 2)",
+    "F_97:hidden_SMcharged@T(1, 2)",
+    "F_229:hidden_SMcharged@T(2, 2)"
+   ],
+   "signature": "hidden_SMcharged * hidden_SMcharged * singlet"
+  },
+  {
+   "term": "F_85 F_100 F_229",
+   "labels": [
+    "F_85",
+    "F_100",
+    "F_229"
+   ],
+   "roles": [
+    "F_85:hidden_SMcharged@T(0, 2)",
+    "F_100:hidden_SMcharged@T(1, 2)",
+    "F_229:hidden_SMcharged@T(2, 2)"
+   ],
+   "signature": "hidden_SMcharged * hidden_SMcharged * hidden_SMcharged"
+  },
+  {
+   "term": "F_95 F_107 F_229",
+   "labels": [
+    "F_95",
+    "F_107",
+    "F_229"
+   ],
+   "roles": [
+    "F_95:hidden_SMcharged@T(0, 2)",
+    "F_107:singlet@T(1, 2)",
+    "F_229:hidden_SMcharged@T(2, 2)"
+   ],
+   "signature": "hidden_SMcharged * hidden_SMcharged * singlet"
+  },
+  {
+   "term": "F_94 F_110 F_229",
+   "labels": [
+    "F_94",
+    "F_110",
+    "F_229"
+   ],
+   "roles": [
+    "F_94:hidden_SMcharged@T(0, 2)",
+    "F_110:singlet@T(1, 2)",
+    "F_229:hidden_SMcharged@T(2, 2)"
+   ],
+   "signature": "hidden_SMcharged * hidden_SMcharged * singlet"
+  },
+  {
+   "term": "F_90 F_101 F_230",
+   "labels": [
+    "F_90",
+    "F_101",
+    "F_230"
+   ],
+   "roles": [
+    "F_90:singlet@T(0, 2)",
+    "F_101:singlet@T(1, 2)",
+    "F_230:singlet@T(2, 2)"
+   ],
+   "signature": "singlet * singlet * singlet"
+  },
+  {
+   "term": "F_92 F_107 F_230",
+   "labels": [
+    "F_92",
+    "F_107",
+    "F_230"
+   ],
+   "roles": [
+    "F_92:singlet@T(0, 2)",
+    "F_107:singlet@T(1, 2)",
+    "F_230:singlet@T(2, 2)"
+   ],
+   "signature": "singlet * singlet * singlet"
+  },
+  {
+   "term": "F_96 F_110 F_230",
+   "labels": [
+    "F_96",
+    "F_110",
+    "F_230"
+   ],
+   "roles": [
+    "F_96:singlet@T(0, 2)",
+    "F_110:singlet@T(1, 2)",
+    "F_230:singlet@T(2, 2)"
+   ],
+   "signature": "singlet * singlet * singlet"
+  },
+  {
+   "term": "F_87 F_101 F_231",
+   "labels": [
+    "F_87",
+    "F_101",
+    "F_231"
+   ],
+   "roles": [
+    "F_87:anti_e_c@T(0, 2)",
+    "F_101:singlet@T(1, 2)",
+    "F_231:e_c@T(2, 2)"
+   ],
+   "signature": "anti_e_c * e_c * singlet"
+  },
+  {
+   "term": "F_93 F_107 F_231",
+   "labels": [
+    "F_93",
+    "F_107",
+    "F_231"
+   ],
+   "roles": [
+    "F_93:anti_e_c@T(0, 2)",
+    "F_107:singlet@T(1, 2)",
+    "F_231:e_c@T(2, 2)"
+   ],
+   "signature": "anti_e_c * e_c * singlet"
+  },
+  {
+   "term": "F_91 F_110 F_231",
+   "labels": [
+    "F_91",
+    "F_110",
+    "F_231"
+   ],
+   "roles": [
+    "F_91:anti_e_c@T(0, 2)",
+    "F_110:singlet@T(1, 2)",
+    "F_231:e_c@T(2, 2)"
+   ],
+   "signature": "anti_e_c * e_c * singlet"
+  },
+  {
+   "term": "F_90 F_133 F_232",
+   "labels": [
+    "F_90",
+    "F_133",
+    "F_232"
+   ],
+   "roles": [
+    "F_90:singlet@T(0, 2)",
+    "F_133:hidden_SMcharged@T(1, 2)",
+    "F_232:hidden_SMcharged@T(2, 2)"
+   ],
+   "signature": "hidden_SMcharged * hidden_SMcharged * singlet"
+  },
+  {
+   "term": "F_85 F_136 F_232",
+   "labels": [
+    "F_85",
+    "F_136",
+    "F_232"
+   ],
+   "roles": [
+    "F_85:hidden_SMcharged@T(0, 2)",
+    "F_136:hidden_SMcharged@T(1, 2)",
+    "F_232:hidden_SMcharged@T(2, 2)"
+   ],
+   "signature": "hidden_SMcharged * hidden_SMcharged * hidden_SMcharged"
+  },
+  {
+   "term": "F_95 F_143 F_232",
+   "labels": [
+    "F_95",
+    "F_143",
+    "F_232"
+   ],
+   "roles": [
+    "F_95:hidden_SMcharged@T(0, 2)",
+    "F_143:singlet@T(1, 2)",
+    "F_232:hidden_SMcharged@T(2, 2)"
+   ],
+   "signature": "hidden_SMcharged * hidden_SMcharged * singlet"
+  },
+  {
+   "term": "F_94 F_146 F_232",
+   "labels": [
+    "F_94",
+    "F_146",
+    "F_232"
+   ],
+   "roles": [
+    "F_94:hidden_SMcharged@T(0, 2)",
+    "F_146:singlet@T(1, 2)",
+    "F_232:hidden_SMcharged@T(2, 2)"
+   ],
+   "signature": "hidden_SMcharged * hidden_SMcharged * singlet"
+  },
+  {
+   "term": "F_90 F_137 F_233",
+   "labels": [
+    "F_90",
+    "F_137",
+    "F_233"
+   ],
+   "roles": [
+    "F_90:singlet@T(0, 2)",
+    "F_137:singlet@T(1, 2)",
+    "F_233:singlet@T(2, 2)"
+   ],
+   "signature": "singlet * singlet * singlet"
+  },
+  {
+   "term": "F_92 F_143 F_233",
+   "labels": [
+    "F_92",
+    "F_143",
+    "F_233"
+   ],
+   "roles": [
+    "F_92:singlet@T(0, 2)",
+    "F_143:singlet@T(1, 2)",
+    "F_233:singlet@T(2, 2)"
+   ],
+   "signature": "singlet * singlet * singlet"
+  },
+  {
+   "term": "F_96 F_146 F_233",
+   "labels": [
+    "F_96",
+    "F_146",
+    "F_233"
+   ],
+   "roles": [
+    "F_96:singlet@T(0, 2)",
+    "F_146:singlet@T(1, 2)",
+    "F_233:singlet@T(2, 2)"
+   ],
+   "signature": "singlet * singlet * singlet"
+  },
+  {
+   "term": "F_87 F_137 F_234",
+   "labels": [
+    "F_87",
+    "F_137",
+    "F_234"
+   ],
+   "roles": [
+    "F_87:anti_e_c@T(0, 2)",
+    "F_137:singlet@T(1, 2)",
+    "F_234:e_c@T(2, 2)"
+   ],
+   "signature": "anti_e_c * e_c * singlet"
+  },
+  {
+   "term": "F_93 F_143 F_234",
+   "labels": [
+    "F_93",
+    "F_143",
+    "F_234"
+   ],
+   "roles": [
+    "F_93:anti_e_c@T(0, 2)",
+    "F_143:singlet@T(1, 2)",
+    "F_234:e_c@T(2, 2)"
+   ],
+   "signature": "anti_e_c * e_c * singlet"
+  },
+  {
+   "term": "F_91 F_146 F_234",
+   "labels": [
+    "F_91",
+    "F_146",
+    "F_234"
+   ],
+   "roles": [
+    "F_91:anti_e_c@T(0, 2)",
+    "F_146:singlet@T(1, 2)",
+    "F_234:e_c@T(2, 2)"
+   ],
+   "signature": "anti_e_c * e_c * singlet"
+  },
+  {
+   "term": "F_90 F_115 F_235",
+   "labels": [
+    "F_90",
+    "F_115",
+    "F_235"
+   ],
+   "roles": [
+    "F_90:singlet@T(0, 2)",
+    "F_115:hidden_SMcharged@T(1, 2)",
+    "F_235:hidden_SMcharged@T(2, 2)"
+   ],
+   "signature": "hidden_SMcharged * hidden_SMcharged * singlet"
+  },
+  {
+   "term": "F_85 F_118 F_235",
+   "labels": [
+    "F_85",
+    "F_118",
+    "F_235"
+   ],
+   "roles": [
+    "F_85:hidden_SMcharged@T(0, 2)",
+    "F_118:hidden_SMcharged@T(1, 2)",
+    "F_235:hidden_SMcharged@T(2, 2)"
+   ],
+   "signature": "hidden_SMcharged * hidden_SMcharged * hidden_SMcharged"
+  },
+  {
+   "term": "F_95 F_125 F_235",
+   "labels": [
+    "F_95",
+    "F_125",
+    "F_235"
+   ],
+   "roles": [
+    "F_95:hidden_SMcharged@T(0, 2)",
+    "F_125:singlet@T(1, 2)",
+    "F_235:hidden_SMcharged@T(2, 2)"
+   ],
+   "signature": "hidden_SMcharged * hidden_SMcharged * singlet"
+  },
+  {
+   "term": "F_94 F_128 F_235",
+   "labels": [
+    "F_94",
+    "F_128",
+    "F_235"
+   ],
+   "roles": [
+    "F_94:hidden_SMcharged@T(0, 2)",
+    "F_128:singlet@T(1, 2)",
+    "F_235:hidden_SMcharged@T(2, 2)"
+   ],
+   "signature": "hidden_SMcharged * hidden_SMcharged * singlet"
+  },
+  {
+   "term": "F_90 F_119 F_236",
+   "labels": [
+    "F_90",
+    "F_119",
+    "F_236"
+   ],
+   "roles": [
+    "F_90:singlet@T(0, 2)",
+    "F_119:singlet@T(1, 2)",
+    "F_236:singlet@T(2, 2)"
+   ],
+   "signature": "singlet * singlet * singlet"
+  },
+  {
+   "term": "F_92 F_125 F_236",
+   "labels": [
+    "F_92",
+    "F_125",
+    "F_236"
+   ],
+   "roles": [
+    "F_92:singlet@T(0, 2)",
+    "F_125:singlet@T(1, 2)",
+    "F_236:singlet@T(2, 2)"
+   ],
+   "signature": "singlet * singlet * singlet"
+  },
+  {
+   "term": "F_96 F_128 F_236",
+   "labels": [
+    "F_96",
+    "F_128",
+    "F_236"
+   ],
+   "roles": [
+    "F_96:singlet@T(0, 2)",
+    "F_128:singlet@T(1, 2)",
+    "F_236:singlet@T(2, 2)"
+   ],
+   "signature": "singlet * singlet * singlet"
+  },
+  {
+   "term": "F_87 F_119 F_237",
+   "labels": [
+    "F_87",
+    "F_119",
+    "F_237"
+   ],
+   "roles": [
+    "F_87:anti_e_c@T(0, 2)",
+    "F_119:singlet@T(1, 2)",
+    "F_237:e_c@T(2, 2)"
+   ],
+   "signature": "anti_e_c * e_c * singlet"
+  },
+  {
+   "term": "F_93 F_125 F_237",
+   "labels": [
+    "F_93",
+    "F_125",
+    "F_237"
+   ],
+   "roles": [
+    "F_93:anti_e_c@T(0, 2)",
+    "F_125:singlet@T(1, 2)",
+    "F_237:e_c@T(2, 2)"
+   ],
+   "signature": "anti_e_c * e_c * singlet"
+  },
+  {
+   "term": "F_91 F_128 F_237",
+   "labels": [
+    "F_91",
+    "F_128",
+    "F_237"
+   ],
+   "roles": [
+    "F_91:anti_e_c@T(0, 2)",
+    "F_128:singlet@T(1, 2)",
+    "F_237:e_c@T(2, 2)"
+   ],
+   "signature": "anti_e_c * e_c * singlet"
+  },
+  {
+   "term": "F_67 F_99 F_238",
+   "labels": [
+    "F_67",
+    "F_99",
+    "F_238"
+   ],
+   "roles": [
+    "F_67:d_c@T(0, 2)",
+    "F_99:anti_d_c@T(1, 2)",
+    "F_238:singlet@T(2, 2)"
+   ],
+   "signature": "anti_d_c * d_c * singlet"
+  },
+  {
+   "term": "F_74 F_106 F_238",
+   "labels": [
+    "F_74",
+    "F_106",
+    "F_238"
+   ],
+   "roles": [
+    "F_74:singlet@T(0, 2)",
+    "F_106:singlet@T(1, 2)",
+    "F_238:singlet@T(2, 2)"
+   ],
+   "signature": "singlet * singlet * singlet"
+  },
+  {
+   "term": "F_72 F_112 F_238",
+   "labels": [
+    "F_72",
+    "F_112",
+    "F_238"
+   ],
+   "roles": [
+    "F_72:singlet@T(0, 2)",
+    "F_112:singlet@T(1, 2)",
+    "F_238:singlet@T(2, 2)"
+   ],
+   "signature": "singlet * singlet * singlet"
+  },
+  {
+   "term": "F_67 F_98 F_239",
+   "labels": [
+    "F_67",
+    "F_98",
+    "F_239"
+   ],
+   "roles": [
+    "F_67:d_c@T(0, 2)",
+    "F_98:singlet@T(1, 2)",
+    "F_239:anti_d_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * d_c * singlet"
+  },
+  {
+   "term": "F_66 F_99 F_239",
+   "labels": [
+    "F_66",
+    "F_99",
+    "F_239"
+   ],
+   "roles": [
+    "F_66:anti_u_c@T(0, 2)",
+    "F_99:anti_d_c@T(1, 2)",
+    "F_239:anti_d_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * anti_d_c * anti_u_c"
+  },
+  {
+   "term": "F_76 F_103 F_239",
+   "labels": [
+    "F_76",
+    "F_103",
+    "F_239"
+   ],
+   "roles": [
+    "F_76:singlet@T(0, 2)",
+    "F_103:d_c@T(1, 2)",
+    "F_239:anti_d_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * d_c * singlet"
+  },
+  {
+   "term": "F_73 F_108 F_239",
+   "labels": [
+    "F_73",
+    "F_108",
+    "F_239"
+   ],
+   "roles": [
+    "F_73:d_c@T(0, 2)",
+    "F_108:singlet@T(1, 2)",
+    "F_239:anti_d_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * d_c * singlet"
+  },
+  {
+   "term": "F_72 F_109 F_239",
+   "labels": [
+    "F_72",
+    "F_109",
+    "F_239"
+   ],
+   "roles": [
+    "F_72:singlet@T(0, 2)",
+    "F_109:d_c@T(1, 2)",
+    "F_239:anti_d_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * d_c * singlet"
+  },
+  {
+   "term": "F_67 F_135 F_240",
+   "labels": [
+    "F_67",
+    "F_135",
+    "F_240"
+   ],
+   "roles": [
+    "F_67:d_c@T(0, 2)",
+    "F_135:anti_d_c@T(1, 2)",
+    "F_240:singlet@T(2, 2)"
+   ],
+   "signature": "anti_d_c * d_c * singlet"
+  },
+  {
+   "term": "F_74 F_142 F_240",
+   "labels": [
+    "F_74",
+    "F_142",
+    "F_240"
+   ],
+   "roles": [
+    "F_74:singlet@T(0, 2)",
+    "F_142:singlet@T(1, 2)",
+    "F_240:singlet@T(2, 2)"
+   ],
+   "signature": "singlet * singlet * singlet"
+  },
+  {
+   "term": "F_72 F_148 F_240",
+   "labels": [
+    "F_72",
+    "F_148",
+    "F_240"
+   ],
+   "roles": [
+    "F_72:singlet@T(0, 2)",
+    "F_148:singlet@T(1, 2)",
+    "F_240:singlet@T(2, 2)"
+   ],
+   "signature": "singlet * singlet * singlet"
+  },
+  {
+   "term": "F_67 F_134 F_241",
+   "labels": [
+    "F_67",
+    "F_134",
+    "F_241"
+   ],
+   "roles": [
+    "F_67:d_c@T(0, 2)",
+    "F_134:singlet@T(1, 2)",
+    "F_241:anti_d_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * d_c * singlet"
+  },
+  {
+   "term": "F_66 F_135 F_241",
+   "labels": [
+    "F_66",
+    "F_135",
+    "F_241"
+   ],
+   "roles": [
+    "F_66:anti_u_c@T(0, 2)",
+    "F_135:anti_d_c@T(1, 2)",
+    "F_241:anti_d_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * anti_d_c * anti_u_c"
+  },
+  {
+   "term": "F_76 F_139 F_241",
+   "labels": [
+    "F_76",
+    "F_139",
+    "F_241"
+   ],
+   "roles": [
+    "F_76:singlet@T(0, 2)",
+    "F_139:d_c@T(1, 2)",
+    "F_241:anti_d_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * d_c * singlet"
+  },
+  {
+   "term": "F_73 F_144 F_241",
+   "labels": [
+    "F_73",
+    "F_144",
+    "F_241"
+   ],
+   "roles": [
+    "F_73:d_c@T(0, 2)",
+    "F_144:singlet@T(1, 2)",
+    "F_241:anti_d_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * d_c * singlet"
+  },
+  {
+   "term": "F_72 F_145 F_241",
+   "labels": [
+    "F_72",
+    "F_145",
+    "F_241"
+   ],
+   "roles": [
+    "F_72:singlet@T(0, 2)",
+    "F_145:d_c@T(1, 2)",
+    "F_241:anti_d_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * d_c * singlet"
+  },
+  {
+   "term": "F_67 F_117 F_242",
+   "labels": [
+    "F_67",
+    "F_117",
+    "F_242"
+   ],
+   "roles": [
+    "F_67:d_c@T(0, 2)",
+    "F_117:anti_d_c@T(1, 2)",
+    "F_242:singlet@T(2, 2)"
+   ],
+   "signature": "anti_d_c * d_c * singlet"
+  },
+  {
+   "term": "F_74 F_124 F_242",
+   "labels": [
+    "F_74",
+    "F_124",
+    "F_242"
+   ],
+   "roles": [
+    "F_74:singlet@T(0, 2)",
+    "F_124:singlet@T(1, 2)",
+    "F_242:singlet@T(2, 2)"
+   ],
+   "signature": "singlet * singlet * singlet"
+  },
+  {
+   "term": "F_72 F_130 F_242",
+   "labels": [
+    "F_72",
+    "F_130",
+    "F_242"
+   ],
+   "roles": [
+    "F_72:singlet@T(0, 2)",
+    "F_130:singlet@T(1, 2)",
+    "F_242:singlet@T(2, 2)"
+   ],
+   "signature": "singlet * singlet * singlet"
+  },
+  {
+   "term": "F_67 F_116 F_243",
+   "labels": [
+    "F_67",
+    "F_116",
+    "F_243"
+   ],
+   "roles": [
+    "F_67:d_c@T(0, 2)",
+    "F_116:singlet@T(1, 2)",
+    "F_243:anti_d_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * d_c * singlet"
+  },
+  {
+   "term": "F_66 F_117 F_243",
+   "labels": [
+    "F_66",
+    "F_117",
+    "F_243"
+   ],
+   "roles": [
+    "F_66:anti_u_c@T(0, 2)",
+    "F_117:anti_d_c@T(1, 2)",
+    "F_243:anti_d_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * anti_d_c * anti_u_c"
+  },
+  {
+   "term": "F_76 F_121 F_243",
+   "labels": [
+    "F_76",
+    "F_121",
+    "F_243"
+   ],
+   "roles": [
+    "F_76:singlet@T(0, 2)",
+    "F_121:d_c@T(1, 2)",
+    "F_243:anti_d_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * d_c * singlet"
+  },
+  {
+   "term": "F_73 F_126 F_243",
+   "labels": [
+    "F_73",
+    "F_126",
+    "F_243"
+   ],
+   "roles": [
+    "F_73:d_c@T(0, 2)",
+    "F_126:singlet@T(1, 2)",
+    "F_243:anti_d_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * d_c * singlet"
+  },
+  {
+   "term": "F_72 F_127 F_243",
+   "labels": [
+    "F_72",
+    "F_127",
+    "F_243"
+   ],
+   "roles": [
+    "F_72:singlet@T(0, 2)",
+    "F_127:d_c@T(1, 2)",
+    "F_243:anti_d_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * d_c * singlet"
+  },
+  {
+   "term": "F_79 F_100 F_244",
+   "labels": [
+    "F_79",
+    "F_100",
+    "F_244"
+   ],
+   "roles": [
+    "F_79:hidden_SMcharged@T(0, 2)",
+    "F_100:hidden_SMcharged@T(1, 2)",
+    "F_244:anti_e_c@T(2, 2)"
+   ],
+   "signature": "anti_e_c * hidden_SMcharged * hidden_SMcharged"
+  },
+  {
+   "term": "F_73 F_104 F_244",
+   "labels": [
+    "F_73",
+    "F_104",
+    "F_244"
+   ],
+   "roles": [
+    "F_73:d_c@T(0, 2)",
+    "F_104:anti_u_c@T(1, 2)",
+    "F_244:anti_e_c@T(2, 2)"
+   ],
+   "signature": "anti_e_c * anti_u_c * d_c"
+  },
+  {
+   "term": "F_68 F_114 F_244",
+   "labels": [
+    "F_68",
+    "F_114",
+    "F_244"
+   ],
+   "roles": [
+    "F_68:e_c@T(0, 2)",
+    "F_114:singlet@T(1, 2)",
+    "F_244:anti_e_c@T(2, 2)"
+   ],
+   "signature": "anti_e_c * e_c * singlet"
+  },
+  {
+   "term": "F_73 F_103 F_245",
+   "labels": [
+    "F_73",
+    "F_103",
+    "F_245"
+   ],
+   "roles": [
+    "F_73:d_c@T(0, 2)",
+    "F_103:d_c@T(1, 2)",
+    "F_245:u_c@T(2, 2)"
+   ],
+   "signature": "d_c * d_c * u_c"
+  },
+  {
+   "term": "F_70 F_104 F_245",
+   "labels": [
+    "F_70",
+    "F_104",
+    "F_245"
+   ],
+   "roles": [
+    "F_70:singlet@T(0, 2)",
+    "F_104:anti_u_c@T(1, 2)",
+    "F_245:u_c@T(2, 2)"
+   ],
+   "signature": "anti_u_c * singlet * u_c"
+  },
+  {
+   "term": "F_67 F_109 F_245",
+   "labels": [
+    "F_67",
+    "F_109",
+    "F_245"
+   ],
+   "roles": [
+    "F_67:d_c@T(0, 2)",
+    "F_109:d_c@T(1, 2)",
+    "F_245:u_c@T(2, 2)"
+   ],
+   "signature": "d_c * d_c * u_c"
+  },
+  {
+   "term": "F_66 F_112 F_245",
+   "labels": [
+    "F_66",
+    "F_112",
+    "F_245"
+   ],
+   "roles": [
+    "F_66:anti_u_c@T(0, 2)",
+    "F_112:singlet@T(1, 2)",
+    "F_245:u_c@T(2, 2)"
+   ],
+   "signature": "anti_u_c * singlet * u_c"
+  },
+  {
+   "term": "F_79 F_136 F_246",
+   "labels": [
+    "F_79",
+    "F_136",
+    "F_246"
+   ],
+   "roles": [
+    "F_79:hidden_SMcharged@T(0, 2)",
+    "F_136:hidden_SMcharged@T(1, 2)",
+    "F_246:anti_e_c@T(2, 2)"
+   ],
+   "signature": "anti_e_c * hidden_SMcharged * hidden_SMcharged"
+  },
+  {
+   "term": "F_73 F_140 F_246",
+   "labels": [
+    "F_73",
+    "F_140",
+    "F_246"
+   ],
+   "roles": [
+    "F_73:d_c@T(0, 2)",
+    "F_140:anti_u_c@T(1, 2)",
+    "F_246:anti_e_c@T(2, 2)"
+   ],
+   "signature": "anti_e_c * anti_u_c * d_c"
+  },
+  {
+   "term": "F_68 F_150 F_246",
+   "labels": [
+    "F_68",
+    "F_150",
+    "F_246"
+   ],
+   "roles": [
+    "F_68:e_c@T(0, 2)",
+    "F_150:singlet@T(1, 2)",
+    "F_246:anti_e_c@T(2, 2)"
+   ],
+   "signature": "anti_e_c * e_c * singlet"
+  },
+  {
+   "term": "F_73 F_139 F_247",
+   "labels": [
+    "F_73",
+    "F_139",
+    "F_247"
+   ],
+   "roles": [
+    "F_73:d_c@T(0, 2)",
+    "F_139:d_c@T(1, 2)",
+    "F_247:u_c@T(2, 2)"
+   ],
+   "signature": "d_c * d_c * u_c"
+  },
+  {
+   "term": "F_70 F_140 F_247",
+   "labels": [
+    "F_70",
+    "F_140",
+    "F_247"
+   ],
+   "roles": [
+    "F_70:singlet@T(0, 2)",
+    "F_140:anti_u_c@T(1, 2)",
+    "F_247:u_c@T(2, 2)"
+   ],
+   "signature": "anti_u_c * singlet * u_c"
+  },
+  {
+   "term": "F_67 F_145 F_247",
+   "labels": [
+    "F_67",
+    "F_145",
+    "F_247"
+   ],
+   "roles": [
+    "F_67:d_c@T(0, 2)",
+    "F_145:d_c@T(1, 2)",
+    "F_247:u_c@T(2, 2)"
+   ],
+   "signature": "d_c * d_c * u_c"
+  },
+  {
+   "term": "F_66 F_148 F_247",
+   "labels": [
+    "F_66",
+    "F_148",
+    "F_247"
+   ],
+   "roles": [
+    "F_66:anti_u_c@T(0, 2)",
+    "F_148:singlet@T(1, 2)",
+    "F_247:u_c@T(2, 2)"
+   ],
+   "signature": "anti_u_c * singlet * u_c"
+  },
+  {
+   "term": "F_79 F_118 F_248",
+   "labels": [
+    "F_79",
+    "F_118",
+    "F_248"
+   ],
+   "roles": [
+    "F_79:hidden_SMcharged@T(0, 2)",
+    "F_118:hidden_SMcharged@T(1, 2)",
+    "F_248:anti_e_c@T(2, 2)"
+   ],
+   "signature": "anti_e_c * hidden_SMcharged * hidden_SMcharged"
+  },
+  {
+   "term": "F_73 F_122 F_248",
+   "labels": [
+    "F_73",
+    "F_122",
+    "F_248"
+   ],
+   "roles": [
+    "F_73:d_c@T(0, 2)",
+    "F_122:anti_u_c@T(1, 2)",
+    "F_248:anti_e_c@T(2, 2)"
+   ],
+   "signature": "anti_e_c * anti_u_c * d_c"
+  },
+  {
+   "term": "F_68 F_132 F_248",
+   "labels": [
+    "F_68",
+    "F_132",
+    "F_248"
+   ],
+   "roles": [
+    "F_68:e_c@T(0, 2)",
+    "F_132:singlet@T(1, 2)",
+    "F_248:anti_e_c@T(2, 2)"
+   ],
+   "signature": "anti_e_c * e_c * singlet"
+  },
+  {
+   "term": "F_73 F_121 F_249",
+   "labels": [
+    "F_73",
+    "F_121",
+    "F_249"
+   ],
+   "roles": [
+    "F_73:d_c@T(0, 2)",
+    "F_121:d_c@T(1, 2)",
+    "F_249:u_c@T(2, 2)"
+   ],
+   "signature": "d_c * d_c * u_c"
+  },
+  {
+   "term": "F_70 F_122 F_249",
+   "labels": [
+    "F_70",
+    "F_122",
+    "F_249"
+   ],
+   "roles": [
+    "F_70:singlet@T(0, 2)",
+    "F_122:anti_u_c@T(1, 2)",
+    "F_249:u_c@T(2, 2)"
+   ],
+   "signature": "anti_u_c * singlet * u_c"
+  },
+  {
+   "term": "F_67 F_127 F_249",
+   "labels": [
+    "F_67",
+    "F_127",
+    "F_249"
+   ],
+   "roles": [
+    "F_67:d_c@T(0, 2)",
+    "F_127:d_c@T(1, 2)",
+    "F_249:u_c@T(2, 2)"
+   ],
+   "signature": "d_c * d_c * u_c"
+  },
+  {
+   "term": "F_66 F_130 F_249",
+   "labels": [
+    "F_66",
+    "F_130",
+    "F_249"
+   ],
+   "roles": [
+    "F_66:anti_u_c@T(0, 2)",
+    "F_130:singlet@T(1, 2)",
+    "F_249:u_c@T(2, 2)"
+   ],
+   "signature": "anti_u_c * singlet * u_c"
+  },
+  {
+   "term": "F_74 F_97 F_250",
+   "labels": [
+    "F_74",
+    "F_97",
+    "F_250"
+   ],
+   "roles": [
+    "F_74:singlet@T(0, 2)",
+    "F_97:hidden_SMcharged@T(1, 2)",
+    "F_250:hidden_SMcharged@T(2, 2)"
+   ],
+   "signature": "hidden_SMcharged * hidden_SMcharged * singlet"
+  },
+  {
+   "term": "F_69 F_100 F_250",
+   "labels": [
+    "F_69",
+    "F_100",
+    "F_250"
+   ],
+   "roles": [
+    "F_69:hidden_SMcharged@T(0, 2)",
+    "F_100:hidden_SMcharged@T(1, 2)",
+    "F_250:hidden_SMcharged@T(2, 2)"
+   ],
+   "signature": "hidden_SMcharged * hidden_SMcharged * hidden_SMcharged"
+  },
+  {
+   "term": "F_79 F_107 F_250",
+   "labels": [
+    "F_79",
+    "F_107",
+    "F_250"
+   ],
+   "roles": [
+    "F_79:hidden_SMcharged@T(0, 2)",
+    "F_107:singlet@T(1, 2)",
+    "F_250:hidden_SMcharged@T(2, 2)"
+   ],
+   "signature": "hidden_SMcharged * hidden_SMcharged * singlet"
+  },
+  {
+   "term": "F_78 F_110 F_250",
+   "labels": [
+    "F_78",
+    "F_110",
+    "F_250"
+   ],
+   "roles": [
+    "F_78:hidden_SMcharged@T(0, 2)",
+    "F_110:singlet@T(1, 2)",
+    "F_250:hidden_SMcharged@T(2, 2)"
+   ],
+   "signature": "hidden_SMcharged * hidden_SMcharged * singlet"
+  },
+  {
+   "term": "F_74 F_101 F_251",
+   "labels": [
+    "F_74",
+    "F_101",
+    "F_251"
+   ],
+   "roles": [
+    "F_74:singlet@T(0, 2)",
+    "F_101:singlet@T(1, 2)",
+    "F_251:singlet@T(2, 2)"
+   ],
+   "signature": "singlet * singlet * singlet"
+  },
+  {
+   "term": "F_76 F_107 F_251",
+   "labels": [
+    "F_76",
+    "F_107",
+    "F_251"
+   ],
+   "roles": [
+    "F_76:singlet@T(0, 2)",
+    "F_107:singlet@T(1, 2)",
+    "F_251:singlet@T(2, 2)"
+   ],
+   "signature": "singlet * singlet * singlet"
+  },
+  {
+   "term": "F_80 F_110 F_251",
+   "labels": [
+    "F_80",
+    "F_110",
+    "F_251"
+   ],
+   "roles": [
+    "F_80:singlet@T(0, 2)",
+    "F_110:singlet@T(1, 2)",
+    "F_251:singlet@T(2, 2)"
+   ],
+   "signature": "singlet * singlet * singlet"
+  },
+  {
+   "term": "F_71 F_101 F_252",
+   "labels": [
+    "F_71",
+    "F_101",
+    "F_252"
+   ],
+   "roles": [
+    "F_71:anti_e_c@T(0, 2)",
+    "F_101:singlet@T(1, 2)",
+    "F_252:e_c@T(2, 2)"
+   ],
+   "signature": "anti_e_c * e_c * singlet"
+  },
+  {
+   "term": "F_77 F_107 F_252",
+   "labels": [
+    "F_77",
+    "F_107",
+    "F_252"
+   ],
+   "roles": [
+    "F_77:anti_e_c@T(0, 2)",
+    "F_107:singlet@T(1, 2)",
+    "F_252:e_c@T(2, 2)"
+   ],
+   "signature": "anti_e_c * e_c * singlet"
+  },
+  {
+   "term": "F_75 F_110 F_252",
+   "labels": [
+    "F_75",
+    "F_110",
+    "F_252"
+   ],
+   "roles": [
+    "F_75:anti_e_c@T(0, 2)",
+    "F_110:singlet@T(1, 2)",
+    "F_252:e_c@T(2, 2)"
+   ],
+   "signature": "anti_e_c * e_c * singlet"
+  },
+  {
+   "term": "F_74 F_133 F_253",
+   "labels": [
+    "F_74",
+    "F_133",
+    "F_253"
+   ],
+   "roles": [
+    "F_74:singlet@T(0, 2)",
+    "F_133:hidden_SMcharged@T(1, 2)",
+    "F_253:hidden_SMcharged@T(2, 2)"
+   ],
+   "signature": "hidden_SMcharged * hidden_SMcharged * singlet"
+  },
+  {
+   "term": "F_69 F_136 F_253",
+   "labels": [
+    "F_69",
+    "F_136",
+    "F_253"
+   ],
+   "roles": [
+    "F_69:hidden_SMcharged@T(0, 2)",
+    "F_136:hidden_SMcharged@T(1, 2)",
+    "F_253:hidden_SMcharged@T(2, 2)"
+   ],
+   "signature": "hidden_SMcharged * hidden_SMcharged * hidden_SMcharged"
+  },
+  {
+   "term": "F_79 F_143 F_253",
+   "labels": [
+    "F_79",
+    "F_143",
+    "F_253"
+   ],
+   "roles": [
+    "F_79:hidden_SMcharged@T(0, 2)",
+    "F_143:singlet@T(1, 2)",
+    "F_253:hidden_SMcharged@T(2, 2)"
+   ],
+   "signature": "hidden_SMcharged * hidden_SMcharged * singlet"
+  },
+  {
+   "term": "F_78 F_146 F_253",
+   "labels": [
+    "F_78",
+    "F_146",
+    "F_253"
+   ],
+   "roles": [
+    "F_78:hidden_SMcharged@T(0, 2)",
+    "F_146:singlet@T(1, 2)",
+    "F_253:hidden_SMcharged@T(2, 2)"
+   ],
+   "signature": "hidden_SMcharged * hidden_SMcharged * singlet"
+  },
+  {
+   "term": "F_74 F_137 F_254",
+   "labels": [
+    "F_74",
+    "F_137",
+    "F_254"
+   ],
+   "roles": [
+    "F_74:singlet@T(0, 2)",
+    "F_137:singlet@T(1, 2)",
+    "F_254:singlet@T(2, 2)"
+   ],
+   "signature": "singlet * singlet * singlet"
+  },
+  {
+   "term": "F_76 F_143 F_254",
+   "labels": [
+    "F_76",
+    "F_143",
+    "F_254"
+   ],
+   "roles": [
+    "F_76:singlet@T(0, 2)",
+    "F_143:singlet@T(1, 2)",
+    "F_254:singlet@T(2, 2)"
+   ],
+   "signature": "singlet * singlet * singlet"
+  },
+  {
+   "term": "F_80 F_146 F_254",
+   "labels": [
+    "F_80",
+    "F_146",
+    "F_254"
+   ],
+   "roles": [
+    "F_80:singlet@T(0, 2)",
+    "F_146:singlet@T(1, 2)",
+    "F_254:singlet@T(2, 2)"
+   ],
+   "signature": "singlet * singlet * singlet"
+  },
+  {
+   "term": "F_71 F_137 F_255",
+   "labels": [
+    "F_71",
+    "F_137",
+    "F_255"
+   ],
+   "roles": [
+    "F_71:anti_e_c@T(0, 2)",
+    "F_137:singlet@T(1, 2)",
+    "F_255:e_c@T(2, 2)"
+   ],
+   "signature": "anti_e_c * e_c * singlet"
+  },
+  {
+   "term": "F_77 F_143 F_255",
+   "labels": [
+    "F_77",
+    "F_143",
+    "F_255"
+   ],
+   "roles": [
+    "F_77:anti_e_c@T(0, 2)",
+    "F_143:singlet@T(1, 2)",
+    "F_255:e_c@T(2, 2)"
+   ],
+   "signature": "anti_e_c * e_c * singlet"
+  },
+  {
+   "term": "F_75 F_146 F_255",
+   "labels": [
+    "F_75",
+    "F_146",
+    "F_255"
+   ],
+   "roles": [
+    "F_75:anti_e_c@T(0, 2)",
+    "F_146:singlet@T(1, 2)",
+    "F_255:e_c@T(2, 2)"
+   ],
+   "signature": "anti_e_c * e_c * singlet"
+  },
+  {
+   "term": "F_74 F_115 F_256",
+   "labels": [
+    "F_74",
+    "F_115",
+    "F_256"
+   ],
+   "roles": [
+    "F_74:singlet@T(0, 2)",
+    "F_115:hidden_SMcharged@T(1, 2)",
+    "F_256:hidden_SMcharged@T(2, 2)"
+   ],
+   "signature": "hidden_SMcharged * hidden_SMcharged * singlet"
+  },
+  {
+   "term": "F_69 F_118 F_256",
+   "labels": [
+    "F_69",
+    "F_118",
+    "F_256"
+   ],
+   "roles": [
+    "F_69:hidden_SMcharged@T(0, 2)",
+    "F_118:hidden_SMcharged@T(1, 2)",
+    "F_256:hidden_SMcharged@T(2, 2)"
+   ],
+   "signature": "hidden_SMcharged * hidden_SMcharged * hidden_SMcharged"
+  },
+  {
+   "term": "F_79 F_125 F_256",
+   "labels": [
+    "F_79",
+    "F_125",
+    "F_256"
+   ],
+   "roles": [
+    "F_79:hidden_SMcharged@T(0, 2)",
+    "F_125:singlet@T(1, 2)",
+    "F_256:hidden_SMcharged@T(2, 2)"
+   ],
+   "signature": "hidden_SMcharged * hidden_SMcharged * singlet"
+  },
+  {
+   "term": "F_78 F_128 F_256",
+   "labels": [
+    "F_78",
+    "F_128",
+    "F_256"
+   ],
+   "roles": [
+    "F_78:hidden_SMcharged@T(0, 2)",
+    "F_128:singlet@T(1, 2)",
+    "F_256:hidden_SMcharged@T(2, 2)"
+   ],
+   "signature": "hidden_SMcharged * hidden_SMcharged * singlet"
+  },
+  {
+   "term": "F_74 F_119 F_257",
+   "labels": [
+    "F_74",
+    "F_119",
+    "F_257"
+   ],
+   "roles": [
+    "F_74:singlet@T(0, 2)",
+    "F_119:singlet@T(1, 2)",
+    "F_257:singlet@T(2, 2)"
+   ],
+   "signature": "singlet * singlet * singlet"
+  },
+  {
+   "term": "F_76 F_125 F_257",
+   "labels": [
+    "F_76",
+    "F_125",
+    "F_257"
+   ],
+   "roles": [
+    "F_76:singlet@T(0, 2)",
+    "F_125:singlet@T(1, 2)",
+    "F_257:singlet@T(2, 2)"
+   ],
+   "signature": "singlet * singlet * singlet"
+  },
+  {
+   "term": "F_80 F_128 F_257",
+   "labels": [
+    "F_80",
+    "F_128",
+    "F_257"
+   ],
+   "roles": [
+    "F_80:singlet@T(0, 2)",
+    "F_128:singlet@T(1, 2)",
+    "F_257:singlet@T(2, 2)"
+   ],
+   "signature": "singlet * singlet * singlet"
+  },
+  {
+   "term": "F_71 F_119 F_258",
+   "labels": [
+    "F_71",
+    "F_119",
+    "F_258"
+   ],
+   "roles": [
+    "F_71:anti_e_c@T(0, 2)",
+    "F_119:singlet@T(1, 2)",
+    "F_258:e_c@T(2, 2)"
+   ],
+   "signature": "anti_e_c * e_c * singlet"
+  },
+  {
+   "term": "F_77 F_125 F_258",
+   "labels": [
+    "F_77",
+    "F_125",
+    "F_258"
+   ],
+   "roles": [
+    "F_77:anti_e_c@T(0, 2)",
+    "F_125:singlet@T(1, 2)",
+    "F_258:e_c@T(2, 2)"
+   ],
+   "signature": "anti_e_c * e_c * singlet"
+  },
+  {
+   "term": "F_75 F_128 F_258",
+   "labels": [
+    "F_75",
+    "F_128",
+    "F_258"
+   ],
+   "roles": [
+    "F_75:anti_e_c@T(0, 2)",
+    "F_128:singlet@T(1, 2)",
+    "F_258:e_c@T(2, 2)"
+   ],
+   "signature": "anti_e_c * e_c * singlet"
+  },
+  {
+   "term": "F_197 F_203 F_210",
+   "labels": [
+    "F_197",
+    "F_203",
+    "F_210"
+   ],
+   "roles": [
+    "F_197:anti_d_c@T(2, 2)",
+    "F_203:u_c@T(2, 2)",
+    "F_210:e_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * e_c * u_c"
+  },
+  {
+   "term": "F_201 F_205 F_210",
+   "labels": [
+    "F_201",
+    "F_205",
+    "F_210"
+   ],
+   "roles": [
+    "F_201:anti_d_c@T(2, 2)",
+    "F_205:u_c@T(2, 2)",
+    "F_210:e_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * e_c * u_c"
+  },
+  {
+   "term": "F_199 F_207 F_210",
+   "labels": [
+    "F_199",
+    "F_207",
+    "F_210"
+   ],
+   "roles": [
+    "F_199:anti_d_c@T(2, 2)",
+    "F_207:u_c@T(2, 2)",
+    "F_210:e_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * e_c * u_c"
+  },
+  {
+   "term": "F_201 F_203 F_213",
+   "labels": [
+    "F_201",
+    "F_203",
+    "F_213"
+   ],
+   "roles": [
+    "F_201:anti_d_c@T(2, 2)",
+    "F_203:u_c@T(2, 2)",
+    "F_213:e_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * e_c * u_c"
+  },
+  {
+   "term": "F_199 F_205 F_213",
+   "labels": [
+    "F_199",
+    "F_205",
+    "F_213"
+   ],
+   "roles": [
+    "F_199:anti_d_c@T(2, 2)",
+    "F_205:u_c@T(2, 2)",
+    "F_213:e_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * e_c * u_c"
+  },
+  {
+   "term": "F_197 F_207 F_213",
+   "labels": [
+    "F_197",
+    "F_207",
+    "F_213"
+   ],
+   "roles": [
+    "F_197:anti_d_c@T(2, 2)",
+    "F_207:u_c@T(2, 2)",
+    "F_213:e_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * e_c * u_c"
+  },
+  {
+   "term": "F_199 F_203 F_216",
+   "labels": [
+    "F_199",
+    "F_203",
+    "F_216"
+   ],
+   "roles": [
+    "F_199:anti_d_c@T(2, 2)",
+    "F_203:u_c@T(2, 2)",
+    "F_216:e_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * e_c * u_c"
+  },
+  {
+   "term": "F_197 F_205 F_216",
+   "labels": [
+    "F_197",
+    "F_205",
+    "F_216"
+   ],
+   "roles": [
+    "F_197:anti_d_c@T(2, 2)",
+    "F_205:u_c@T(2, 2)",
+    "F_216:e_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * e_c * u_c"
+  },
+  {
+   "term": "F_201 F_207 F_216",
+   "labels": [
+    "F_201",
+    "F_207",
+    "F_216"
+   ],
+   "roles": [
+    "F_201:anti_d_c@T(2, 2)",
+    "F_207:u_c@T(2, 2)",
+    "F_216:e_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * e_c * u_c"
+  },
+  {
+   "term": "F_218 F_224 F_231",
+   "labels": [
+    "F_218",
+    "F_224",
+    "F_231"
+   ],
+   "roles": [
+    "F_218:anti_d_c@T(2, 2)",
+    "F_224:u_c@T(2, 2)",
+    "F_231:e_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * e_c * u_c"
+  },
+  {
+   "term": "F_222 F_226 F_231",
+   "labels": [
+    "F_222",
+    "F_226",
+    "F_231"
+   ],
+   "roles": [
+    "F_222:anti_d_c@T(2, 2)",
+    "F_226:u_c@T(2, 2)",
+    "F_231:e_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * e_c * u_c"
+  },
+  {
+   "term": "F_220 F_228 F_231",
+   "labels": [
+    "F_220",
+    "F_228",
+    "F_231"
+   ],
+   "roles": [
+    "F_220:anti_d_c@T(2, 2)",
+    "F_228:u_c@T(2, 2)",
+    "F_231:e_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * e_c * u_c"
+  },
+  {
+   "term": "F_222 F_224 F_234",
+   "labels": [
+    "F_222",
+    "F_224",
+    "F_234"
+   ],
+   "roles": [
+    "F_222:anti_d_c@T(2, 2)",
+    "F_224:u_c@T(2, 2)",
+    "F_234:e_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * e_c * u_c"
+  },
+  {
+   "term": "F_220 F_226 F_234",
+   "labels": [
+    "F_220",
+    "F_226",
+    "F_234"
+   ],
+   "roles": [
+    "F_220:anti_d_c@T(2, 2)",
+    "F_226:u_c@T(2, 2)",
+    "F_234:e_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * e_c * u_c"
+  },
+  {
+   "term": "F_218 F_228 F_234",
+   "labels": [
+    "F_218",
+    "F_228",
+    "F_234"
+   ],
+   "roles": [
+    "F_218:anti_d_c@T(2, 2)",
+    "F_228:u_c@T(2, 2)",
+    "F_234:e_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * e_c * u_c"
+  },
+  {
+   "term": "F_220 F_224 F_237",
+   "labels": [
+    "F_220",
+    "F_224",
+    "F_237"
+   ],
+   "roles": [
+    "F_220:anti_d_c@T(2, 2)",
+    "F_224:u_c@T(2, 2)",
+    "F_237:e_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * e_c * u_c"
+  },
+  {
+   "term": "F_218 F_226 F_237",
+   "labels": [
+    "F_218",
+    "F_226",
+    "F_237"
+   ],
+   "roles": [
+    "F_218:anti_d_c@T(2, 2)",
+    "F_226:u_c@T(2, 2)",
+    "F_237:e_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * e_c * u_c"
+  },
+  {
+   "term": "F_222 F_228 F_237",
+   "labels": [
+    "F_222",
+    "F_228",
+    "F_237"
+   ],
+   "roles": [
+    "F_222:anti_d_c@T(2, 2)",
+    "F_228:u_c@T(2, 2)",
+    "F_237:e_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * e_c * u_c"
+  },
+  {
+   "term": "F_210 F_224 F_239",
+   "labels": [
+    "F_210",
+    "F_224",
+    "F_239"
+   ],
+   "roles": [
+    "F_210:e_c@T(2, 2)",
+    "F_224:u_c@T(2, 2)",
+    "F_239:anti_d_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * e_c * u_c"
+  },
+  {
+   "term": "F_216 F_226 F_239",
+   "labels": [
+    "F_216",
+    "F_226",
+    "F_239"
+   ],
+   "roles": [
+    "F_216:e_c@T(2, 2)",
+    "F_226:u_c@T(2, 2)",
+    "F_239:anti_d_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * e_c * u_c"
+  },
+  {
+   "term": "F_213 F_228 F_239",
+   "labels": [
+    "F_213",
+    "F_228",
+    "F_239"
+   ],
+   "roles": [
+    "F_213:e_c@T(2, 2)",
+    "F_228:u_c@T(2, 2)",
+    "F_239:anti_d_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * e_c * u_c"
+  },
+  {
+   "term": "F_203 F_231 F_239",
+   "labels": [
+    "F_203",
+    "F_231",
+    "F_239"
+   ],
+   "roles": [
+    "F_203:u_c@T(2, 2)",
+    "F_231:e_c@T(2, 2)",
+    "F_239:anti_d_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * e_c * u_c"
+  },
+  {
+   "term": "F_207 F_234 F_239",
+   "labels": [
+    "F_207",
+    "F_234",
+    "F_239"
+   ],
+   "roles": [
+    "F_207:u_c@T(2, 2)",
+    "F_234:e_c@T(2, 2)",
+    "F_239:anti_d_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * e_c * u_c"
+  },
+  {
+   "term": "F_205 F_237 F_239",
+   "labels": [
+    "F_205",
+    "F_237",
+    "F_239"
+   ],
+   "roles": [
+    "F_205:u_c@T(2, 2)",
+    "F_237:e_c@T(2, 2)",
+    "F_239:anti_d_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * e_c * u_c"
+  },
+  {
+   "term": "F_216 F_224 F_241",
+   "labels": [
+    "F_216",
+    "F_224",
+    "F_241"
+   ],
+   "roles": [
+    "F_216:e_c@T(2, 2)",
+    "F_224:u_c@T(2, 2)",
+    "F_241:anti_d_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * e_c * u_c"
+  },
+  {
+   "term": "F_213 F_226 F_241",
+   "labels": [
+    "F_213",
+    "F_226",
+    "F_241"
+   ],
+   "roles": [
+    "F_213:e_c@T(2, 2)",
+    "F_226:u_c@T(2, 2)",
+    "F_241:anti_d_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * e_c * u_c"
+  },
+  {
+   "term": "F_210 F_228 F_241",
+   "labels": [
+    "F_210",
+    "F_228",
+    "F_241"
+   ],
+   "roles": [
+    "F_210:e_c@T(2, 2)",
+    "F_228:u_c@T(2, 2)",
+    "F_241:anti_d_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * e_c * u_c"
+  },
+  {
+   "term": "F_207 F_231 F_241",
+   "labels": [
+    "F_207",
+    "F_231",
+    "F_241"
+   ],
+   "roles": [
+    "F_207:u_c@T(2, 2)",
+    "F_231:e_c@T(2, 2)",
+    "F_241:anti_d_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * e_c * u_c"
+  },
+  {
+   "term": "F_205 F_234 F_241",
+   "labels": [
+    "F_205",
+    "F_234",
+    "F_241"
+   ],
+   "roles": [
+    "F_205:u_c@T(2, 2)",
+    "F_234:e_c@T(2, 2)",
+    "F_241:anti_d_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * e_c * u_c"
+  },
+  {
+   "term": "F_203 F_237 F_241",
+   "labels": [
+    "F_203",
+    "F_237",
+    "F_241"
+   ],
+   "roles": [
+    "F_203:u_c@T(2, 2)",
+    "F_237:e_c@T(2, 2)",
+    "F_241:anti_d_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * e_c * u_c"
+  },
+  {
+   "term": "F_213 F_224 F_243",
+   "labels": [
+    "F_213",
+    "F_224",
+    "F_243"
+   ],
+   "roles": [
+    "F_213:e_c@T(2, 2)",
+    "F_224:u_c@T(2, 2)",
+    "F_243:anti_d_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * e_c * u_c"
+  },
+  {
+   "term": "F_210 F_226 F_243",
+   "labels": [
+    "F_210",
+    "F_226",
+    "F_243"
+   ],
+   "roles": [
+    "F_210:e_c@T(2, 2)",
+    "F_226:u_c@T(2, 2)",
+    "F_243:anti_d_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * e_c * u_c"
+  },
+  {
+   "term": "F_216 F_228 F_243",
+   "labels": [
+    "F_216",
+    "F_228",
+    "F_243"
+   ],
+   "roles": [
+    "F_216:e_c@T(2, 2)",
+    "F_228:u_c@T(2, 2)",
+    "F_243:anti_d_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * e_c * u_c"
+  },
+  {
+   "term": "F_205 F_231 F_243",
+   "labels": [
+    "F_205",
+    "F_231",
+    "F_243"
+   ],
+   "roles": [
+    "F_205:u_c@T(2, 2)",
+    "F_231:e_c@T(2, 2)",
+    "F_243:anti_d_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * e_c * u_c"
+  },
+  {
+   "term": "F_203 F_234 F_243",
+   "labels": [
+    "F_203",
+    "F_234",
+    "F_243"
+   ],
+   "roles": [
+    "F_203:u_c@T(2, 2)",
+    "F_234:e_c@T(2, 2)",
+    "F_243:anti_d_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * e_c * u_c"
+  },
+  {
+   "term": "F_207 F_237 F_243",
+   "labels": [
+    "F_207",
+    "F_237",
+    "F_243"
+   ],
+   "roles": [
+    "F_207:u_c@T(2, 2)",
+    "F_237:e_c@T(2, 2)",
+    "F_243:anti_d_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * e_c * u_c"
+  },
+  {
+   "term": "F_210 F_218 F_245",
+   "labels": [
+    "F_210",
+    "F_218",
+    "F_245"
+   ],
+   "roles": [
+    "F_210:e_c@T(2, 2)",
+    "F_218:anti_d_c@T(2, 2)",
+    "F_245:u_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * e_c * u_c"
+  },
+  {
+   "term": "F_216 F_220 F_245",
+   "labels": [
+    "F_216",
+    "F_220",
+    "F_245"
+   ],
+   "roles": [
+    "F_216:e_c@T(2, 2)",
+    "F_220:anti_d_c@T(2, 2)",
+    "F_245:u_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * e_c * u_c"
+  },
+  {
+   "term": "F_213 F_222 F_245",
+   "labels": [
+    "F_213",
+    "F_222",
+    "F_245"
+   ],
+   "roles": [
+    "F_213:e_c@T(2, 2)",
+    "F_222:anti_d_c@T(2, 2)",
+    "F_245:u_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * e_c * u_c"
+  },
+  {
+   "term": "F_197 F_231 F_245",
+   "labels": [
+    "F_197",
+    "F_231",
+    "F_245"
+   ],
+   "roles": [
+    "F_197:anti_d_c@T(2, 2)",
+    "F_231:e_c@T(2, 2)",
+    "F_245:u_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * e_c * u_c"
+  },
+  {
+   "term": "F_201 F_234 F_245",
+   "labels": [
+    "F_201",
+    "F_234",
+    "F_245"
+   ],
+   "roles": [
+    "F_201:anti_d_c@T(2, 2)",
+    "F_234:e_c@T(2, 2)",
+    "F_245:u_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * e_c * u_c"
+  },
+  {
+   "term": "F_199 F_237 F_245",
+   "labels": [
+    "F_199",
+    "F_237",
+    "F_245"
+   ],
+   "roles": [
+    "F_199:anti_d_c@T(2, 2)",
+    "F_237:e_c@T(2, 2)",
+    "F_245:u_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * e_c * u_c"
+  },
+  {
+   "term": "F_216 F_218 F_247",
+   "labels": [
+    "F_216",
+    "F_218",
+    "F_247"
+   ],
+   "roles": [
+    "F_216:e_c@T(2, 2)",
+    "F_218:anti_d_c@T(2, 2)",
+    "F_247:u_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * e_c * u_c"
+  },
+  {
+   "term": "F_213 F_220 F_247",
+   "labels": [
+    "F_213",
+    "F_220",
+    "F_247"
+   ],
+   "roles": [
+    "F_213:e_c@T(2, 2)",
+    "F_220:anti_d_c@T(2, 2)",
+    "F_247:u_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * e_c * u_c"
+  },
+  {
+   "term": "F_210 F_222 F_247",
+   "labels": [
+    "F_210",
+    "F_222",
+    "F_247"
+   ],
+   "roles": [
+    "F_210:e_c@T(2, 2)",
+    "F_222:anti_d_c@T(2, 2)",
+    "F_247:u_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * e_c * u_c"
+  },
+  {
+   "term": "F_201 F_231 F_247",
+   "labels": [
+    "F_201",
+    "F_231",
+    "F_247"
+   ],
+   "roles": [
+    "F_201:anti_d_c@T(2, 2)",
+    "F_231:e_c@T(2, 2)",
+    "F_247:u_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * e_c * u_c"
+  },
+  {
+   "term": "F_199 F_234 F_247",
+   "labels": [
+    "F_199",
+    "F_234",
+    "F_247"
+   ],
+   "roles": [
+    "F_199:anti_d_c@T(2, 2)",
+    "F_234:e_c@T(2, 2)",
+    "F_247:u_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * e_c * u_c"
+  },
+  {
+   "term": "F_197 F_237 F_247",
+   "labels": [
+    "F_197",
+    "F_237",
+    "F_247"
+   ],
+   "roles": [
+    "F_197:anti_d_c@T(2, 2)",
+    "F_237:e_c@T(2, 2)",
+    "F_247:u_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * e_c * u_c"
+  },
+  {
+   "term": "F_213 F_218 F_249",
+   "labels": [
+    "F_213",
+    "F_218",
+    "F_249"
+   ],
+   "roles": [
+    "F_213:e_c@T(2, 2)",
+    "F_218:anti_d_c@T(2, 2)",
+    "F_249:u_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * e_c * u_c"
+  },
+  {
+   "term": "F_210 F_220 F_249",
+   "labels": [
+    "F_210",
+    "F_220",
+    "F_249"
+   ],
+   "roles": [
+    "F_210:e_c@T(2, 2)",
+    "F_220:anti_d_c@T(2, 2)",
+    "F_249:u_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * e_c * u_c"
+  },
+  {
+   "term": "F_216 F_222 F_249",
+   "labels": [
+    "F_216",
+    "F_222",
+    "F_249"
+   ],
+   "roles": [
+    "F_216:e_c@T(2, 2)",
+    "F_222:anti_d_c@T(2, 2)",
+    "F_249:u_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * e_c * u_c"
+  },
+  {
+   "term": "F_199 F_231 F_249",
+   "labels": [
+    "F_199",
+    "F_231",
+    "F_249"
+   ],
+   "roles": [
+    "F_199:anti_d_c@T(2, 2)",
+    "F_231:e_c@T(2, 2)",
+    "F_249:u_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * e_c * u_c"
+  },
+  {
+   "term": "F_197 F_234 F_249",
+   "labels": [
+    "F_197",
+    "F_234",
+    "F_249"
+   ],
+   "roles": [
+    "F_197:anti_d_c@T(2, 2)",
+    "F_234:e_c@T(2, 2)",
+    "F_249:u_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * e_c * u_c"
+  },
+  {
+   "term": "F_201 F_237 F_249",
+   "labels": [
+    "F_201",
+    "F_237",
+    "F_249"
+   ],
+   "roles": [
+    "F_201:anti_d_c@T(2, 2)",
+    "F_237:e_c@T(2, 2)",
+    "F_249:u_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * e_c * u_c"
+  },
+  {
+   "term": "F_203 F_218 F_252",
+   "labels": [
+    "F_203",
+    "F_218",
+    "F_252"
+   ],
+   "roles": [
+    "F_203:u_c@T(2, 2)",
+    "F_218:anti_d_c@T(2, 2)",
+    "F_252:e_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * e_c * u_c"
+  },
+  {
+   "term": "F_207 F_220 F_252",
+   "labels": [
+    "F_207",
+    "F_220",
+    "F_252"
+   ],
+   "roles": [
+    "F_207:u_c@T(2, 2)",
+    "F_220:anti_d_c@T(2, 2)",
+    "F_252:e_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * e_c * u_c"
+  },
+  {
+   "term": "F_205 F_222 F_252",
+   "labels": [
+    "F_205",
+    "F_222",
+    "F_252"
+   ],
+   "roles": [
+    "F_205:u_c@T(2, 2)",
+    "F_222:anti_d_c@T(2, 2)",
+    "F_252:e_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * e_c * u_c"
+  },
+  {
+   "term": "F_197 F_224 F_252",
+   "labels": [
+    "F_197",
+    "F_224",
+    "F_252"
+   ],
+   "roles": [
+    "F_197:anti_d_c@T(2, 2)",
+    "F_224:u_c@T(2, 2)",
+    "F_252:e_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * e_c * u_c"
+  },
+  {
+   "term": "F_201 F_226 F_252",
+   "labels": [
+    "F_201",
+    "F_226",
+    "F_252"
+   ],
+   "roles": [
+    "F_201:anti_d_c@T(2, 2)",
+    "F_226:u_c@T(2, 2)",
+    "F_252:e_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * e_c * u_c"
+  },
+  {
+   "term": "F_199 F_228 F_252",
+   "labels": [
+    "F_199",
+    "F_228",
+    "F_252"
+   ],
+   "roles": [
+    "F_199:anti_d_c@T(2, 2)",
+    "F_228:u_c@T(2, 2)",
+    "F_252:e_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * e_c * u_c"
+  },
+  {
+   "term": "F_239 F_245 F_252",
+   "labels": [
+    "F_239",
+    "F_245",
+    "F_252"
+   ],
+   "roles": [
+    "F_239:anti_d_c@T(2, 2)",
+    "F_245:u_c@T(2, 2)",
+    "F_252:e_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * e_c * u_c"
+  },
+  {
+   "term": "F_243 F_247 F_252",
+   "labels": [
+    "F_243",
+    "F_247",
+    "F_252"
+   ],
+   "roles": [
+    "F_243:anti_d_c@T(2, 2)",
+    "F_247:u_c@T(2, 2)",
+    "F_252:e_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * e_c * u_c"
+  },
+  {
+   "term": "F_241 F_249 F_252",
+   "labels": [
+    "F_241",
+    "F_249",
+    "F_252"
+   ],
+   "roles": [
+    "F_241:anti_d_c@T(2, 2)",
+    "F_249:u_c@T(2, 2)",
+    "F_252:e_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * e_c * u_c"
+  },
+  {
+   "term": "F_207 F_218 F_255",
+   "labels": [
+    "F_207",
+    "F_218",
+    "F_255"
+   ],
+   "roles": [
+    "F_207:u_c@T(2, 2)",
+    "F_218:anti_d_c@T(2, 2)",
+    "F_255:e_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * e_c * u_c"
+  },
+  {
+   "term": "F_205 F_220 F_255",
+   "labels": [
+    "F_205",
+    "F_220",
+    "F_255"
+   ],
+   "roles": [
+    "F_205:u_c@T(2, 2)",
+    "F_220:anti_d_c@T(2, 2)",
+    "F_255:e_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * e_c * u_c"
+  },
+  {
+   "term": "F_203 F_222 F_255",
+   "labels": [
+    "F_203",
+    "F_222",
+    "F_255"
+   ],
+   "roles": [
+    "F_203:u_c@T(2, 2)",
+    "F_222:anti_d_c@T(2, 2)",
+    "F_255:e_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * e_c * u_c"
+  },
+  {
+   "term": "F_201 F_224 F_255",
+   "labels": [
+    "F_201",
+    "F_224",
+    "F_255"
+   ],
+   "roles": [
+    "F_201:anti_d_c@T(2, 2)",
+    "F_224:u_c@T(2, 2)",
+    "F_255:e_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * e_c * u_c"
+  },
+  {
+   "term": "F_199 F_226 F_255",
+   "labels": [
+    "F_199",
+    "F_226",
+    "F_255"
+   ],
+   "roles": [
+    "F_199:anti_d_c@T(2, 2)",
+    "F_226:u_c@T(2, 2)",
+    "F_255:e_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * e_c * u_c"
+  },
+  {
+   "term": "F_197 F_228 F_255",
+   "labels": [
+    "F_197",
+    "F_228",
+    "F_255"
+   ],
+   "roles": [
+    "F_197:anti_d_c@T(2, 2)",
+    "F_228:u_c@T(2, 2)",
+    "F_255:e_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * e_c * u_c"
+  },
+  {
+   "term": "F_243 F_245 F_255",
+   "labels": [
+    "F_243",
+    "F_245",
+    "F_255"
+   ],
+   "roles": [
+    "F_243:anti_d_c@T(2, 2)",
+    "F_245:u_c@T(2, 2)",
+    "F_255:e_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * e_c * u_c"
+  },
+  {
+   "term": "F_241 F_247 F_255",
+   "labels": [
+    "F_241",
+    "F_247",
+    "F_255"
+   ],
+   "roles": [
+    "F_241:anti_d_c@T(2, 2)",
+    "F_247:u_c@T(2, 2)",
+    "F_255:e_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * e_c * u_c"
+  },
+  {
+   "term": "F_239 F_249 F_255",
+   "labels": [
+    "F_239",
+    "F_249",
+    "F_255"
+   ],
+   "roles": [
+    "F_239:anti_d_c@T(2, 2)",
+    "F_249:u_c@T(2, 2)",
+    "F_255:e_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * e_c * u_c"
+  },
+  {
+   "term": "F_205 F_218 F_258",
+   "labels": [
+    "F_205",
+    "F_218",
+    "F_258"
+   ],
+   "roles": [
+    "F_205:u_c@T(2, 2)",
+    "F_218:anti_d_c@T(2, 2)",
+    "F_258:e_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * e_c * u_c"
+  },
+  {
+   "term": "F_203 F_220 F_258",
+   "labels": [
+    "F_203",
+    "F_220",
+    "F_258"
+   ],
+   "roles": [
+    "F_203:u_c@T(2, 2)",
+    "F_220:anti_d_c@T(2, 2)",
+    "F_258:e_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * e_c * u_c"
+  },
+  {
+   "term": "F_207 F_222 F_258",
+   "labels": [
+    "F_207",
+    "F_222",
+    "F_258"
+   ],
+   "roles": [
+    "F_207:u_c@T(2, 2)",
+    "F_222:anti_d_c@T(2, 2)",
+    "F_258:e_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * e_c * u_c"
+  },
+  {
+   "term": "F_199 F_224 F_258",
+   "labels": [
+    "F_199",
+    "F_224",
+    "F_258"
+   ],
+   "roles": [
+    "F_199:anti_d_c@T(2, 2)",
+    "F_224:u_c@T(2, 2)",
+    "F_258:e_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * e_c * u_c"
+  },
+  {
+   "term": "F_197 F_226 F_258",
+   "labels": [
+    "F_197",
+    "F_226",
+    "F_258"
+   ],
+   "roles": [
+    "F_197:anti_d_c@T(2, 2)",
+    "F_226:u_c@T(2, 2)",
+    "F_258:e_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * e_c * u_c"
+  },
+  {
+   "term": "F_201 F_228 F_258",
+   "labels": [
+    "F_201",
+    "F_228",
+    "F_258"
+   ],
+   "roles": [
+    "F_201:anti_d_c@T(2, 2)",
+    "F_228:u_c@T(2, 2)",
+    "F_258:e_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * e_c * u_c"
+  },
+  {
+   "term": "F_241 F_245 F_258",
+   "labels": [
+    "F_241",
+    "F_245",
+    "F_258"
+   ],
+   "roles": [
+    "F_241:anti_d_c@T(2, 2)",
+    "F_245:u_c@T(2, 2)",
+    "F_258:e_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * e_c * u_c"
+  },
+  {
+   "term": "F_239 F_247 F_258",
+   "labels": [
+    "F_239",
+    "F_247",
+    "F_258"
+   ],
+   "roles": [
+    "F_239:anti_d_c@T(2, 2)",
+    "F_247:u_c@T(2, 2)",
+    "F_258:e_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * e_c * u_c"
+  },
+  {
+   "term": "F_243 F_249 F_258",
+   "labels": [
+    "F_243",
+    "F_249",
+    "F_258"
+   ],
+   "roles": [
+    "F_243:anti_d_c@T(2, 2)",
+    "F_249:u_c@T(2, 2)",
+    "F_258:e_c@T(2, 2)"
+   ],
+   "signature": "anti_d_c * e_c * u_c"
+  }
+ ]
+}

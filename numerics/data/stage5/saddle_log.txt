@@ -1,0 +1,9 @@
+saddle sweep: 72 starts, maxiter 200
+10/72 (44 s)
+20/72 (198 s)
+30/72 (323 s)
+40/72 (437 s)
+50/72 (510 s)
+60/72 (579 s)
+70/72 (802 s)
+done 819 s; |grad| min 4.502e-24 median nan; runs with |grad|<1e-8 : 36/72

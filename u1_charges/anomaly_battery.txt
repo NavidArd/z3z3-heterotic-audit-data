@@ -1,0 +1,99 @@
+==============================================================================
+FULL SYMMETRIC CUBIC ABELIAN ANOMALY TENSOR  A_mnp = Tr(Q_m Q_n Q_p)
+258 left-chiral multiplets, dimension-weighted (paper's stated convention)
+==============================================================================
+independent components (m<=n<=p): 120   [C(8+3-1,3) = C(10,3) = 120]
+NON-ZERO independent components : 8
+    A_111 = Tr(Q_1 Q_1 Q_1) = 4800
+    A_122 = Tr(Q_1 Q_2 Q_2) = 240
+    A_133 = Tr(Q_1 Q_3 Q_3) = 5360
+    A_144 = Tr(Q_1 Q_4 Q_4) = 418080
+    A_155 = Tr(Q_1 Q_5 Q_5) = 14560
+    A_166 = Tr(Q_1 Q_6 Q_6) = 33600
+    A_177 = Tr(Q_1 Q_7 Q_7) = 800
+    A_188 = Tr(Q_1 Q_8 Q_8) = 1200
+
+Diagonal entries Tr Q_m^3 (what the paper's Eq. (71) prints):
+    ['4800', '0', '0', '0', '0', '0', '0', '0']
+Off-diagonal-in-any-index components with m,n,p not all equal that are NON-ZERO:
+    [((0, 1, 1), Fraction(240, 1)), ((0, 2, 2), Fraction(5360, 1)), ((0, 3, 3), Fraction(418080, 1)), ((0, 4, 4), Fraction(14560, 1)), ((0, 5, 5), Fraction(33600, 1)), ((0, 6, 6), Fraction(800, 1)), ((0, 7, 7), Fraction(1200, 1))]
+
+Mixed entries the referee singles out, Tr(Q_m Q_n^2), full 8x8 table:
+            n=1      n=2      n=3      n=4      n=5      n=6      n=7      n=8
+  m=1      4800      240     5360   418080    14560    33600      800     1200
+  m=2         0        0        0        0        0        0        0        0
+  m=3         0        0        0        0        0        0        0        0
+  m=4         0        0        0        0        0        0        0        0
+  m=5         0        0        0        0        0        0        0        0
+  m=6         0        0        0        0        0        0        0        0
+  m=7         0        0        0        0        0        0        0        0
+  m=8         0        0        0        0        0        0        0        0
+
+Index appearing in EVERY non-zero component (candidate anomalous direction): [1]
+Non-zero components containing NO such index: NONE
+
+==============================================================================
+ANOMALY-FREE SUBSPACE  { beta : Y = sum beta_m Q_m has ALL anomalies zero }
+==============================================================================
+linear conditions imposed : 33  (28 Abelian cubic against non-anomalous pairs + 1 gravitational + 4 mixed non-Abelian)
+rank of the condition matrix : 1
+DIMENSION OF THE ANOMALY-FREE SUBSPACE : 7
+pivot columns (anomalous generators)   : [1]
+kernel basis vectors (in the beta = coefficient-of-Q_m basis):
+    ['0', '1', '0', '0', '0', '0', '0', '0']
+    ['0', '0', '1', '0', '0', '0', '0', '0']
+    ['0', '0', '0', '1', '0', '0', '0', '0']
+    ['0', '0', '0', '0', '1', '0', '0', '0']
+    ['0', '0', '0', '0', '0', '1', '0', '0']
+    ['0', '0', '0', '0', '0', '0', '1', '0']
+    ['0', '0', '0', '0', '0', '0', '0', '1']
+
+VERDICT: the anomaly-free subspace is EXACTLY 7-dimensional and is exactly
+         span{Q_2,...,Q_8}; the single anomalous direction is Q_1.
+         The paper's conclusion is CORRECT under the full 120-component
+         tensor; Eq. (71) merely under-displays the data.
+
+==============================================================================
+GREEN-SCHWARZ FACTORISATION
+==============================================================================
+GS form:  A_mnp = delta_m C_np + delta_n C_mp + delta_p C_mn  with delta along
+the anomalous direction.  Fit delta = e_1 and read off C from A_1np:
+      delta = e_1;  C_np = Tr(Q_1 Q_n Q_p)  (with C_11 = A_111/3)
+      C diagonal: True   C_nn = ['1600', '240', '5360', '418080', '14560', '33600', '800', '1200']
+      A_mnp = delta_m C_np + delta_n C_mp + delta_p C_mn  EXACTLY: True
+      every non-zero A_mnp contains index 1: True
+      A_111 = 4800,  Tr Q_1 = 480,  Tr Q_1 T(G_j)^2 = ['20', '20', '20', '20']
+      GS universality: Tr Q_1 / 24 = 20 = Tr Q_1 T(G_j)^2 for all four factors: True
+
+==============================================================================
+HYPERCHARGE eq:hypercharge AGAINST THE FULL TENSOR
+==============================================================================
+beta_Y (paper Eq. 74) = ['0', '-1/6', '0', '0', '1/28', '-1/84', '1/20', '1/30']
+beta_Y (printed JSON, known wrong) = ['-3/40', '-1/6', '11/134', '1/3484', '5/182', '-19/840', '1/20', '1/30']
+Tr Y                       = 0
+Tr Y^3                     = 0
+Tr Y T(G_j)^2              = ['0', '0', '0', '0']
+Tr(Y Q_n Q_p), all 36      : all zero? False   non-zero: [('12', '-40'), ('15', '520'), ('16', '-400'), ('17', '40'), ('18', '40')]
+Tr(Y^2 Q_m), all 8         : ['100/3', '0', '0', '0', '0', '0', '0', '0']
+
+Mixed Abelian anomalies involving hypercharge (referee's explicit request):
+   Tr(Y Q_n Q_p) = 0 whenever the anomalous Q_1 is NOT one of the legs -> True
+   Tr(Y^2 Q_m)   = 0 for every m != 1 -> True   (m=1 entry = 100/3, sits on the GS-cancelled leg)
+   => every surviving Y-anomaly carries exactly one power of F_1 and is
+      removed by the same Green-Schwarz counterterm; Q_1 is massive and
+      absent from the light spectrum, so no light triangle remains.
+
+==============================================================================
+SUMMARY FOR THE REFEREE-7 CHARGE
+==============================================================================
+ 1. Independent components of Tr(Q_m Q_n Q_p) for 8 U(1)s : 120  (referee's C(10,3)=120 is correct)
+ 2. Paper Eq.(71) displays 6 numbers per U(1) = 48 numbers; of the 120 cubic
+    components it shows only the 8 diagonal Tr Q_m^3.  The referee is RIGHT
+    that the remaining 112 are not displayed.
+ 3. Computed here: 8 of the 120 are non-zero, and the 7 extra ones
+    Tr(Q_1 Q_n Q_n), n=2..8, are NON-ZERO -- so 'seven U(1)s carry zero
+    anomaly of every type' is literally FALSE beyond the six tabulated types.
+ 4. BUT every non-zero component contains exactly one index 1, the tensor fits
+    the GS form exactly, and the anomaly-free subspace is EXACTLY 7-dimensional
+    = span(Q_2..Q_8).  The paper's CONCLUSION ('exactly one anomalous U(1)')
+    is CONFIRMED; only the displayed evidence and the wording are incomplete.

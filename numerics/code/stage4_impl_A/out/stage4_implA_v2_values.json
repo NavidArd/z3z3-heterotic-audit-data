@@ -1,0 +1,1743 @@
+{
+ "contract": {
+  "file": "operators/sp3_vf_terms.json",
+  "sha256_16": "7ca5382fabde107d",
+  "tag": "contract v2 -- W4 (SP-3 addendum A-7)",
+  "adopted_weight_rule": "W4",
+  "marker": "WEIGHT_RULE_W4_ADOPTED"
+ },
+ "loader_selftest": {
+  "TrQ": [
+   480.0,
+   9.992007221626409e-16,
+   -1.1657341758564144e-14,
+   0.0,
+   5.662137425588298e-15,
+   2.4480417692984702e-14,
+   1.8318679906315083e-15,
+   0.0
+  ],
+  "TrQ_X_is_480": true,
+  "TrQ_others_zero": true,
+  "n_singlets": 135,
+  "qX_zero_singlets": [
+   "F_52",
+   "F_68",
+   "F_84"
+  ],
+  "n_untwisted": 15,
+  "untwisted_sum_minus1": true,
+  "n_N1_label_T(2,2)": 63,
+  "N1_sum_minus2": true,
+  "N2_and_untwisted_sum_minus1": true,
+  "sum_census": {
+   "-2": 63,
+   "-1": 195
+  },
+  "W4_movers_vs_W1beta": 180,
+  "levels_u1": [
+   80.0,
+   12.0,
+   268.0,
+   20904.0,
+   728.0,
+   1680.0,
+   40.0,
+   60.0
+  ],
+  "k_X_is_80": true,
+  "n_terms": 360,
+  "n_surviving": 356,
+  "singlet_charge_rank": 8,
+  "Z_I_distinct_values": [
+   0.062176,
+   0.24935
+  ],
+  "Z_I_partition": {
+   "low_0.062176_count": 63,
+   "high_0.249350_count": 195
+  },
+  "Z_I_collapse_matches_W4": true,
+  "ALL_PASS": true
+ },
+ "term_table_selftest": {
+  "n_rows": 360,
+  "n_vanishing": 4,
+  "n_retained": 356,
+  "rows_with_repeated_leg": 0,
+  "distinct_triples": 360,
+  "class_census": {
+   "C_none_localised": 72,
+   "B_two_localised": 540,
+   "A_three_localised": 468
+  },
+  "census_matches_frozen": true,
+  "fixture_kind_census": {
+   "None": 12,
+   "CONST_1": 600,
+   "THETA_0": 162,
+   "THETA_C": 306
+  },
+  "fixture_kind_census_matches_A7_1": true,
+  "enum_vs_prose_string_disagreements": 0,
+  "legacy_THETA_B1_strings_remaining": 0,
+  "THETA_B1_slots_declared_by_contract": 450,
+  "THETA_B1_value_under_v2": 1,
+  "pass": true
+ },
+ "reference_provenance": {
+  "source": "read from data/sp3_vf_terms.json::assembly_contract.test_points (contract v2)",
+  "v1_carried_for_the_diff": true,
+  "relative_change_v1_to_v2": {
+   "P1": {
+    "note": "P1 sits at Phi = 0, where Z_I does not enter K at all (K = -ln Y - sum_a ln y_a) and W_Y == 0 identically. The 180-field K_f shift is therefore INVISIBLE at P1 in every row -- including min eig, because the isotropic metric's minimum is 1/y_a^2 = 0.0621755189466276 and T(2,2)'s 63 fields (which do NOT move under W4) still sit on it. P1 IS BIT-IDENTICAL ACROSS THE RE-ISSUE, which makes it the re-run's regression anchor."
+   },
+   "P2": {
+    "Y": 0.0,
+    "max_abs_Phi_sq": 0.0,
+    "K": 0.0010509,
+    "exp_K": 0.0058438,
+    "abs_W": 3.2021e-06,
+    "Kinv_DW_DWbar": 0.48527,
+    "V_F": 0.48226,
+    "min_eig_K_IJbar": 0.02999,
+    "noscale_C1a_4x4_SandT_subblock": 0.00096988,
+    "noscale_C1T_3x3_T_subblock": 0.0012937,
+    "noscale_C1c_full_262_contraction": 0.00049015,
+    "V_F_at_constant_W_equals_1_C1c_based": 0.0078197
+   },
+   "P3": {
+    "Y": 0.0,
+    "max_abs_Phi_sq": 0.0,
+    "K": 0.00029643,
+    "exp_K": 0.001473,
+    "abs_W": 0.00075277,
+    "Kinv_DW_DWbar": 0.42022,
+    "V_F": 0.41936,
+    "min_eig_K_IJbar": 0.001019,
+    "noscale_C1a_4x4_SandT_subblock": 0.00037443,
+    "noscale_C1T_3x3_T_subblock": 0.00049932,
+    "noscale_C1c_full_262_contraction": 0.00018775,
+    "V_F_at_constant_W_equals_1_C1c_based": 0.0022257
+   }
+  }
+ },
+ "s_ADS": {
+  "value": 0,
+  "reason": "s_ADS = 0 (default, SP-3 Sec.8.3 U26): N_f = 3 requires 10 lifted flavours while the frozen ceiling is rank M_{SU(4)} <= 9; at that ceiling the hidden sector supplies no superpotential term at all (N_f = 4 is the quantum-deformed constraint, N_f = 5 is s-confinement whose W vanishes on the classical F-flat locus), and SU(3)_hid has none at any order.  Turning it on would additionally require the meson field-space extension (U27) and a declared det Mcal, neither of which is in the frozen stack.  Conditional on the frozen ceiling; not a choice among excluded_terms C1-C5."
+ },
+ "test_points": {
+  "P1": {
+   "K": -5.547689778864719,
+   "eK": 0.003896448511272001,
+   "W": {
+    "re": 0.0,
+    "im": 0.0
+   },
+   "absW": 0.0,
+   "G": 0.0,
+   "V_F": 0.0,
+   "min_eig": 0.062175518946627574,
+   "max_phi2": 0.0,
+   "V_D": 5.092956555762948e-05,
+   "V_total": 5.092956555762948e-05,
+   "min_eig_12sf": "0.0621755189466",
+   "D7_n_distinct_eigenvalues": 3,
+   "D7_min_eig_multiplicity": 66,
+   "D7_cluster_sizes": [
+    66,
+    1,
+    195
+   ],
+   "V_F_at_W_eq_1": 0.003896448511272001,
+   "V_F_at_W_eq_1_label": "C1c-based (full-262 contraction) -- [ref] MF-3",
+   "C-1a": 4.0,
+   "C-1T": 3.0,
+   "C-1c": 4.0,
+   "reading_b": 4.0
+  },
+  "P2": {
+   "K": -5.538620995175557,
+   "eK": 0.003931945272924026,
+   "W": {
+    "re": 2.092285969526874e-05,
+    "im": 4.65510753295984e-06
+   },
+   "absW": 2.1434460197805788e-05,
+   "G": 0.00010336112316916893,
+   "V_F": 4.0640486021651606e-07,
+   "min_eig": 0.06040460998218504,
+   "max_phi2": 0.000256,
+   "V_D": 5.570610129919873e-05,
+   "V_total": 5.6112506159415245e-05,
+   "min_eig_12sf": "0.0604046099822",
+   "D7_n_distinct_eigenvalues": 10,
+   "D7_min_eig_multiplicity": 1,
+   "D7_cluster_sizes": [
+    1,
+    62,
+    1,
+    1,
+    1,
+    1
+   ],
+   "V_F_at_W_eq_1": 0.003929419467730285,
+   "V_F_at_W_eq_1_label": "C1c-based (full-262 contraction) -- [ref] MF-3",
+   "C-1a": 3.998689171829697,
+   "C-1T": 2.9986891718296964,
+   "C-1c": 3.9993576194431966,
+   "reading_b": 4.009746434670161
+  },
+  "P3": {
+   "K": -4.964201692356974,
+   "eK": 0.006983523484582595,
+   "W": {
+    "re": 2.6307724838453246e-06,
+    "im": 5.936381552390969e-07
+   },
+   "absW": 2.696918634500006e-06,
+   "G": 4.861498106106628e-06,
+   "V_F": 3.3950233812996286e-08,
+   "min_eig": 0.06223373229991377,
+   "max_phi2": 6.4e-05,
+   "V_D": 5.239749096371891e-05,
+   "V_total": 5.243144119753191e-05,
+   "min_eig_12sf": "0.0622337322999",
+   "D7_n_distinct_eigenvalues": 20,
+   "D7_min_eig_multiplicity": 1,
+   "D7_cluster_sizes": [
+    1,
+    1,
+    1,
+    62,
+    1,
+    1
+   ],
+   "V_F_at_W_eq_1": 0.006981802353036192,
+   "V_F_at_W_eq_1_label": "C1c-based (full-262 contraction) -- [ref] MF-3",
+   "C-1a": 3.9995050614609844,
+   "C-1T": 2.999505061460984,
+   "C-1c": 3.9997535439595495,
+   "reading_b": 4.002903554394347
+  }
+ },
+ "test_point_deviations": {
+  "P1": {
+   "K": 3.201975795704576e-16,
+   "eK": 3.33904734842211e-16,
+   "absW": 0.0,
+   "G": 0.0,
+   "V_F": 0.0,
+   "min_eig": 4.464068187264302e-16,
+   "max_phi2": 0.0,
+   "C-1a": 0.0,
+   "C-1T": 0.0,
+   "C-1c": 0.0,
+   "V_F_at_W_eq_1": 3.33904734842211e-16,
+   "W": 0.0
+  },
+  "P2": {
+   "K": 4.810827932478736e-16,
+   "eK": 8.823741713407739e-16,
+   "absW": 4.109803825312336e-15,
+   "G": 6.555911323587141e-16,
+   "V_F": 1.3026310555240338e-16,
+   "min_eig": 6.892414906034851e-16,
+   "max_phi2": 0.0,
+   "C-1a": 7.774108802580446e-16,
+   "C-1T": 1.1847555632559121e-15,
+   "C-1c": 8.883210797475815e-16,
+   "V_F_at_W_eq_1": 1.3244120335507099e-15,
+   "W": 1.8968325347595395e-15
+  },
+  "P3": {
+   "K": 7.156666668621382e-16,
+   "eK": 6.210058145456683e-16,
+   "absW": 1.413334541830182e-15,
+   "G": 3.484658139392565e-16,
+   "V_F": 3.898320663636216e-16,
+   "min_eig": 5.574865629517161e-16,
+   "max_phi2": 0.0,
+   "C-1a": 1.1103604146655104e-15,
+   "C-1T": 1.332487462682867e-15,
+   "C-1c": 1.110291434132807e-16,
+   "V_F_at_W_eq_1": 2.484635611637479e-16,
+   "W": 2.0418606853933985e-15
+  }
+ },
+ "deviation_against_SUPERSEDED_v1": {
+  "P2": {
+   "K": 0.0010509157784359556,
+   "eK": 0.005809805044389153,
+   "absW": 3.2021172354740252e-06,
+   "G": 0.485267035679019,
+   "V_F": 0.4822624120548588,
+   "min_eig": 0.029116807285918308,
+   "C-1a": 0.0009689386190309731,
+   "C-1T": 0.0012920593439573638,
+   "C-1c": 0.0004899125057262008
+  },
+  "P3": {
+   "K": 0.0002964264031935615,
+   "eK": 0.0014708739822084636,
+   "absW": 0.0007521996606553499,
+   "G": 0.42021637389306893,
+   "V_F": 0.4193634264531873,
+   "min_eig": 0.0010179972560356724,
+   "C-1a": 0.00037428549677782566,
+   "C-1T": 0.0004990679155796384,
+   "C-1c": 0.00018771968982773216
+  }
+ },
+ "theta_reference": [
+  {
+   "T": "2.005212 i",
+   "Theta_0": {
+    "re": 1.0000202499323139,
+    "im": 0.0
+   },
+   "Theta_0_ref": 1.00002024993231,
+   "dev_0": 3.7746818466736304e-15,
+   "Theta_c": {
+    "re": 0.045000101737269996,
+    "im": 0.0
+   },
+   "Theta_c_ref": 0.04500010173727,
+   "dev_c": 1.5419729369545613e-16
+  },
+  {
+   "T": "1.674530 i",
+   "Theta_0": {
+    "re": 1.000161723443171,
+    "im": 0.0
+   },
+   "Theta_0_ref": 1.00016172344317,
+   "dev_0": 1.1100435045675283e-15,
+   "Theta_c": {
+    "re": 0.08995118118079583,
+    "im": 0.0
+   },
+   "Theta_c_ref": 0.0899511811807958,
+   "dev_c": 3.0856265866972965e-16
+  },
+  {
+   "T": "1.343305 i",
+   "Theta_0": {
+    "re": 1.001295997353422,
+    "im": 0.0
+   },
+   "Theta_0_ref": 1.00129599735342,
+   "dev_0": 1.995814873531265e-15,
+   "Theta_c": {
+    "re": 0.1800387713609944,
+    "im": 0.0
+   },
+   "Theta_c_ref": 0.180038771360994,
+   "dev_c": 2.1583021017160233e-15
+  },
+  {
+   "T": "0.3 + 1.343305 i",
+   "Theta_0": {
+    "re": 0.9995995148607386,
+    "im": 0.0012325666350257944
+   },
+   "Theta_0_ref": {
+    "re": 0.999599514860738,
+    "im": 0.00123256663502579
+   },
+   "dev_0": 6.664143144530552e-16,
+   "Theta_c": {
+    "re": 0.14559149791256468,
+    "im": 0.10582410880034268
+   },
+   "Theta_c_ref": {
+    "re": 0.145591497912565,
+    "im": 0.105824108800343
+   },
+   "dev_c": 2.563056570296258e-15
+  }
+ ],
+ "W_ADS_fixture_arithmetic": {
+  "lambda_S": 12.566370614359172,
+  "rows": [
+   {
+    "S": "1.989437j",
+    "W_ADS": {
+     "re": 6.041921252134077e-72,
+     "im": 0.0
+    },
+    "ref": {
+     "re": 6.041921252134077e-72,
+     "im": 0.0
+    },
+    "dev": 0.0,
+    "abs": 6.041921252134077e-72,
+    "abs_ref": 6.041921252134077e-72,
+    "dev_abs": 0.0
+   },
+   {
+    "S": "(0.05+1.989437j)",
+    "W_ADS": {
+     "re": -4.1822801227910523e-72,
+     "im": -4.360429496218952e-72
+    },
+    "ref": {
+     "re": -4.182280122791052e-72,
+     "im": -4.360429496218952e-72
+    },
+    "dev": 8.32005499358223e-17,
+    "abs": 6.041921252134077e-72,
+    "abs_ref": 6.041921252134077e-72,
+    "dev_abs": 0.0
+   }
+  ]
+ },
+ "cross_checks": {
+  "C-1": {
+   "rule": "PINNED to C-1a (4x4 {S,T} sub-block) by [ref] blocking amendment [A1]",
+   "per_point": {
+    "P1": {
+     "C-1a": 4.0,
+     "C-1T": 3.0,
+     "C-1c": 4.0,
+     "reading_b": 4.0
+    },
+    "P2": {
+     "C-1a": 3.998689171829697,
+     "C-1T": 2.9986891718296964,
+     "C-1c": 3.9993576194431966,
+     "reading_b": 4.009746434670161
+    },
+    "P3": {
+     "C-1a": 3.9995050614609844,
+     "C-1T": 2.999505061460984,
+     "C-1c": 3.9997535439595495,
+     "reading_b": 4.002903554394347
+    }
+   },
+   "max_dev_C-1a": 1.1103604146655104e-15,
+   "max_dev_C-1T": 1.332487462682867e-15,
+   "max_dev_C-1c_DIAGNOSTIC": 8.883210797475815e-16,
+   "reading_b_note": "NOT the contract, and contract v2 deliberately does NOT republish it (it was named in v1 only to be excluded).  The values are computed here and reported, never gated.",
+   "pass": true
+  },
+  "C-2": {
+   "CR_ratio_h1e-5": 1.2415275799911034e-11,
+   "CR_ratio_h1e-3": 4.8957669424023275e-08,
+   "tolerance": 1e-08,
+   "h_stability_ratio": 3943.3412686953034,
+   "verdict_numerical": "FD noise -> holomorphic",
+   "gate6_primary_hits": {},
+   "pass": true
+  },
+  "C-3": {
+   "C-3a_plane_factor_period1": {
+    "plane1_Theta_0_abs_rel": 0.0,
+    "plane1_Theta_c_abs_rel": 3.083947861751255e-16,
+    "plane2_Theta_0_abs_rel": 0.0,
+    "plane2_Theta_c_abs_rel": 0.0,
+    "plane3_Theta_0_abs_rel": 0.0,
+    "plane3_Theta_c_abs_rel": 1.5420805106645793e-16,
+    "max_rel": 3.083947861751255e-16,
+    "pass": true
+   },
+   "C-3b_W_Y_period3": {
+    "axis1_full_rel": 1.6187021111943863e-16,
+    "axis2_full_rel": 0.0,
+    "axis3_full_rel": 0.0,
+    "all_three_axes_full_rel": 1.6187021111943863e-16,
+    "max_rel": 1.6187021111943863e-16,
+    "note": "W_Y itself, not merely |W_Y|",
+    "pass": true
+   },
+   "C-3c_minimality_and_covariance": {
+    "shift1_max_full_rel": 0.05589329812112216,
+    "shift1_max_mag_rel": 0.005874614776644258,
+    "shift2_max_full_rel": 0.05589329812112213,
+    "shift2_max_mag_rel": 0.04957276173190295,
+    "minimality": "3 is THE period: W_Y is NOT invariant under +1 or +2 (max rel 5.589e-02)",
+    "minimality_pass": true,
+    "covariance_law_max_rel_per_row": 6.447274353007829e-16,
+    "covariance_law_pass": true,
+    "omega_decomposition_counts": {
+     "0": 158,
+     "1": 126,
+     "2": 36,
+     "3": 36
+    },
+    "omega_decomposition_abs_W_p": {
+     "0": 2.650216594077552e-06,
+     "1": 8.655815774321314e-08,
+     "2": 7.3291275921901444e-09,
+     "3": 6.6845851046673774e-09
+    },
+    "omega_decomposition_rel": 1.7568349174120652e-16,
+    "omega_decomposition_pass": true,
+    "pass": true
+   },
+   "superseded_literal_period1_of_absW_rel": 0.005874614776644258,
+   "superseded_literal_would_fail": true,
+   "pass": true
+  },
+  "C-3_at_P2": {
+   "C-3a_plane_factor_period1": {
+    "plane1_Theta_0_abs_rel": 0.0,
+    "plane1_Theta_c_abs_rel": 0.0,
+    "plane2_Theta_0_abs_rel": 0.0,
+    "plane2_Theta_c_abs_rel": 0.0,
+    "plane3_Theta_0_abs_rel": 0.0,
+    "plane3_Theta_c_abs_rel": 0.0,
+    "max_rel": 0.0,
+    "pass": true
+   },
+   "C-3b_W_Y_period3": {
+    "axis1_full_rel": 7.903468894831415e-17,
+    "axis2_full_rel": 0.0,
+    "axis3_full_rel": 0.0,
+    "all_three_axes_full_rel": 7.903468894831415e-17,
+    "max_rel": 7.903468894831415e-17,
+    "note": "W_Y itself, not merely |W_Y|",
+    "pass": true
+   },
+   "C-3c_minimality_and_covariance": {
+    "shift1_max_full_rel": 0.055769916087994434,
+    "shift1_max_mag_rel": 0.01064117597896975,
+    "shift2_max_full_rel": 0.055769916087994545,
+    "shift2_max_mag_rel": 0.04241791591666639,
+    "minimality": "3 is THE period: W_Y is NOT invariant under +1 or +2 (max rel 5.577e-02)",
+    "minimality_pass": true,
+    "covariance_law_max_rel_per_row": 4.20653777007218e-16,
+    "covariance_law_pass": true,
+    "omega_decomposition_counts": {
+     "0": 158,
+     "1": 126,
+     "2": 36,
+     "3": 36
+    },
+    "omega_decomposition_abs_W_p": {
+     "0": 2.120188035332209e-05,
+     "1": 6.925529942992708e-07,
+     "2": 5.465916257199496e-09,
+     "3": 6.688823617912346e-09
+    },
+    "omega_decomposition_rel": 1.6126774980074492e-16,
+    "omega_decomposition_pass": true,
+    "pass": true
+   },
+   "superseded_literal_period1_of_absW_rel": 0.01064117597896975,
+   "superseded_literal_would_fail": true,
+   "pass": true
+  },
+  "C-3_structure": {
+   "plane1": {
+    "n_Theta_c_terms": 198,
+    "n_other_terms": 158,
+    "predicted_|omega A + B|": 2.6926147655989293e-06,
+    "direct_|W(ReT_a+1)|": 2.6926147655989293e-06,
+    "match": 0.0
+   },
+   "plane2": {
+    "n_Theta_c_terms": 54,
+    "n_other_terms": 302,
+    "predicted_|omega A + B|": 2.712761992561647e-06,
+    "direct_|W(ReT_a+1)|": 2.712761992561647e-06,
+    "match": 0.0
+   },
+   "plane3": {
+    "n_Theta_c_terms": 54,
+    "n_other_terms": 302,
+    "predicted_|omega A + B|": 2.6872799317958563e-06,
+    "direct_|W(ReT_a+1)|": 2.6872799317958567e-06,
+    "match": 1.5760043031472437e-16
+   }
+  },
+  "C-4_C-5": {
+   "sigma": 0.002654028992254318,
+   "sigma_nonnegative": true,
+   "grades_present": [
+    3
+   ],
+   "identity_lhs": {
+    "re": 7.899299597980122e-06,
+    "im": 1.7824899985922037e-06
+   },
+   "identity_rhs": {
+    "re": 7.899299597980124e-06,
+    "im": 1.7824899985922037e-06
+   },
+   "identity_rel_residual": 2.0919782272374477e-16,
+   "C-5_pass": true,
+   "C-4_factor_3_plus_sigma": 3.0026540289922545,
+   "C-4_statement": "with the single grade d = 3 present, D_I W = 0 in all 258 matter directions forces (3 + sigma) W = 0 with 3 + sigma = 3.002654028992 > 0, hence <W> = 0",
+   "C-4_pass": true,
+   "witness_Phi_eq_0_maxDIW": 0.0,
+   "witness_Phi_eq_0_W": 0.0,
+   "C-4_witness_pass": true,
+   "pass": true
+  },
+  "C-5_two_grade": {
+   "grades": [
+    0,
+    3
+   ],
+   "sigma": 0.002654028992254318,
+   "rel_residual": 2.1081910592262764e-16,
+   "pass": true
+  },
+  "C-6": {
+   "marker_from_frozen_JSON": "W_EXC_ABSENT_IN_REGIME_O",
+   "second_marker": "SP-3 Sec.9.5 [A13]: the cone walls are regime-G statements in (u_L, u_P); Im xi_A = c_A Z_A |phi_A|^2 (1+...) carries U5(ii), so they cannot be tested in regime O.  'Cannot be run, here is why' IS a gate result (charter Sec.1.6).",
+   "third_marker_MF_7": "[gate]: emitted at any configuration where max_A ||D_A|| > 0, i.e. off the gauge-preserving patch, where the non-abelian D-term carries the SCOPED and NOT-DERIVED convention NA-1. See W.V_D_nonabelian_convention_NA1_MIRRORED_HERE.",
+   "asserted_by_evaluator": true,
+   "patch_contains_no_xi": true,
+   "NA1_marker_carried": true,
+   "NA1_marker_emitted_iff_max_norm_D_A_positive": {
+    "P1": {
+     "max_A_norm_D_A": 0.0,
+     "gauge_preserving_patch": true,
+     "marker": null,
+     "emitted_iff_required": true
+    },
+    "P2": {
+     "max_A_norm_D_A": 0.0006269910612942671,
+     "gauge_preserving_patch": false,
+     "marker": "V_D_NONABELIAN_CONVENTION_NA1_SCOPED",
+     "emitted_iff_required": true
+    },
+    "P3": {
+     "max_A_norm_D_A": 0.0001877904386944941,
+     "gauge_preserving_patch": false,
+     "marker": "V_D_NONABELIAN_CONVENTION_NA1_SCOPED",
+     "emitted_iff_required": true
+    }
+   },
+   "NA1_marker_assertion_pass": true,
+   "pass": true
+  },
+  "C-7": {
+   "Im_T": 1.3433046675602163,
+   "ratio": 1.0002160933120041,
+   "target": 1.000216,
+   "deviation_from_target": 9.33120041235469e-08,
+   "pass": true
+  },
+  "C-8": {
+   "path": "F:\\physics\\paper13_repro_package\\numerics\\code\\stage4_impl_A\\out\\K_metrics_implA_v2.npz",
+   "matrices": [
+    "K_metric_P1",
+    "K_metric_P2",
+    "K_metric_P3"
+   ],
+   "shape": [
+    262,
+    262
+   ],
+   "self_consistency_hermiticity": {
+    "P1": 0.0,
+    "P2": 0.0,
+    "P3": 0.0
+   },
+   "pass": null,
+   "status": "EXPORTED -- the entry-by-entry comparison requires implementation B's matrices; this half cannot be executed by one implementation alone."
+  },
+  "C-9": {
+   "C-9a": {
+    "labels": [
+     "U(1)_1",
+     "U(1)_2",
+     "U(1)_3",
+     "U(1)_4",
+     "U(1)_5",
+     "U(1)_6",
+     "U(1)_7",
+     "U(1)_8",
+     "SU(4)_hid",
+     "SU(3)_hid",
+     "SU(3)_c",
+     "SU(2)_L"
+    ],
+    "n_rows": 12,
+    "asserted_against_contract": true,
+    "asserted_at": "load time",
+    "pass": true,
+    "contract_binding_order": [
+     "U(1)_1",
+     "U(1)_2",
+     "U(1)_3",
+     "U(1)_4",
+     "U(1)_5",
+     "U(1)_6",
+     "U(1)_7",
+     "U(1)_8",
+     "SU(4)_hid",
+     "SU(3)_hid",
+     "SU(3)_c",
+     "SU(2)_L"
+    ],
+    "VD_row_labels": [
+     "U(1)_1",
+     "U(1)_2",
+     "U(1)_3",
+     "U(1)_4",
+     "U(1)_5",
+     "U(1)_6",
+     "U(1)_7",
+     "U(1)_8",
+     "SU(4)_hid",
+     "SU(3)_hid",
+     "SU(3)_c",
+     "SU(2)_L"
+    ],
+    "entry_by_entry_equal": true
+   },
+   "C-9b": {
+    "physics_fixture_c_a": "0 (unchanged -- the probe does not move it)",
+    "per_point": {
+     "P1": {
+      "Lambda_j": [
+       -1.0499332980266256,
+       -1.0499332980266256,
+       -1.0499332980266256
+      ],
+      "Lambda_j_sealed": [
+       -1.0499332980266256,
+       -1.0499332980266256,
+       -1.0499332980266256
+      ],
+      "max_abs_dev_Lambda": 0.0,
+      "Re_f_a_probe": [
+       1.909651636623829,
+       1.789973591559573,
+       1.6702955464953166,
+       1.5506175014310604,
+       1.4309394563668043,
+       1.311261411302548,
+       1.1915833662382918,
+       1.0719053211740355,
+       0.9522272761097792,
+       0.8325492310455229,
+       0.7128711859812669,
+       0.5931931409170106
+      ],
+      "Re_f_a_sealed": [
+       1.909651636623829,
+       1.789973591559573,
+       1.6702955464953166,
+       1.5506175014310604,
+       1.4309394563668043,
+       1.311261411302548,
+       1.1915833662382918,
+       1.0719053211740355,
+       0.9522272761097794,
+       0.8325492310455231,
+       0.7128711859812669,
+       0.5931931409170106
+      ],
+      "max_rel_dev_Re_f": 2.6670447421612007e-16,
+      "uniform_step": -0.11967804506425606,
+      "row_sums_all_distinct": true,
+      "D3_under_probe": true
+     },
+     "P2": {
+      "Lambda_j": [
+       -1.0499332980266256,
+       -1.0499332980266256,
+       -1.0499332980266256
+      ],
+      "Lambda_j_sealed": [
+       -1.0499332980266256,
+       -1.0499332980266256,
+       -1.0499332980266256
+      ],
+      "max_abs_dev_Lambda": 0.0,
+      "Re_f_a_probe": [
+       1.909651636623829,
+       1.789973591559573,
+       1.6702955464953166,
+       1.5506175014310604,
+       1.4309394563668043,
+       1.311261411302548,
+       1.1915833662382918,
+       1.0719053211740355,
+       0.9522272761097792,
+       0.8325492310455229,
+       0.7128711859812669,
+       0.5931931409170106
+      ],
+      "Re_f_a_sealed": [
+       1.909651636623829,
+       1.789973591559573,
+       1.6702955464953166,
+       1.5506175014310604,
+       1.4309394563668043,
+       1.311261411302548,
+       1.1915833662382918,
+       1.0719053211740355,
+       0.9522272761097794,
+       0.8325492310455231,
+       0.7128711859812669,
+       0.5931931409170106
+      ],
+      "max_rel_dev_Re_f": 2.6670447421612007e-16,
+      "uniform_step": -0.11967804506425606,
+      "row_sums_all_distinct": true,
+      "D3_under_probe": true
+     },
+     "P3": {
+      "Lambda_j": [
+       -1.0499320088720343,
+       -0.8767985143700571,
+       -0.7032192449780716
+      ],
+      "Lambda_j_sealed": [
+       -1.0499320088720343,
+       -0.8767985143700571,
+       -0.7032192449780716
+      ],
+      "max_abs_dev_Lambda": 0.0,
+      "Re_f_a_probe": [
+       1.9272107625937156,
+       1.827284653805231,
+       1.7273585450167463,
+       1.6274324362282617,
+       1.5275063274397773,
+       1.4275802186512927,
+       1.327654109862808,
+       1.2277280010743237,
+       1.127801892285839,
+       1.0278757834973544,
+       0.92794967470887,
+       0.8280235659203854
+      ],
+      "Re_f_a_sealed": [
+       1.9272107625937156,
+       1.827284653805231,
+       1.7273585450167463,
+       1.627432436228262,
+       1.5275063274397773,
+       1.4275802186512927,
+       1.327654109862808,
+       1.2277280010743237,
+       1.127801892285839,
+       1.0278757834973544,
+       0.9279496747088698,
+       0.8280235659203854
+      ],
+      "max_rel_dev_Re_f": 2.3928517997993204e-16,
+      "uniform_step": -0.09992610878848462,
+      "row_sums_all_distinct": true,
+      "D3_under_probe": true
+     }
+    },
+    "max_abs_dev_Lambda_all_points": 0.0,
+    "max_rel_dev_Re_f_all_points": 2.6670447421612007e-16,
+    "eta_convention": "eta(T) = q^{1/24} prod_{n>=1} (1 - q^n), q = exp(2 pi i T) -- the SAME q the Theta functions use. The FROZEN contract never pinned it because c_a was 0 everywhere and eta never ent",
+    "discriminating": true,
+    "pass": true
+   },
+   "pass": true
+  },
+  "C-10": {
+   "marker": "WEIGHT_RULE_W4_ADOPTED",
+   "tag_requested": "W4",
+   "tag_in_contract": "W4",
+   "tag_asserted": true,
+   "column_header_bound": "W4 (ADOPTED) n_I^(a)",
+   "column_index_found_at": 7,
+   "binding": "BY HEADER TAG (never by position)",
+   "columns_present": {
+    "W4": 7,
+    "W1_beta": 9,
+    "W1_alpha": 11,
+    "W2": 13
+   },
+   "mover_rows_vs_W1_beta": 180,
+   "mover_rows_expected": 180,
+   "mover_set_per_plane_equals_sum_set": true,
+   "movers_by_sector_label": {
+    "T(0,1)": 33,
+    "T(0,2)": 48,
+    "T(1,2)": 54,
+    "T(2,1)": 45
+   },
+   "refuses_to_run_on_mismatch": true,
+   "contract_tag": "W4",
+   "contract_marker": "WEIGHT_RULE_W4_ADOPTED",
+   "contract_column_header": "W4 (ADOPTED) n_I^(a)",
+   "marker_emitted": "WEIGHT_RULE_W4_ADOPTED",
+   "explicit_switch": "ModelData(adopted_rule=...) -- not a hard-coded column name",
+   "refusal_exercised": {
+    "W1_beta": "refused: C-10: this loader was asked for rule 'W1_beta' but the frozen contract data/sp3_",
+    "W1_alpha": "refused: C-10: this loader was asked for rule 'W1_alpha' but the frozen contract data/sp3",
+    "W2": "refused: C-10: this loader was asked for rule 'W2' but the frozen contract data/sp3_vf_te"
+   },
+   "refuses_all_non_adopted_rules": true,
+   "pass": true
+  }
+ },
+ "domain_gates": {
+  "P1": {
+   "D1_Y_positive": {
+    "Y": 3.978874,
+    "pass": true
+   },
+   "D2_ImT_positive": {
+    "Im_T": [
+     2.005212,
+     2.005212,
+     2.005212
+    ],
+    "pass": true
+   },
+   "D3_Re_f_positive": {
+    "row_ordering": [
+     "U(1)_1",
+     "U(1)_2",
+     "U(1)_3",
+     "U(1)_4",
+     "U(1)_5",
+     "U(1)_6",
+     "U(1)_7",
+     "U(1)_8",
+     "SU(4)_hid",
+     "SU(3)_hid",
+     "SU(3)_c",
+     "SU(2)_L"
+    ],
+    "Re_f_production_levels": [
+     159.15496,
+     23.873244,
+     533.1691159999999,
+     41587.191048,
+     1448.3101359999998,
+     3342.25416,
+     79.57748,
+     119.36622,
+     1.989437,
+     1.989437,
+     1.989437,
+     1.989437
+    ],
+    "pass": true,
+    "Re_f_fixture_k_a_eq_1_all_12": 1.989437,
+    "label_A_AMB_7": "k_a = 1 (FIXTURE).  The SP-2 production level vector gives Re f_m = (159.16, 23.87, 533.17, 41587.19, 1448.31, 3342.25, 79.58, 119.37) on the eight U(1)s.  [ref]",
+    "scope": "TREE LEVEL.  One-loop thresholds are U4 and U21."
+   },
+   "C9_c_a_row_order_probe": {
+    "row_order": [
+     "U(1)_1",
+     "U(1)_2",
+     "U(1)_3",
+     "U(1)_4",
+     "U(1)_5",
+     "U(1)_6",
+     "U(1)_7",
+     "U(1)_8",
+     "SU(4)_hid",
+     "SU(3)_hid",
+     "SU(3)_c",
+     "SU(2)_L"
+    ],
+    "k_a": 1.0,
+    "C_PROBE_row_sums": [
+     6.0,
+     15.0,
+     24.0,
+     33.0,
+     42.0,
+     51.0,
+     60.0,
+     69.0,
+     78.0,
+     87.0,
+     96.0,
+     105.0
+    ],
+    "row_sums_all_distinct": true,
+    "Lambda_j": [
+     -1.0499332980266256,
+     -1.0499332980266256,
+     -1.0499332980266256
+    ],
+    "Re_f_a_probe": [
+     1.909651636623829,
+     1.789973591559573,
+     1.6702955464953166,
+     1.5506175014310604,
+     1.4309394563668043,
+     1.311261411302548,
+     1.1915833662382918,
+     1.0719053211740355,
+     0.9522272761097792,
+     0.8325492310455229,
+     0.7128711859812669,
+     0.5931931409170106
+    ],
+    "uniform_step": -0.11967804506425606,
+    "D3_still_satisfied_under_the_probe": true,
+    "eta_convention": "eta(T) = q^{1/24} prod_{n>=1}(1 - q^n), q = exp(2 pi i T)",
+    "scope": "TEST-ONLY.  The physics fixture stays at c_a^{(j)} = 0.",
+    "pass_": true,
+    "pass": true,
+    "gating": false,
+    "H1": "DIAGNOSTIC, NOT A DOMAIN GATE ([ref], [ref] A-7.2 addendum 2026-08-03).  'D3_still_satisfied_under_the_probe' is D3 at the PROBE's fictional thresholds C_PROBE[a][j] = 3a+j+1 and k_a = 1 -- a statement about the probe, not about this configuration.  Admissibility is D1-D12 at PRODUCTION levels."
+   },
+   "D4_truncation": {
+    "max_|Phi|^2": 0.0,
+    "pass": true
+   },
+   "D5_regime_G_forbidden": {
+    "statement": "regime G is forbidden; the isotropic blow-up ray is outside the Kaehler cone",
+    "marker": "KAHLER_CONE_WALLS_NOT_TESTABLE_IN_REGIME_O",
+    "pass": true,
+    "note": "this evaluator contains no xi coordinate at all (SP-1 Sec.7.1 FORBIDDEN patch), so regime G cannot be entered by construction"
+   },
+   "D6_U4_parameters": {
+    "delta_GS^a": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "c_a^{(j)}": "0 (tree level, carried as a parameter)",
+    "pass": true,
+    "note": "both are U4/U13 parameters and are never read from disk (F7/D11 enforced below)"
+   },
+   "D7_K_positive_definite": {
+    "min_eigenvalue_12sf": "0.0621755189466",
+    "min_eigenvalue": 0.062175518946627574,
+    "n_distinct_eigenvalues": 3,
+    "multiplicity_of_the_minimum": 66,
+    "MF_4": "gated on min eig > 0, reported to 12 significant figures, never compared bit-exactly.  The multiplicity-246 diagnosis was a CONTRACT-v1 measurement; under W4 the bimodal collapse acquires a third partition and the degeneracy is re-measured here.",
+    "pass": true
+   },
+   "D8_seven_gate_battery": {
+    "G5_1_premise": {
+     "n_live_trilinears": 0,
+     "n_live_all_constant_dressed": 0,
+     "n_all_constant_rows": 50,
+     "n_rows": 356,
+     "premise_fails_gate4": false,
+     "gating": false,
+     "W_abs": 0.0,
+     "note": "[G5-1] the two decidable sub-loci of Sec.H7, measured here so the scoping below is auditable at every configuration"
+    },
+    "gate1_CR": {
+     "max_ratio": null,
+     "tol": 1e-08,
+     "SCOPED_OUT": "SCOPED_OUT_W_IDENTICALLY_ZERO",
+     "reason": "W == 0 identically at this configuration (live trilinears = 0); the Cauchy-Riemann gate is a RELATIVE test and its normalisation is 0/0 here.  [ref] [G5-1]."
+    },
+    "gate2_axion_periodicity": {
+     "plane1_Theta_0_mag_period1_rel": 0.0,
+     "plane1_Theta_0_full_period3_rel": 1.4879107574118922e-20,
+     "plane1_Theta_c_mag_period1_rel": 0.0,
+     "plane1_Theta_c_full_period3_rel": 3.471891051931351e-16,
+     "plane2_Theta_0_mag_period1_rel": 0.0,
+     "plane2_Theta_0_full_period3_rel": 1.4879107574118922e-20,
+     "plane2_Theta_c_mag_period1_rel": 0.0,
+     "plane2_Theta_c_full_period3_rel": 3.471891051931351e-16,
+     "plane3_Theta_0_mag_period1_rel": 0.0,
+     "plane3_Theta_0_full_period3_rel": 1.4879107574118922e-20,
+     "plane3_Theta_c_mag_period1_rel": 0.0,
+     "plane3_Theta_c_full_period3_rel": 3.471891051931351e-16,
+     "pass": true,
+     "note": "magnitude period 1, phase period 3: Theta_c(T+1) = exp(2 pi i/3) Theta_c(T) exactly (verified), Theta_c(T+3) = Theta_c(T) exactly.  Run as literal shift-invariance at period 1 on the ASSEMBLED W this gate false-fires on the correct object -- ws_instanton_yukawas Sec.F.2 scoping amendment, and see C-3."
+    },
+    "gate3_volume_suppression": {
+     "n_exponents": 100,
+     "n_bad": 0,
+     "min_lambda": 660.3333333333335,
+     "pass": true,
+     "note": "lambda_{T_a} = Q(lambda) in Q_{>0} for every wrapped coordinate; the single Q = 0 term of Theta_0 is the unwrapped constant and is out of scope per B1."
+    },
+    "gate4_moduli_dependence": {
+     "rel_response": null,
+     "SCOPED_OUT": "SCOPED_OUT_W_IDENTICALLY_ZERO",
+     "reason": "W == 0 identically (SP-3 Sec.6.4 / AMB-8); gate 4 is run only where the term declared non-perturbative is non-zero.  [ref] [G5-1]."
+    },
+    "gate5_coordinate_assignment": {
+     "admitted": [
+      "T_1",
+      "T_2",
+      "T_3"
+     ],
+     "wrapped": [
+      "T_1",
+      "T_2",
+      "T_3"
+     ],
+     "pass": true
+    },
+    "gate6_symbol_scan": {
+     "hits": {},
+     "n_routines_scanned": 16,
+     "pass": true
+    },
+    "gate7_CR_tolerance": {
+     "h=1e-5": null,
+     "h=1e-3": null,
+     "tol": 1e-08,
+     "SCOPED_OUT": "SCOPED_OUT_W_IDENTICALLY_ZERO",
+     "reason": "W == 0 identically; gate 7 reads the same relative CR ratio as gate 1 and its normalisation is 0/0 here.  [ref] [G5-1]."
+    },
+    "pass": true,
+    "scoped_out": {
+     "gate1_CR": "SCOPED_OUT_W_IDENTICALLY_ZERO",
+     "gate4_moduli_dependence": "SCOPED_OUT_W_IDENTICALLY_ZERO",
+     "gate7_CR_tolerance": "SCOPED_OUT_W_IDENTICALLY_ZERO"
+    }
+   },
+   "D9_coordinate_assignment": {
+    "admitted": [
+     "T_1",
+     "T_2",
+     "T_3"
+    ],
+    "wrapped": [
+     "T_1",
+     "T_2",
+     "T_3"
+    ],
+    "pass": true,
+    "xi_wrapped_in_regime_O": false,
+    "S_wrapped_by_W_Y": false
+   },
+   "D10_theta_cutoff": {
+    "R_lo": 30,
+    "R_hi": 40,
+    "V_F(R_lo)": 0.0,
+    "V_F(R_hi)": 0.0,
+    "abs_diff": 0.0,
+    "pass": true
+   },
+   "D11_F7_no_4p31": {
+    "hits": [],
+    "pass": true,
+    "statement": "F7: the legacy isotropic Im T value may never enter q, eta, Z_I or a threshold.  Every Im T in this evaluator is modular-canonical."
+   },
+   "D12_U12_arrangement": {
+    "max_|Phi|^2_at_this_configuration": 0.0,
+    "arrangement_in_use": "M_P",
+    "both_arrangements_frozen_values": {
+     "M_P": {
+      "kappa_FI": 0.127,
+      "best_D_flat_max_phi2": 0.013
+     },
+     "M_s": {
+      "kappa_FI": 3.7e-05,
+      "best_D_flat_max_phi2": 3.75e-06,
+      "MF_2_defined_value": {
+       "(M_s/M_P)^2": 0.000289,
+       "M_s/M_P": 0.016999999999999998,
+       "source": "contract v2 defined value ([ref] MF-2); carried as a parameter",
+       "agrees_with_superseded_module_literal": true
+      }
+     }
+    },
+    "caveat": "this configuration is NOT on the D-flat locus (SP-3 Sec.10.1 [A13]); the sp2 Sec.5.3 numbers are the scale a D-flat configuration WOULD need.",
+    "pass": true,
+    "inside_truncation_at_M_P": true,
+    "inside_truncation_at_M_s": true
+   },
+   "NA1_convention_marker": {
+    "gating": false,
+    "marker_rule": "emitted at any configuration where max_A ||D_A|| > 0, i.e. off the gauge-preserving patch ([ref] / [ref] MF-7)",
+    "per_factor_norm_D_A": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "max_A_norm_D_A": 0.0,
+    "gauge_preserving_patch": true,
+    "marker": null,
+    "contract_text": "[gate]: emitted at any configuration where max_A ||D_A|| > 0, i.e. off the gauge-preserving patch, where the non-abelian D-term carries the SCOPED and NOT-DERIVED convention NA-1. See W.V_D_nonabelian_convention_NA1_MIRRORED_HERE.",
+    "caveat_that_travels_with_every_V_D_number": null,
+    "stage_5_consequence": "on the gauge-preserving patch NA-1 is void"
+   }
+  },
+  "P2": {
+   "D1_Y_positive": {
+    "Y": 3.978874,
+    "pass": true
+   },
+   "D2_ImT_positive": {
+    "Im_T": [
+     2.005212,
+     2.005212,
+     2.005212
+    ],
+    "pass": true
+   },
+   "D3_Re_f_positive": {
+    "row_ordering": [
+     "U(1)_1",
+     "U(1)_2",
+     "U(1)_3",
+     "U(1)_4",
+     "U(1)_5",
+     "U(1)_6",
+     "U(1)_7",
+     "U(1)_8",
+     "SU(4)_hid",
+     "SU(3)_hid",
+     "SU(3)_c",
+     "SU(2)_L"
+    ],
+    "Re_f_production_levels": [
+     159.15496,
+     23.873244,
+     533.1691159999999,
+     41587.191048,
+     1448.3101359999998,
+     3342.25416,
+     79.57748,
+     119.36622,
+     1.989437,
+     1.989437,
+     1.989437,
+     1.989437
+    ],
+    "pass": true,
+    "Re_f_fixture_k_a_eq_1_all_12": 1.989437,
+    "label_A_AMB_7": "k_a = 1 (FIXTURE).  The SP-2 production level vector gives Re f_m = (159.16, 23.87, 533.17, 41587.19, 1448.31, 3342.25, 79.58, 119.37) on the eight U(1)s.  [ref]",
+    "scope": "TREE LEVEL.  One-loop thresholds are U4 and U21."
+   },
+   "C9_c_a_row_order_probe": {
+    "row_order": [
+     "U(1)_1",
+     "U(1)_2",
+     "U(1)_3",
+     "U(1)_4",
+     "U(1)_5",
+     "U(1)_6",
+     "U(1)_7",
+     "U(1)_8",
+     "SU(4)_hid",
+     "SU(3)_hid",
+     "SU(3)_c",
+     "SU(2)_L"
+    ],
+    "k_a": 1.0,
+    "C_PROBE_row_sums": [
+     6.0,
+     15.0,
+     24.0,
+     33.0,
+     42.0,
+     51.0,
+     60.0,
+     69.0,
+     78.0,
+     87.0,
+     96.0,
+     105.0
+    ],
+    "row_sums_all_distinct": true,
+    "Lambda_j": [
+     -1.0499332980266256,
+     -1.0499332980266256,
+     -1.0499332980266256
+    ],
+    "Re_f_a_probe": [
+     1.909651636623829,
+     1.789973591559573,
+     1.6702955464953166,
+     1.5506175014310604,
+     1.4309394563668043,
+     1.311261411302548,
+     1.1915833662382918,
+     1.0719053211740355,
+     0.9522272761097792,
+     0.8325492310455229,
+     0.7128711859812669,
+     0.5931931409170106
+    ],
+    "uniform_step": -0.11967804506425606,
+    "D3_still_satisfied_under_the_probe": true,
+    "eta_convention": "eta(T) = q^{1/24} prod_{n>=1}(1 - q^n), q = exp(2 pi i T)",
+    "scope": "TEST-ONLY.  The physics fixture stays at c_a^{(j)} = 0.",
+    "pass_": true,
+    "pass": true,
+    "gating": false,
+    "H1": "DIAGNOSTIC, NOT A DOMAIN GATE ([ref], [ref] A-7.2 addendum 2026-08-03).  'D3_still_satisfied_under_the_probe' is D3 at the PROBE's fictional thresholds C_PROBE[a][j] = 3a+j+1 and k_a = 1 -- a statement about the probe, not about this configuration.  Admissibility is D1-D12 at PRODUCTION levels."
+   },
+   "D4_truncation": {
+    "max_|Phi|^2": 0.000256,
+    "pass": true
+   },
+   "D5_regime_G_forbidden": {
+    "statement": "regime G is forbidden; the isotropic blow-up ray is outside the Kaehler cone",
+    "marker": "KAHLER_CONE_WALLS_NOT_TESTABLE_IN_REGIME_O",
+    "pass": true,
+    "note": "this evaluator contains no xi coordinate at all (SP-1 Sec.7.1 FORBIDDEN patch), so regime G cannot be entered by construction"
+   },
+   "D6_U4_parameters": {
+    "delta_GS^a": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "c_a^{(j)}": "0 (tree level, carried as a parameter)",
+    "pass": true,
+    "note": "both are U4/U13 parameters and are never read from disk (F7/D11 enforced below)"
+   },
+   "D7_K_positive_definite": {
+    "min_eigenvalue_12sf": "0.0604046099822",
+    "min_eigenvalue": 0.06040460998218504,
+    "n_distinct_eigenvalues": 10,
+    "multiplicity_of_the_minimum": 1,
+    "MF_4": "gated on min eig > 0, reported to 12 significant figures, never compared bit-exactly.  The multiplicity-246 diagnosis was a CONTRACT-v1 measurement; under W4 the bimodal collapse acquires a third partition and the degeneracy is re-measured here.",
+    "pass": true
+   },
+   "D8_seven_gate_battery": {
+    "G5_1_premise": {
+     "n_live_trilinears": 356,
+     "n_live_all_constant_dressed": 50,
+     "n_all_constant_rows": 50,
+     "n_rows": 356,
+     "premise_fails_gate4": false,
+     "gating": false,
+     "W_abs": 2.1434460197805788e-05,
+     "note": "[G5-1] the two decidable sub-loci of Sec.H7, measured here so the scoping below is auditable at every configuration"
+    },
+    "gate1_CR": {
+     "max_ratio": 1.4248181177174686e-11,
+     "tol": 1e-08,
+     "pass": true
+    },
+    "gate2_axion_periodicity": {
+     "plane1_Theta_0_mag_period1_rel": 0.0,
+     "plane1_Theta_0_full_period3_rel": 1.4879107574118922e-20,
+     "plane1_Theta_c_mag_period1_rel": 0.0,
+     "plane1_Theta_c_full_period3_rel": 3.471891051931351e-16,
+     "plane2_Theta_0_mag_period1_rel": 0.0,
+     "plane2_Theta_0_full_period3_rel": 1.4879107574118922e-20,
+     "plane2_Theta_c_mag_period1_rel": 0.0,
+     "plane2_Theta_c_full_period3_rel": 3.471891051931351e-16,
+     "plane3_Theta_0_mag_period1_rel": 0.0,
+     "plane3_Theta_0_full_period3_rel": 1.4879107574118922e-20,
+     "plane3_Theta_c_mag_period1_rel": 0.0,
+     "plane3_Theta_c_full_period3_rel": 3.471891051931351e-16,
+     "pass": true,
+     "note": "magnitude period 1, phase period 3: Theta_c(T+1) = exp(2 pi i/3) Theta_c(T) exactly (verified), Theta_c(T+3) = Theta_c(T) exactly.  Run as literal shift-invariance at period 1 on the ASSEMBLED W this gate false-fires on the correct object -- ws_instanton_yukawas Sec.F.2 scoping amendment, and see C-3."
+    },
+    "gate3_volume_suppression": {
+     "n_exponents": 100,
+     "n_bad": 0,
+     "min_lambda": 660.3333333333335,
+     "pass": true,
+     "note": "lambda_{T_a} = Q(lambda) in Q_{>0} for every wrapped coordinate; the single Q = 0 term of Theta_0 is the unwrapped constant and is out of scope per B1."
+    },
+    "gate4_moduli_dependence": {
+     "rel_response": 0.007150004564070076,
+     "pass": true
+    },
+    "gate5_coordinate_assignment": {
+     "admitted": [
+      "T_1",
+      "T_2",
+      "T_3"
+     ],
+     "wrapped": [
+      "T_1",
+      "T_2",
+      "T_3"
+     ],
+     "pass": true
+    },
+    "gate6_symbol_scan": {
+     "hits": {},
+     "n_routines_scanned": 16,
+     "pass": true
+    },
+    "gate7_CR_tolerance": {
+     "h=1e-5": 1.4248181177174686e-11,
+     "h=1e-3": 4.8900493633059543e-08,
+     "tol": 1e-08,
+     "verdict": "FD noise (h-unstable) -> pass",
+     "pass": true
+    },
+    "pass": true,
+    "scoped_out": {}
+   },
+   "D9_coordinate_assignment": {
+    "admitted": [
+     "T_1",
+     "T_2",
+     "T_3"
+    ],
+    "wrapped": [
+     "T_1",
+     "T_2",
+     "T_3"
+    ],
+    "pass": true,
+    "xi_wrapped_in_regime_O": false,
+    "S_wrapped_by_W_Y": false
+   },
+   "D10_theta_cutoff": {
+    "R_lo": 30,
+    "R_hi": 40,
+    "V_F(R_lo)": 4.0640486021651606e-07,
+    "V_F(R_hi)": 4.0640486021651606e-07,
+    "abs_diff": 0.0,
+    "pass": true
+   },
+   "D11_F7_no_4p31": {
+    "hits": [],
+    "pass": true,
+    "statement": "F7: the legacy isotropic Im T value may never enter q, eta, Z_I or a threshold.  Every Im T in this evaluator is modular-canonical."
+   },
+   "D12_U12_arrangement": {
+    "max_|Phi|^2_at_this_configuration": 0.000256,
+    "arrangement_in_use": "M_P",
+    "both_arrangements_frozen_values": {
+     "M_P": {
+      "kappa_FI": 0.127,
+      "best_D_flat_max_phi2": 0.013
+     },
+     "M_s": {
+      "kappa_FI": 3.7e-05,
+      "best_D_flat_max_phi2": 3.75e-06,
+      "MF_2_defined_value": {
+       "(M_s/M_P)^2": 0.000289,
+       "M_s/M_P": 0.016999999999999998,
+       "source": "contract v2 defined value ([ref] MF-2); carried as a parameter",
+       "agrees_with_superseded_module_literal": true
+      }
+     }
+    },
+    "caveat": "this configuration is NOT on the D-flat locus (SP-3 Sec.10.1 [A13]); the sp2 Sec.5.3 numbers are the scale a D-flat configuration WOULD need.",
+    "pass": true,
+    "inside_truncation_at_M_P": true,
+    "inside_truncation_at_M_s": true
+   },
+   "NA1_convention_marker": {
+    "gating": false,
+    "marker_rule": "emitted at any configuration where max_A ||D_A|| > 0, i.e. off the gauge-preserving patch ([ref] / [ref] MF-7)",
+    "per_factor_norm_D_A": [
+     0.000204902914528462,
+     0.00015893449101275745,
+     0.00010585459796653171,
+     0.0006269910612942671
+    ],
+    "max_A_norm_D_A": 0.0006269910612942671,
+    "gauge_preserving_patch": false,
+    "marker": "V_D_NONABELIAN_CONVENTION_NA1_SCOPED",
+    "contract_text": "[gate]: emitted at any configuration where max_A ||D_A|| > 0, i.e. off the gauge-preserving patch, where the non-abelian D-term carries the SCOPED and NOT-DERIVED convention NA-1. See W.V_D_nonabelian_convention_NA1_MIRRORED_HERE.",
+    "caveat_that_travels_with_every_V_D_number": [
+     "FORCED, not chosen, for any configuration with at most one VEV-carrying multiplet per non-abelian factor in a fundamental or antifundamental.",
+     "A CHOICE for the SU(4) 6 (rank-2 e_1 ^ e_2 vs rank-4 e_1 ^ e_2 + e_3 ^ e_4: D_A != 0 vs D_A == 0 identically) and for any configuration with >= 2 VEV-carrying multiplets of the same factor (relative alignment, worth a factor ~2: measured 0.5051).",
+     "GAUGE-RESTORATION CAVEAT: on the gauge-preserving patch D_A^alpha == 0 under EVERY candidate convention, measured 0.000e+00 exactly.  NOTHING GAUGE-PRESERVING DEPENDS ON THE RULING."
+    ],
+    "stage_5_consequence": "a Stage-5 result at this configuration is admissible only if it carries this marker AND is re-reported under the rank-4 sextet representative as a sensitivity"
+   }
+  },
+  "P3": {
+   "D1_Y_positive": {
+    "Y": 3.978874,
+    "pass": true
+   },
+   "D2_ImT_positive": {
+    "Im_T": [
+     2.005212,
+     1.67453,
+     1.343305
+    ],
+    "pass": true
+   },
+   "D3_Re_f_positive": {
+    "row_ordering": [
+     "U(1)_1",
+     "U(1)_2",
+     "U(1)_3",
+     "U(1)_4",
+     "U(1)_5",
+     "U(1)_6",
+     "U(1)_7",
+     "U(1)_8",
+     "SU(4)_hid",
+     "SU(3)_hid",
+     "SU(3)_c",
+     "SU(2)_L"
+    ],
+    "Re_f_production_levels": [
+     159.15496,
+     23.873244,
+     533.1691159999999,
+     41587.191048,
+     1448.3101359999998,
+     3342.25416,
+     79.57748,
+     119.36622,
+     1.989437,
+     1.989437,
+     1.989437,
+     1.989437
+    ],
+    "pass": true,
+    "Re_f_fixture_k_a_eq_1_all_12": 1.989437,
+    "label_A_AMB_7": "k_a = 1 (FIXTURE).  The SP-2 production level vector gives Re f_m = (159.16, 23.87, 533.17, 41587.19, 1448.31, 3342.25, 79.58, 119.37) on the eight U(1)s.  [ref]",
+    "scope": "TREE LEVEL.  One-loop thresholds are U4 and U21."
+   },
+   "C9_c_a_row_order_probe": {
+    "row_order": [
+     "U(1)_1",
+     "U(1)_2",
+     "U(1)_3",
+     "U(1)_4",
+     "U(1)_5",
+     "U(1)_6",
+     "U(1)_7",
+     "U(1)_8",
+     "SU(4)_hid",
+     "SU(3)_hid",
+     "SU(3)_c",
+     "SU(2)_L"
+    ],
+    "k_a": 1.0,
+    "C_PROBE_row_sums": [
+     6.0,
+     15.0,
+     24.0,
+     33.0,
+     42.0,
+     51.0,
+     60.0,
+     69.0,
+     78.0,
+     87.0,
+     96.0,
+     105.0
+    ],
+    "row_sums_all_distinct": true,
+    "Lambda_j": [
+     -1.0499320088720343,
+     -0.8767985143700571,
+     -0.7032192449780716
+    ],
+    "Re_f_a_probe": [
+     1.9272107625937156,
+     1.827284653805231,
+     1.7273585450167463,
+     1.6274324362282617,
+     1.5275063274397773,
+     1.4275802186512927,
+     1.327654109862808,
+     1.2277280010743237,
+     1.127801892285839,
+     1.0278757834973544,
+     0.92794967470887,
+     0.8280235659203854
+    ],
+    "uniform_step": -0.09992610878848462,
+    "D3_still_satisfied_under_the_probe": true,
+    "eta_convention": "eta(T) = q^{1/24} prod_{n>=1}(1 - q^n), q = exp(2 pi i T)",
+    "scope": "TEST-ONLY.  The physics fixture stays at c_a^{(j)} = 0.",
+    "pass_": true,
+    "pass": true,
+    "gating": false,
+    "H1": "DIAGNOSTIC, NOT A DOMAIN GATE ([ref], [ref] A-7.2 addendum 2026-08-03).  'D3_still_satisfied_under_the_probe' is D3 at the PROBE's fictional thresholds C_PROBE[a][j] = 3a+j+1 and k_a = 1 -- a statement about the probe, not about this configuration.  Admissibility is D1-D12 at PRODUCTION levels."
+   },
+   "D4_truncation": {
+    "max_|Phi|^2": 6.4e-05,
+    "pass": true
+   },
+   "D5_regime_G_forbidden": {
+    "statement": "regime G is forbidden; the isotropic blow-up ray is outside the Kaehler cone",
+    "marker": "KAHLER_CONE_WALLS_NOT_TESTABLE_IN_REGIME_O",
+    "pass": true,
+    "note": "this evaluator contains no xi coordinate at all (SP-1 Sec.7.1 FORBIDDEN patch), so regime G cannot be entered by construction"
+   },
+   "D6_U4_parameters": {
+    "delta_GS^a": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "c_a^{(j)}": "0 (tree level, carried as a parameter)",
+    "pass": true,
+    "note": "both are U4/U13 parameters and are never read from disk (F7/D11 enforced below)"
+   },
+   "D7_K_positive_definite": {
+    "min_eigenvalue_12sf": "0.0622337322999",
+    "min_eigenvalue": 0.06223373229991377,
+    "n_distinct_eigenvalues": 20,
+    "multiplicity_of_the_minimum": 1,
+    "MF_4": "gated on min eig > 0, reported to 12 significant figures, never compared bit-exactly.  The multiplicity-246 diagnosis was a CONTRACT-v1 measurement; under W4 the bimodal collapse acquires a third partition and the degeneracy is re-measured here.",
+    "pass": true
+   },
+   "D8_seven_gate_battery": {
+    "G5_1_premise": {
+     "n_live_trilinears": 356,
+     "n_live_all_constant_dressed": 50,
+     "n_all_constant_rows": 50,
+     "n_rows": 356,
+     "premise_fails_gate4": false,
+     "gating": false,
+     "W_abs": 2.696918634500006e-06,
+     "note": "[G5-1] the two decidable sub-loci of Sec.H7, measured here so the scoping below is auditable at every configuration"
+    },
+    "gate1_CR": {
+     "max_ratio": 1.2415275799911034e-11,
+     "tol": 1e-08,
+     "pass": true
+    },
+    "gate2_axion_periodicity": {
+     "plane1_Theta_0_mag_period1_rel": 0.0,
+     "plane1_Theta_0_full_period3_rel": 1.694038141742041e-20,
+     "plane1_Theta_c_mag_period1_rel": 3.083947861751255e-16,
+     "plane1_Theta_c_full_period3_rel": 3.469441344470162e-16,
+     "plane2_Theta_0_mag_period1_rel": 0.0,
+     "plane2_Theta_0_full_period3_rel": 2.7103699476257353e-20,
+     "plane2_Theta_c_mag_period1_rel": 0.0,
+     "plane2_Theta_c_full_period3_rel": 6.219395059736913e-16,
+     "plane3_Theta_0_mag_period1_rel": 0.0,
+     "plane3_Theta_0_full_period3_rel": 2.169271457492356e-19,
+     "plane3_Theta_c_mag_period1_rel": 1.5420805106645793e-16,
+     "plane3_Theta_c_full_period3_rel": 1.5420805106645793e-16,
+     "pass": true,
+     "note": "magnitude period 1, phase period 3: Theta_c(T+1) = exp(2 pi i/3) Theta_c(T) exactly (verified), Theta_c(T+3) = Theta_c(T) exactly.  Run as literal shift-invariance at period 1 on the ASSEMBLED W this gate false-fires on the correct object -- ws_instanton_yukawas Sec.F.2 scoping amendment, and see C-3."
+    },
+    "gate3_volume_suppression": {
+     "n_exponents": 100,
+     "n_bad": 0,
+     "min_lambda": 660.3333333333335,
+     "pass": true,
+     "note": "lambda_{T_a} = Q(lambda) in Q_{>0} for every wrapped coordinate; the single Q = 0 term of Theta_0 is the unwrapped constant and is out of scope per B1."
+    },
+    "gate4_moduli_dependence": {
+     "rel_response": 0.011320486092924315,
+     "pass": true
+    },
+    "gate5_coordinate_assignment": {
+     "admitted": [
+      "T_1",
+      "T_2",
+      "T_3"
+     ],
+     "wrapped": [
+      "T_1",
+      "T_2",
+      "T_3"
+     ],
+     "pass": true
+    },
+    "gate6_symbol_scan": {
+     "hits": {},
+     "n_routines_scanned": 16,
+     "pass": true
+    },
+    "gate7_CR_tolerance": {
+     "h=1e-5": 1.2415275799911034e-11,
+     "h=1e-3": 4.8957669424023275e-08,
+     "tol": 1e-08,
+     "verdict": "FD noise (h-unstable) -> pass",
+     "pass": true
+    },
+    "pass": true,
+    "scoped_out": {}
+   },
+   "D9_coordinate_assignment": {
+    "admitted": [
+     "T_1",
+     "T_2",
+     "T_3"
+    ],
+    "wrapped": [
+     "T_1",
+     "T_2",
+     "T_3"
+    ],
+    "pass": true,
+    "xi_wrapped_in_regime_O": false,
+    "S_wrapped_by_W_Y": false
+   },
+   "D10_theta_cutoff": {
+    "R_lo": 30,
+    "R_hi": 40,
+    "V_F(R_lo)": 3.3950233812996286e-08,
+    "V_F(R_hi)": 3.3950233812996286e-08,
+    "abs_diff": 0.0,
+    "pass": true
+   },
+   "D11_F7_no_4p31": {
+    "hits": [],
+    "pass": true,
+    "statement": "F7: the legacy isotropic Im T value may never enter q, eta, Z_I or a threshold.  Every Im T in this evaluator is modular-canonical."
+   },
+   "D12_U12_arrangement": {
+    "max_|Phi|^2_at_this_configuration": 6.4e-05,
+    "arrangement_in_use": "M_P",
+    "both_arrangements_frozen_values": {
+     "M_P": {
+      "kappa_FI": 0.127,
+      "best_D_flat_max_phi2": 0.013
+     },
+     "M_s": {
+      "kappa_FI": 3.7e-05,
+      "best_D_flat_max_phi2": 3.75e-06,
+      "MF_2_defined_value": {
+       "(M_s/M_P)^2": 0.000289,
+       "M_s/M_P": 0.016999999999999998,
+       "source": "contract v2 defined value ([ref] MF-2); carried as a parameter",
+       "agrees_with_superseded_module_literal": true
+      }
+     }
+    },
+    "caveat": "this configuration is NOT on the D-flat locus (SP-3 Sec.10.1 [A13]); the sp2 Sec.5.3 numbers are the scale a D-flat configuration WOULD need.",
+    "pass": true,
+    "inside_truncation_at_M_P": true,
+    "inside_truncation_at_M_s": true
+   },
+   "NA1_convention_marker": {
+    "gating": false,
+    "marker_rule": "emitted at any configuration where max_A ||D_A|| > 0, i.e. off the gauge-preserving patch ([ref] / [ref] MF-7)",
+    "per_factor_norm_D_A": [
+     5.517187119345374e-05,
+     4.9893098047786685e-05,
+     2.9858807581506182e-05,
+     0.0001877904386944941
+    ],
+    "max_A_norm_D_A": 0.0001877904386944941,
+    "gauge_preserving_patch": false,
+    "marker": "V_D_NONABELIAN_CONVENTION_NA1_SCOPED",
+    "contract_text": "[gate]: emitted at any configuration where max_A ||D_A|| > 0, i.e. off the gauge-preserving patch, where the non-abelian D-term carries the SCOPED and NOT-DERIVED convention NA-1. See W.V_D_nonabelian_convention_NA1_MIRRORED_HERE.",
+    "caveat_that_travels_with_every_V_D_number": [
+     "FORCED, not chosen, for any configuration with at most one VEV-carrying multiplet per non-abelian factor in a fundamental or antifundamental.",
+     "A CHOICE for the SU(4) 6 (rank-2 e_1 ^ e_2 vs rank-4 e_1 ^ e_2 + e_3 ^ e_4: D_A != 0 vs D_A == 0 identically) and for any configuration with >= 2 VEV-carrying multiplets of the same factor (relative alignment, worth a factor ~2: measured 0.5051).",
+     "GAUGE-RESTORATION CAVEAT: on the gauge-preserving patch D_A^alpha == 0 under EVERY candidate convention, measured 0.000e+00 exactly.  NOTHING GAUGE-PRESERVING DEPENDS ON THE RULING."
+    ],
+    "stage_5_consequence": "a Stage-5 result at this configuration is admissible only if it carries this marker AND is re-reported under the rank-4 sextet representative as a sensitivity"
+   }
+  }
+ },
+ "gradient_verification": {
+  "P2": {
+   "gradient_norm": 0.00010343975659315488,
+   "max_rel_all262_h=1e-05": 7.3105509767931405e-06,
+   "median_rel_all262_h=1e-05": 4.9911415440389604e-09,
+   "max_absdiff_over_max|g|_h=1e-05": 1.2330972875744928e-09,
+   "max_rel_all262_h=1e-06": 1.9559499678305664e-07,
+   "median_rel_all262_h=1e-06": 9.51607057582739e-10,
+   "max_absdiff_over_max|g|_h=1e-06": 2.517132504671503e-10,
+   "O(h^2)_ratio_median": 5.244960621369707,
+   "max_rel_after_Richardson": 2.486713334812757e-08,
+   "V_F_only_max_rel_h=1e-6": 8.012617885198042e-08
+  },
+  "P3": {
+   "gradient_norm": 6.638397754489012e-05,
+   "max_rel_all262_h=1e-05": 1.2543471012594807e-05,
+   "median_rel_all262_h=1e-05": 6.514678039941105e-09,
+   "max_absdiff_over_max|g|_h=1e-05": 1.1641881973283387e-09,
+   "max_rel_all262_h=1e-06": 1.3725367112959275e-06,
+   "median_rel_all262_h=1e-06": 1.609097064101355e-09,
+   "max_absdiff_over_max|g|_h=1e-06": 2.3028233589173435e-10,
+   "O(h^2)_ratio_median": 4.048654481623461,
+   "max_rel_after_Richardson": 1.7055650326007306e-07,
+   "V_F_only_max_rel_h=1e-6": 1.972285170355499e-07
+  }
+ },
+ "runtime_seconds": 62.44901895523071
+}

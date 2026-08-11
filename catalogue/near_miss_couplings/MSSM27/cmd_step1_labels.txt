@@ -1,0 +1,11 @@
+cd MSSM27
+cd gauge group
+print gauge group
+print anomaly info
+cd ..
+cd spectrum
+print summary with labels
+cd ..
+cd ..
+exit
+yes

@@ -1,0 +1,31 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 Navid Ardakanian
+
+Applies to the data in this package: everything under `spectrum/`, `u1_charges/`,
+`operators/`, `catalogue/` and `numerics/data/`, together with this package's
+documentation, WITH ONE EXCEPTION stated below. The software is separately
+licensed; see LICENSE-CODE.txt.
+
+EXCEPTION: `catalogue/orbifolder_distribution/` is NOT covered by this licence.
+Those files are redistributed unmodified from the orbifolder 1.2.1 distribution
+and are covered by the GNU GPL v3, whose text travels with them in that
+directory (`COPYING`), alongside `AUTHORS` and `NOTICE.md`.
+
+You are free to share and adapt this material for any purpose, including
+commercially, provided you give appropriate credit, provide a link to the
+licence, and indicate if changes were made.
+
+Full licence text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+ATTRIBUTION AND UPSTREAM RIGHTS
+-------------------------------
+The raw tool outputs deposited here were produced by running the unmodified
+`orbifolder` 1.2.1 (Nilles, Ramos-Sanchez, Vaudrevange, Wingerter,
+arXiv:1110.5229), which is distributed under the GNU GPL v3. The orbifolder
+PROGRAM is not redistributed in this package. Its bundled model and geometry
+input files ARE redistributed, unmodified and under their own GPL v3 terms, in
+catalogue/orbifolder_distribution/; see the NOTICE.md there.
+
+Users of this deposit should cite both the paper it accompanies and
+arXiv:1110.5229.
